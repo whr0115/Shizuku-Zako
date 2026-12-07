@@ -166,7 +166,9 @@ private fun RootManagerScreen(backend: ZakoBackend) {
                     partition = partition.value,
                     onPickImg = { pickImg.launch("*/*") },
                     onProbe = {
-                        val r = ZakoPartitionDetector.detect { ZakoRootRepository.sh(it).out }
+                        val r = ZakoPartitionDetector.detect(
+                            exec = { s -> ZakoRootRepository.sh(s).out }
+                        )
                         partitions.value = r.candidates
                         partition.value = r.preferred?.name
                         logText.value = r.probeOutput
