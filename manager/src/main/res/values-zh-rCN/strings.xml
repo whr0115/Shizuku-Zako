@@ -97,7 +97,9 @@
     <string name="activate_by_tcp"><![CDATA[通过无线调试激活]]></string>
     <string name="activate_by_tcp_desc"><![CDATA[您可以使用无线调试来激活，而无需连接到计算机。]]></string>
     <string name="activate_by_wireless"><![CDATA[通过无线调试激活]]></string>
-    <string name="activate_by_wireless_desc"><![CDATA[在 Android 11 或更高版本上，您可以通过无线调试激活 AxManager，而无需连接到计算机。\n\n请先查看步骤指南。]]></string>
+    <string name="activate_by_wireless_desc"><![CDATA[在 Android 11 或更高版本上，您可以通过无线调试激活 AxManager，而无需连接到计算机。
+
+请先查看步骤指南。]]></string>
     <string name="activate_section_other_device"><![CDATA[另一台设备]]></string>
     <string name="activate_section_this_device"><![CDATA[这台设备]]></string>
     <string name="activate_success"><![CDATA[激活成功]]></string>
@@ -144,7 +146,7 @@
     <string name="appop_package_mode_short"><![CDATA[应用模式]]></string>
     <string name="appop_target"><![CDATA[应用到]]></string>
     <string name="appop_target_package"><![CDATA[包名]]></string>
-    <string name="appop_target_package_desc"><![CDATA[This package only, as Settings does it. The uid-wide mode is checked first, so if it is anything but Default it is reset here, or this choice wouldn't take effect.]]></string>
+    <string name="appop_target_package_desc"><![CDATA[This package only, as Settings does it. The uid-wide mode is checked first, so if it is anything but Default it is reset here, or this choice wouldn’t take effect.]]></string>
     <string name="appop_target_uid"><![CDATA[整个 UID]]></string>
     <string name="appop_target_uid_desc"><![CDATA[Every package that shares this uid. It is checked before the package mode and wins over it unless it is Default, which hands the decision back to the package mode. The package mode is left as it is.]]></string>
     <string name="appop_uid_mode_short"><![CDATA[整个 UID]]></string>
@@ -155,7 +157,9 @@
     <string name="ask_remove_settings"><![CDATA[立即删除设置项？]]></string>
     <string name="ask_remove_settings_msg"><![CDATA[此操作将永久删除该设置项]]></string>
     <string name="ask_reset_path"><![CDATA[立即重置 AxManager？]]></string>
-    <string name="ask_reset_path_desc"><![CDATA[此操作将恢复 AxManager 至初始状态并删除您的所有插件\n\n目录 %s]]></string>
+    <string name="ask_reset_path_desc"><![CDATA[此操作将恢复 AxManager 至初始状态并删除您的所有插件
+
+目录 %s]]></string>
     <string name="ask_restore_plugin"><![CDATA[恢复插件？]]></string>
     <string name="ask_uninstall_plugin"><![CDATA[卸载插件？]]></string>
     <string name="auto_enable_plugin"><![CDATA[安装后自动启用]]></string>
@@ -226,7 +230,9 @@
     <string name="enable_developer_mode_msg"><![CDATA[显示仅与开发人员相关的隐藏设置和调试信息。]]></string>
     <string name="enable_notification"><![CDATA[授予通知权限]]></string>
     <string name="enable_wireless_debugging"><![CDATA[启用无线调试]]></string>
-    <string name="enable_wireless_debugging_msg"><![CDATA[请在“开发者选项”中启用“无线调试”，当网络变化时，“无线调试”会自动禁用。\n\n注意，请勿禁用“开发者选项”或“USB 调试”，否则 AxManager 服务将停止。]]></string>
+    <string name="enable_wireless_debugging_msg"><![CDATA[请在“开发者选项”中启用“无线调试”，当网络变化时，“无线调试”会自动禁用。
+
+注意，请勿禁用“开发者选项”或“USB 调试”，否则 AxManager 服务将停止。]]></string>
     <string name="exec"><![CDATA[执行]]></string>
     <string name="failed"><![CDATA[失败]]></string>
     <string name="failed_disable_plugin"><![CDATA[禁用该插件失败: %s]]></string>
@@ -261,7 +267,7 @@
     <string name="home_section_device"><![CDATA[设备信息]]></string>
     <string name="home_section_help"><![CDATA[帮助与支持]]></string>
     <string name="home_signature"><![CDATA[签名]]></string>
-    <string name="home_signature_about"><![CDATA[Whether the running server was started by a manager signed with the same certificate as this app, and whether the binder that answered is really the server's.]]></string>
+    <string name="home_signature_about"><![CDATA[Whether the running server was started by a manager signed with the same certificate as this app, and whether the binder that answered is really the server’s.]]></string>
     <string name="home_signature_binder"><![CDATA[服务 binder]]></string>
     <string name="home_signature_called_back"><![CDATA[已验证 · %1$s]]></string>
     <string name="home_signature_called_back_wrong"><![CDATA[未验证 · %1$s]]></string>
@@ -293,13 +299,15 @@
     <string name="key_copied"><![CDATA[键已复制]]></string>
     <string name="learn_more"><![CDATA[关于 AxManager]]></string>
     <string name="learn_more_msg"><![CDATA[了解如何使用 AxManager 以及如何制作插件]]></string>
-    <string name="log_error_code"><![CDATA[错误代码: %d\n%s请保存并检查日志。\n]]></string>
+    <string name="log_error_code"><![CDATA[错误代码: %d
+%s请保存并检查日志。
+]]></string>
     <string name="log_saved_to"><![CDATA[日志已保存到 %s]]></string>
     <string name="manual_enable_plugin"><![CDATA[安装后保持禁用]]></string>
     <string name="miui_op_autostart"><![CDATA[自启动]]></string>
-    <string name="miui_op_autostart_desc"><![CDATA[Lets the system and other apps start this app when it isn't running. Off, it can't be woken from the background.]]></string>
+    <string name="miui_op_autostart_desc"><![CDATA[Lets the system and other apps start this app when it isn’t running. Off, it can’t be woken from the background.]]></string>
     <string name="miui_op_background_start"><![CDATA[打开 新 窗口 当 运行中在background]]></string>
-    <string name="miui_op_background_start_desc"><![CDATA[Lets the app open screens while it isn't in front.]]></string>
+    <string name="miui_op_background_start_desc"><![CDATA[Lets the app open screens while it isn’t in front.]]></string>
     <string name="miui_op_shortcut"><![CDATA[Home 页面 快捷方式]]></string>
     <string name="miui_op_shortcut_desc"><![CDATA[Lets the app add shortcuts to the home screen; while off, its requests are dropped silently.]]></string>
     <string name="name"><![CDATA[名称]]></string>
@@ -366,7 +374,8 @@
     <string name="permission_need_more_step"><![CDATA[还需要几步]]></string>
     <string name="permission_not_granted"><![CDATA[Not 授权ed]]></string>
     <string name="permission_request"><![CDATA[授权请求]]></string>
-    <string name="permission_request_desc"><![CDATA[该应用需要授权才能完整运行\n授予权限以便该软件可以正常使用]]></string>
+    <string name="permission_request_desc"><![CDATA[该应用需要授权才能完整运行
+授予权限以便该软件可以正常使用]]></string>
     <string name="please_wait"><![CDATA[请稍候…]]></string>
     <string name="plugin"><![CDATA[插件]]></string>
     <string name="plugin_author"><![CDATA[作者]]></string>
@@ -406,19 +415,19 @@
     <string name="privilege_app_enabled_desc"><![CDATA[When off, the app is disabled: hidden from the launcher and unable to run until enabled again. Its data is kept.]]></string>
     <string name="privilege_app_gone"><![CDATA[%s是no longer 安装ed]]></string>
     <string name="privilege_app_ops_other"><![CDATA[其它 应用-ops (%d)]]></string>
-    <string name="privilege_app_ops_other_short"><![CDATA[Everything else the system tracks for this app, the ROM's own included]]></string>
+    <string name="privilege_app_ops_other_short"><![CDATA[Everything else the system tracks for this app, the ROM’s own included]]></string>
     <string name="privilege_background_activity"><![CDATA[后台活动]]></string>
     <string name="privilege_background_activity_desc"><![CDATA[When off, Android stops the app from running in the background (RUN_ANY_IN_BACKGROUND).]]></string>
     <string name="privilege_battery_unrestricted"><![CDATA[电池不限制]]></string>
-    <string name="privilege_battery_unrestricted_desc"><![CDATA[Exempt from battery optimization, so Android doesn't delay or stop it while the device is idle.]]></string>
+    <string name="privilege_battery_unrestricted_desc"><![CDATA[Exempt from battery optimization, so Android doesn’t delay or stop it while the device is idle.]]></string>
     <string name="privilege_clear_cache"><![CDATA[清除缓存]]></string>
     <string name="privilege_clear_cache_desc"><![CDATA[Delete the cached files of %s? The app rebuilds them as needed.]]></string>
     <string name="privilege_clear_cache_external_short"><![CDATA[外部]]></string>
     <string name="privilege_clear_cache_partial"><![CDATA[Cleared the external cache. The internal cache needs root.]]></string>
     <string name="privilege_clear_data"><![CDATA[清除数据]]></string>
-    <string name="privilege_clear_data_desc"><![CDATA[Delete all data of %s: files, settings, accounts and databases. This can't be undone.]]></string>
+    <string name="privilege_clear_data_desc"><![CDATA[Delete all data of %s: files, settings, accounts and databases. This can’t be undone.]]></string>
     <string name="privilege_disable_app"><![CDATA[停用 应用]]></string>
-    <string name="privilege_disable_app_desc"><![CDATA[Disable %s? It disappears from the launcher and can't run until enabled again.]]></string>
+    <string name="privilege_disable_app_desc"><![CDATA[Disable %s? It disappears from the launcher and can’t run until enabled again.]]></string>
     <string name="privilege_disabled_tag"><![CDATA[停用d · %s]]></string>
     <string name="privilege_empty_desc"><![CDATA[安装ed 用户 apps将show up here到manage]]></string>
     <string name="privilege_empty_title"><![CDATA[这儿还空着呢]]></string>
@@ -438,7 +447,7 @@
     <string name="privilege_keep_data"><![CDATA[Keep 应用 data和cache]]></string>
     <string name="privilege_keep_data_desc"><![CDATA[Re安装ing later picks up where它left 关]]></string>
     <string name="privilege_launch"><![CDATA[打开 应用]]></string>
-    <string name="privilege_launch_failed"><![CDATA[Can't 打开 %s]]></string>
+    <string name="privilege_launch_failed"><![CDATA[Can’t 打开 %s]]></string>
     <string name="privilege_manager"><![CDATA[权限管理]]></string>
     <string name="privilege_more_soon"><![CDATA[More per-app options will appear here in a future update.]]></string>
     <string name="privilege_needs_root"><![CDATA[not permitted在终端 模式, needs Root]]></string>
@@ -631,7 +640,7 @@
     <string name="quick_settings_needs_server"><![CDATA[Needs 服务 运行中]]></string>
     <string name="quick_settings_number_type"><![CDATA[Number type]]></string>
     <string name="quick_settings_off_value"><![CDATA[值 当 关]]></string>
-    <string name="quick_settings_offline_desc"><![CDATA[Server is off. Global, Secure and System settings still apply through the app's settings permissions.]]></string>
+    <string name="quick_settings_offline_desc"><![CDATA[Server is off. Global, Secure and System settings still apply through the app’s settings permissions.]]></string>
     <string name="quick_settings_on_value"><![CDATA[值 当 开]]></string>
     <string name="quick_settings_option_label"><![CDATA[标签]]></string>
     <string name="quick_settings_option_value"><![CDATA[值]]></string>
@@ -684,10 +693,10 @@
     <string name="restore"><![CDATA[恢复]]></string>
     <string name="restore_plugin_confirmation"><![CDATA[您确定要恢复插件 %s 吗？]]></string>
     <string name="run_in_any_terminal"><![CDATA[Run在any 终端]]></string>
-    <string name="run_in_any_terminal_desc"><![CDATA[Same arguments as sh, e.g. -c 'id'. The terminal needs storage access (termux-setup-storage in Termux).]]></string>
-    <string name="run_in_any_terminal_failed"><![CDATA[Can't write %s:是服务 运行中?]]></string>
+    <string name="run_in_any_terminal_desc"><![CDATA[Same arguments as sh, e.g. -c ’id’. The terminal needs storage access (termux-setup-storage in Termux).]]></string>
+    <string name="run_in_any_terminal_failed"><![CDATA[Can’t write %s:是服务 运行中?]]></string>
     <string name="run_in_any_terminal_install"><![CDATA[安装在Termux, 然后 只 axsh]]></string>
-    <string name="run_in_any_terminal_keep_alive_hint"><![CDATA[After an app's first axsh command, a small helper stays in that app so the next ones start at once. Change it per app under Keep axsh ready in Privilege.]]></string>
+    <string name="run_in_any_terminal_keep_alive_hint"><![CDATA[After an app’s first axsh command, a small helper stays in that app so the next ones start at once. Change it per app under Keep axsh ready in Privilege.]]></string>
     <string name="run_in_any_terminal_run"><![CDATA[Run带sh]]></string>
     <string name="save"><![CDATA[保存]]></string>
     <string name="save_log_filter"><![CDATA[保存日志过滤器]]></string>
@@ -717,12 +726,12 @@
     <string name="settings_empty_desc"><![CDATA[Nothing matches 搜索,或这个source是empty]]></string>
     <string name="settings_empty_value"><![CDATA[(空)]]></string>
     <string name="settings_env_after"><![CDATA[$%1$s 之后]]></string>
-    <string name="settings_env_after_hint"><![CDATA[最后查找，位于默认值之后。条目以 \":\" 分隔。]]></string>
+    <string name="settings_env_after_hint"><![CDATA[最后查找，位于默认值之后。条目以 ":" 分隔。]]></string>
     <string name="settings_env_badge_after"><![CDATA[之后 +%d]]></string>
     <string name="settings_env_badge_before"><![CDATA[之前 +%d]]></string>
     <string name="settings_env_badge_locked"><![CDATA[已锁定]]></string>
     <string name="settings_env_before"><![CDATA[$%1$s 之前]]></string>
-    <string name="settings_env_before_hint"><![CDATA[最先查找，位于默认值之前。条目以 \":\" 分隔。]]></string>
+    <string name="settings_env_before_hint"><![CDATA[最先查找，位于默认值之前。条目以 ":" 分隔。]]></string>
     <string name="settings_env_locked"><![CDATA[由 AxManager 或 Android 设置。此处仅显示，无法修改。]]></string>
     <string name="settings_env_nothing_added"><![CDATA[未添加任何条目：$%1$s 按原样使用。]]></string>
     <string name="settings_env_ref_desc"><![CDATA[$%1$s 代表 AxManager 与 Android 设置的默认 %1$s，按顺序列于下方。它无法被移除：你的条目只能放在它之前或之后。]]></string>
@@ -756,7 +765,7 @@
     <string name="shell_restriction_desc"><![CDATA[开启后将限制命令在后台执行]]></string>
     <string name="shortcut_add"><![CDATA[Add 快捷方式]]></string>
     <string name="shortcut_added"><![CDATA["%s" added到home 页面]]></string>
-    <string name="shortcut_failed"><![CDATA[Couldn't add 快捷方式]]></string>
+    <string name="shortcut_failed"><![CDATA[Couldn’t add 快捷方式]]></string>
     <string name="shortcut_icon"><![CDATA[Icon]]></string>
     <string name="shortcut_icon_banner"><![CDATA[Banner]]></string>
     <string name="shortcut_icon_gallery"><![CDATA[Gallery]]></string>
@@ -764,8 +773,8 @@
     <string name="shortcut_icon_no_banner"><![CDATA[No banner]]></string>
     <string name="shortcut_icon_pick"><![CDATA[选择 an 镜像]]></string>
     <string name="shortcut_name"><![CDATA[快捷方式 名称]]></string>
-    <string name="shortcut_not_supported"><![CDATA[Your launcher doesn't support pinned 快捷方式]]></string>
-    <string name="shortcut_permission_msg"><![CDATA[Your system is blocking AxManager from adding shortcuts to the home screen. Open AxManager's permission settings, allow "Home screen shortcuts", then try again.]]></string>
+    <string name="shortcut_not_supported"><![CDATA[Your launcher doesn’t support pinned 快捷方式]]></string>
+    <string name="shortcut_permission_msg"><![CDATA[Your system is blocking AxManager from adding shortcuts to the home screen. Open AxManager’s permission settings, allow "Home screen shortcuts", then try again.]]></string>
     <string name="shortcut_permission_title"><![CDATA[允许 home 页面 快捷方式]]></string>
     <string name="shortcut_plugin_uninstalled"><![CDATA[这个插件已been un安装ed]]></string>
     <string name="shortcut_updated"><![CDATA[快捷方式 更新d]]></string>
@@ -795,11 +804,22 @@
     <string name="status_label"><![CDATA[状态]]></string>
     <string name="stealth"><![CDATA[AX 隐身模式]]></string>
     <string name="stealth_desc"><![CDATA[未经你允许的应用无法发现 AxManager。]]></string>
-    <string name="stealth_detail"><![CDATA[开启时：\n• 未经你允许的应用不会看到授权对话框，也得不到任何回应。对它而言，AxManager 并未安装。\n• 通过 Permission Intercept 的 Shizuku 客户端同样如此：在你允许之前不会收到 binder。\n• 请在 AxManager 的应用列表中允许新应用，它会立即连接。\n\n不受影响：已允许的应用照常工作。\n\nAxManager 本身仍会显示在启动器中，也能被可查看所有已安装应用的应用看到。]]></string>
+    <string name="stealth_detail"><![CDATA[开启时：
+• 未经你允许的应用不会看到授权对话框，也得不到任何回应。对它而言，AxManager 并未安装。
+• 通过 Permission Intercept 的 Shizuku 客户端同样如此：在你允许之前不会收到 binder。
+• 请在 AxManager 的应用列表中允许新应用，它会立即连接。
+
+不受影响：已允许的应用照常工作。
+
+AxManager 本身仍会显示在启动器中，也能被可查看所有已安装应用的应用看到。]]></string>
     <string name="step_by_step"><![CDATA[步骤指南]]></string>
     <string name="stop_plugins_with_server"><![CDATA[随服务停止插件]]></string>
     <string name="stop_plugins_with_server_desc"><![CDATA[服务停止时，插件也随之停止。]]></string>
-    <string name="stop_plugins_with_server_detail"><![CDATA[开启时：\n• 从 AxManager 关闭或重启服务时，会先停止所有插件，过程显示在日志中；重启后会重新启动插件。\n• 若服务以其他方式退出，插件会随后被停止。\n\n关闭时：服务停止后，插件将独立继续运行。]]></string>
+    <string name="stop_plugins_with_server_detail"><![CDATA[开启时：
+• 从 AxManager 关闭或重启服务时，会先停止所有插件，过程显示在日志中；重启后会重新启动插件。
+• 若服务以其他方式退出，插件会随后被停止。
+
+关闭时：服务停止后，插件将独立继续运行。]]></string>
     <string name="stop_tcp_debugging"><![CDATA[停止 TCP 端口]]></string>
     <string name="success"><![CDATA[成功]]></string>
     <string name="support_me"><![CDATA[支持作者]]></string>
@@ -850,7 +870,9 @@
     <string name="value_copied"><![CDATA[值已复制]]></string>
     <string name="version_pid"><![CDATA[版本: %d | 进程ID: %d]]></string>
     <string name="view_command"><![CDATA[查看命令]]></string>
-    <string name="view_command_message"><![CDATA[`%s`\n\n还有其他注意事项，请确认您已阅读步骤指南。]]></string>
+    <string name="view_command_message"><![CDATA[`%s`
+
+还有其他注意事项，请确认您已阅读步骤指南。]]></string>
     <string name="volume_down"><![CDATA[音量减]]></string>
     <string name="volume_up"><![CDATA[音量加]]></string>
     <string name="web_ui"><![CDATA[网页界面]]></string>
@@ -860,7 +882,7 @@
     <string name="webui_plugin_disabled"><![CDATA[这个插件是停用d]]></string>
     <string name="webui_plugin_no_webui"><![CDATA[这个插件已no 网页界面]]></string>
     <string name="webui_plugin_removed"><![CDATA[这个插件是being 删除d]]></string>
-    <string name="webui_service_not_running"><![CDATA[AxManager isn't active yet]]></string>
+    <string name="webui_service_not_running"><![CDATA[AxManager isn’t active yet]]></string>
     <string name="webui_shortcut_desc"><![CDATA[选择 a name和an icon给这个网页界面 快捷方式]]></string>
     <string name="webui_shortcut_title"><![CDATA[Add到Home 页面]]></string>
     <string name="what_is_ignite"><![CDATA[什么是重载？]]></string>
