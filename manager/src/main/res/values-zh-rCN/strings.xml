@@ -244,4 +244,30 @@
     <string name="permission_dont_allow_countdown">拒绝 (%d秒)</string>
     <string name="uid_value">进程ID: %d</string>
     <string name="start_as_shell">以 Shell 身份启动</string>
+
+    <!-- ZAKO: four-mode identity gate -->
+    <string name="zako_identity_title"><![CDATA[选个模式嘛，杂鱼～]]></string>
+    <string name="zako_identity_subtitle"><![CDATA[开局选一次，以后就记住啦～]]></string>
+    <string name="zako_identity_adb"><![CDATA[ADB 权限]]></string>
+    <string name="zako_identity_adb_desc"><![CDATA[走无线调试或连电脑，拿 shell 权限。]]></string>
+    <string name="zako_identity_root"><![CDATA[Root 权限]]></string>
+    <string name="zako_identity_root_desc"><![CDATA[已 root 的机器直接走 root 后端。]]></string>
+    <string name="zako_identity_owner"><![CDATA[超级管理员]]></string>
+    <string name="zako_identity_owner_desc"><![CDATA[借 DHizuku 的设备所有者能力，它依然是所有者。]]></string>
+    <string name="zako_identity_both"><![CDATA[ADB 和超管]]></string>
+    <string name="zako_identity_both_desc"><![CDATA[两个服务同时跑，谁也不顶掉谁。]]></string>
+    <string name="zako_identity_dhizuku_btn"><![CDATA[去 DHizuku 授权]]></string>
+    <string name="zako_identity_cmd_btn"><![CDATA[复制激活命令]]></string>
+    <string name="zako_identity_cmd_label"><![CDATA[激活命令]]></string>
+    <string name="zako_identity_dhizuku_installed"><![CDATA[已装 DHizuku]]></string>
+    <string name="zako_identity_dhizuku_missing"><![CDATA[还没装 DHizuku]]></string>
+    <string name="zako_identity_dhizuku_active"><![CDATA[DHizuku 是设备所有者]]></string>
+    <string name="zako_identity_dhizuku_inactive"><![CDATA[DHizuku 还没激活]]></string>
+    <string name="zako_identity_note"><![CDATA[咱不会把自己设成设备所有者：DHizuku 的权限留着，ADB 服务也照跑。]]></string>
+    <string name="zako_identity_pick"><![CDATA[就选这个]]></string>
+    <string name="zako_identity_copied"><![CDATA[抄走啦～]]></string>
+    <string name="zako_identity_section"><![CDATA[身份]]></string>
+    <string name="zako_identity_reselect"><![CDATA[重新选身份]]></string>
+    <string name="zako_identity_reselect_desc"><![CDATA[再开一次那四选一的页面。]]></string>
+    <string name="zako_identity_adb_state"><![CDATA[ADB 服务]]></string>
 </resources>

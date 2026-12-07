@@ -268,6 +268,27 @@ fun SettingsScreen(navigator: DestinationsNavigator, viewModelGlobal: ViewModelG
                 }
             }
 
+            val zakoCtx = LocalContext.current
+            SettingsSectionHeader(stringResource(R.string.zako_identity_section))
+            SettingsGroup {
+                SettingsRow(
+                    iconVector = androidx.compose.material.icons.Icons.Filled.Person,
+                    label = stringResource(R.string.zako_identity_reselect),
+                    description = stringResource(R.string.zako_identity_reselect_desc),
+                    onClick = {
+                        val i = android.content.Intent(
+                            zakoCtx,
+                            frb.axeron.manager.ui.IdentityGateActivity::class.java
+                        )
+                        i.putExtra(
+                            frb.axeron.manager.ui.IdentityGateActivity.EXTRA_FORCE,
+                            true
+                        )
+                        zakoCtx.startActivity(i)
+                    }
+                )
+            }
+
             SettingsSectionHeader(stringResource(R.string.settings_section_more))
             SettingsGroup {
                 if (axeronRunning) {

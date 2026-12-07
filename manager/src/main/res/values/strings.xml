@@ -796,4 +796,30 @@
     <string name="type_exit">Type Exit</string>
     <string name="volume_up">Volume UP</string>
     <string name="volume_down">Volume DOWN</string>
+
+    <!-- ZAKO: four-mode identity gate -->
+    <string name="zako_identity_title"><![CDATA[Pick a mode, zako~]]></string>
+    <string name="zako_identity_subtitle"><![CDATA[One tap now, remembered from next launch.]]></string>
+    <string name="zako_identity_adb"><![CDATA[ADB]]></string>
+    <string name="zako_identity_adb_desc"><![CDATA[Shell / Shizuku-style. Wireless debugging or a computer.]]></string>
+    <string name="zako_identity_root"><![CDATA[Root]]></string>
+    <string name="zako_identity_root_desc"><![CDATA[Use the root backend when the device is rooted.]]></string>
+    <string name="zako_identity_owner"><![CDATA[Device owner]]></string>
+    <string name="zako_identity_owner_desc"><![CDATA[Borrow Dhizuku DeviceOwner power. Dhizuku stays the owner.]]></string>
+    <string name="zako_identity_both"><![CDATA[ADB + owner]]></string>
+    <string name="zako_identity_both_desc"><![CDATA[Both services live side by side. Neither replaces the other.]]></string>
+    <string name="zako_identity_dhizuku_btn"><![CDATA[Open Dhizuku to grant]]></string>
+    <string name="zako_identity_cmd_btn"><![CDATA[Copy activation command]]></string>
+    <string name="zako_identity_cmd_label"><![CDATA[Activation command]]></string>
+    <string name="zako_identity_dhizuku_installed"><![CDATA[Dhizuku installed]]></string>
+    <string name="zako_identity_dhizuku_missing"><![CDATA[Dhizuku not installed]]></string>
+    <string name="zako_identity_dhizuku_active"><![CDATA[Dhizuku is device owner]]></string>
+    <string name="zako_identity_dhizuku_inactive"><![CDATA[Dhizuku not activated yet]]></string>
+    <string name="zako_identity_note"><![CDATA[This app never sets itself as device owner. Dhizuku keeps its power and ADB keeps running.]]></string>
+    <string name="zako_identity_pick"><![CDATA[Pick this one]]></string>
+    <string name="zako_identity_copied"><![CDATA[Copied~]]></string>
+    <string name="zako_identity_section"><![CDATA[Identity]]></string>
+    <string name="zako_identity_reselect"><![CDATA[Pick another mode]]></string>
+    <string name="zako_identity_reselect_desc"><![CDATA[Open the four-mode picker again.]]></string>
+    <string name="zako_identity_adb_state"><![CDATA[ADB service]]></string>
 </resources>

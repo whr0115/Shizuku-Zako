@@ -1,0 +1,28 @@
+<resources>
+
+    <!-- ZAKO: four-mode identity gate -->
+    <string name="zako_identity_title"><![CDATA[選個模式嘛，雜魚～]]></string>
+    <string name="zako_identity_subtitle"><![CDATA[開局選一次，以後就記住啦～]]></string>
+    <string name="zako_identity_adb"><![CDATA[ADB 權限]]></string>
+    <string name="zako_identity_adb_desc"><![CDATA[走無線除錯或連電腦，拿 shell 權限。]]></string>
+    <string name="zako_identity_root"><![CDATA[Root 權限]]></string>
+    <string name="zako_identity_root_desc"><![CDATA[已 root 的機器直接走 root 後端。]]></string>
+    <string name="zako_identity_owner"><![CDATA[超級管理員]]></string>
+    <string name="zako_identity_owner_desc"><![CDATA[借 DHizuku 的裝置擁有者能力，它依然是擁有者。]]></string>
+    <string name="zako_identity_both"><![CDATA[ADB 和超管]]></string>
+    <string name="zako_identity_both_desc"><![CDATA[兩個服務同時跑，誰也不頂掉誰。]]></string>
+    <string name="zako_identity_dhizuku_btn"><![CDATA[去 DHizuku 授權]]></string>
+    <string name="zako_identity_cmd_btn"><![CDATA[複製啟用指令]]></string>
+    <string name="zako_identity_cmd_label"><![CDATA[啟用指令]]></string>
+    <string name="zako_identity_dhizuku_installed"><![CDATA[已裝 DHizuku]]></string>
+    <string name="zako_identity_dhizuku_missing"><![CDATA[還沒裝 DHizuku]]></string>
+    <string name="zako_identity_dhizuku_active"><![CDATA[DHizuku 是裝置擁有者]]></string>
+    <string name="zako_identity_dhizuku_inactive"><![CDATA[DHizuku 還沒啟用]]></string>
+    <string name="zako_identity_note"><![CDATA[咱不會把自己設成裝置擁有者：DHizuku 的權限留著，ADB 服務也照跑。]]></string>
+    <string name="zako_identity_pick"><![CDATA[就選這個]]></string>
+    <string name="zako_identity_copied"><![CDATA[抄走啦～]]></string>
+    <string name="zako_identity_section"><![CDATA[身份]]></string>
+    <string name="zako_identity_reselect"><![CDATA[重新選身份]]></string>
+    <string name="zako_identity_reselect_desc"><![CDATA[再開一次那四選一的頁面。]]></string>
+    <string name="zako_identity_adb_state"><![CDATA[ADB 服務]]></string>
+</resources>
