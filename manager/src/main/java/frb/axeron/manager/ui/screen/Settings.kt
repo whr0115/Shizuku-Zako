@@ -272,7 +272,7 @@ fun SettingsScreen(navigator: DestinationsNavigator, viewModelGlobal: ViewModelG
             SettingsSectionHeader(stringResource(R.string.zako_identity_section))
             SettingsGroup {
                 SettingsRow(
-                    iconVector = androidx.compose.material.icons.Icons.Filled.Person,
+                    iconVector = androidx.compose.material.icons.Icons.Filled.RestartAlt,
                     label = stringResource(R.string.zako_identity_reselect),
                     description = stringResource(R.string.zako_identity_reselect_desc),
                     onClick = {
