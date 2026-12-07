@@ -147,3 +147,15 @@ Contributions are welcome. Open an issue, send a pull request, or start a discus
 Licensed under the [Apache License 2.0](LICENSE). Third-party code, bundled binaries and libraries are listed with their licenses in [NOTICE](NOTICE).
 
 AxManager is not affiliated with Shizuku and does not claim to be an official replacement.
+
+---
+
+## ZAKO branch additions
+
+This branch keeps the full AxManager codebase and adds:
+
+- **Four-mode identity gate on first launch**: ADB / root / device owner / ADB + device owner. The choice is remembered; Settings has a "pick another mode" entry. The ADB path is unchanged.
+- **Device owner mode without taking over**: it only detects `com.rosan.dhizuku` via `DevicePolicyManager.isDeviceOwnerApp`, opens Dhizuku for granting, and offers the `dpm set-device-owner com.rosan.dhizuku/.server.DhizukuDAReceiver` activation command. It never sets itself as device owner, so Dhizuku keeps its power and the ADB/shell service keeps running at the same time.
+- **Phase 2 flash framework** (`zako/flash/`): automatic `init_boot` / `boot` detection, AVB / locked-bootloader guard, pre-flash backup to `/data/adb/zako-backup/` with sha256 manifest and one-tap restore, and a checkpointed patch/flash chain. `magiskboot` / `ksud` are fetched from official releases by CI and shipped in `assets/zako-bin/`.
+
+License and attribution: the upstream Apache-2.0 LICENSE and NOTICE are preserved above.

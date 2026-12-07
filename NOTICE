@@ -95,3 +95,24 @@ Bouncy Castle Licence (MIT-style)
 
 None of the Apache-2.0 projects above publish a NOTICE file upstream at
 the time of writing; if one is added, its contents must be reproduced here.
+
+========================================================================
+ZAKO additions (build-time fetched binaries)
+========================================================================
+
+magiskboot (from Magisk, https://github.com/topjohnwu/Magisk)
+  Copyright (c) topjohnwu
+  License: GNU General Public License, version 3
+  Fetched at CI build time from the official Magisk v31.1 release APK
+  (lib/<abi>/libmagiskboot.so) and shipped as assets/zako-bin/magiskboot-<abi>.
+  It is not linked with this project's code. Source: https://github.com/topjohnwu/Magisk
+
+ksud (from KernelSU, https://github.com/tiann/KernelSU)
+  License: GPL (see the upstream repository)
+  Fetched at CI build time from the official KernelSU release assets when a
+  ksud binary is published; otherwise the flash framework reports it missing.
+  Source: https://github.com/tiann/KernelSU
+
+Dhizuku (https://github.com/iamr0s/Dhizuku, GPL-3.0) is NOT bundled: the app
+only detects it and guides the user to grant access. Dhizuku remains the
+device owner; this app never calls dpm set-device-owner for itself.

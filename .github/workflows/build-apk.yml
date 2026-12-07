@@ -53,6 +53,30 @@ jobs:
           echo 'org.gradle.parallel=true' >> gradle.properties
           echo 'android.native.buildOutput=verbose' >> gradle.properties
 
+      # 阶段二：从官方 Release 取 magiskboot / ksud，随 APK 打包进 assets。
+      # 取不到只告警不失败，框架会按「未安装」处理，不会因为外部 URL 变动挂构建。
+      - name: Fetch magiskboot / ksud binaries
+        run: |
+          set +e
+          mkdir -p manager/src/main/assets/zako-bin
+          MAGISK_URL="https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk"
+          curl -fsSL -o /tmp/magisk.apk "$MAGISK_URL"
+          if [ -s /tmp/magisk.apk ]; then
+            for abi in arm64-v8a armeabi-v7a x86_64; do
+              unzip -p /tmp/magisk.apk "lib/$abi/libmagiskboot.so" > "manager/src/main/assets/zako-bin/magiskboot-$abi" 2>/dev/null
+            done
+          fi
+          KSUD_URL=$(curl -fsSL https://api.github.com/repos/tiann/KernelSU/releases/latest | grep -o '"browser_download_url": *"[^"]*"' | grep -i ksud | head -n 1 | cut -d '"' -f 4)
+          if [ -z "$KSUD_URL" ]; then
+            KSUD_URL=$(curl -fsSL https://api.github.com/repos/KernelSU-Next/KernelSU-Next/releases/latest | grep -o '"browser_download_url": *"[^"]*"' | grep -i ksud | head -n 1 | cut -d '"' -f 4)
+          fi
+          if [ -n "$KSUD_URL" ]; then
+            curl -fsSL -o manager/src/main/assets/zako-bin/ksud "$KSUD_URL"
+          fi
+          find manager/src/main/assets/zako-bin -type f -size -1k -delete
+          echo "::notice::zako-bin = $(ls manager/src/main/assets/zako-bin | tr '\n' ' ')"
+          set -e
+
       - name: Build debug APK
         run: |
           set -o pipefail
