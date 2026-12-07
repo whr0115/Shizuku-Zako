@@ -18,7 +18,7 @@ android {
     namespace = "frb.axeron.manager"
 
     defaultConfig {
-        applicationId = "frb.axeron.manager"
+        applicationId = "moe.zako.axeron"
     }
 
     buildTypes {

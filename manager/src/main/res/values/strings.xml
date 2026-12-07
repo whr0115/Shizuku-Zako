@@ -1,863 +1,1500 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AxManager</string>
-    <string name="home_running">Running</string>
-    <string name="notification_warn_miui">MIUI users may need to switch notification style to \"Android\" from \"Notification\" - \"Notification shade\" in system settings.</string>
-    <string name="notification_warn_miui_2">Otherwise, you may not able to enter paring code from the notification.</string>
-    <string name="global_settings">Global Settings</string>
-    <string name="secure_settings">Secure Settings</string>
-    <string name="system_settings">System Settings</string>
-    <string name="android_properties">Android Properties</string>
-    <string name="axeron_environment">Axeron Environment</string>
-    <string name="search_label">Search</string>
-    <string name="home">Home</string>
-    <string name="privilege">Privilege</string>
-    <string name="privilege_plural">Privileges</string>
-    <string name="plugin">Plugin</string>
-    <string name="plugin_plural">Plugins</string>
-    <string name="settings">Settings</string>
-    <string name="search_label_plugin">Search Plugin</string>
-    <string name="permission_denied">Permission Denied</string>
-    <string name="ascending">Ascending</string>
-    <string name="descending">Descending</string>
-    <string name="name">Name</string>
-    <string name="size">Size</string>
-    <string name="enable">Enable</string>
-    <string name="action">Action</string>
-    <string name="web_ui">WebUI</string>
-    <string name="filter_settings">Filter Settings</string>
-    <string name="enable_developer_mode">Enable Developer Mode</string>
-    <string name="enable_developer_mode_msg">Show hidden settings and debug info relevant only for developers.</string>
-    <string name="web_ui_configuration">WebUI Configuration</string>
-    <string name="add_web_ui_shortcut">Add WebUI Shortcut</string>
-    <string name="add_web_ui_shortcut_msg">Add WebUI shortcut of this plugin to your homescreen</string>
-    <string name="plugin_version">Version</string>
-    <string name="plugin_author">Author</string>
-    <string name="plugin_id">ID</string>
-    <string name="plugin_version_code">VersionCode</string>
-    <string name="plugin_axeron_support">AxeronSupport</string>
-    <string name="plugin_update_json">UpdateJson</string>
-    <string name="plugin_update_json_empty">Empty</string>
-    <string name="ignite">Ignite</string>
-    <string name="what_is_ignite">What Is Ignite?</string>
-    <string name="what_is_ignite_msg"><![CDATA[Ignite was a replace method of reboot in AxManager, you can ignite on Home > Reignite]]></string>
-    <string name="understand">I Understand</string>
-    <string name="re_ignite_now">Re-ignite now</string>
-    <string name="install">Install</string>
-    <string name="uninstall">Uninstall</string>
-    <string name="disable">Disable</string>
-    <string name="update">Update</string>
-    <string name="open">Open</string>
-    <string name="restore">Restore</string>
-    <string name="failed_enable_plugin">Failed to enable plugin: %s</string>
-    <string name="failed_disable_plugin">Failed to disable plugin: %s</string>
-    <string name="changelog">Changelog</string>
-    <string name="downloading_plugin">Downloading plugin: %s</string>
-    <string name="start_downloading_plugin">Start downloading plugin: %s</string>
-    <string name="fetch_changelog_failed">Fetch changelog failed: %s</string>
-    <string name="ask_uninstall_plugin">Uninstall Plugin?</string>
-    <string name="cancel">Cancel</string>
-    <string name="uninstall_plugin_confirmation">Are you sure you want to uninstall plugin %s?</string>
-    <string name="failed_to_uninstall_plugin">Failed to uninstall plugin: %s</string>
-    <string name="plugin_uninstalled">%s uninstalled</string>
-    <string name="restart_service">Restart Service</string>
-    <string name="ask_restore_plugin">Restore Plugin?</string>
-    <string name="restore_plugin_confirmation">Are you sure you want to restore plugin %s?</string>
-    <string name="no_plugin_installed">No plugin installed</string>
-    <string name="activate">Activate</string>
-    <string name="activate_by_tcp">Activate by TCP Debugging</string>
-    <string name="activate_by_tcp_desc">You can Activate using TCP debugging, without connecting to a computer.</string>
-    <string name="tcp_port">TCP Port</string>
-    <string name="tcp_port_value">TCP Port: %d</string>
-    <string name="connect_tcp_debugging">Connect to TCP</string>
-    <string name="stop_tcp_debugging">Stop TCP</string>
-    <string name="enable_wireless_debugging">Enable Wireless Debugging</string>
-    <string name="enable_wireless_debugging_msg">Please enable \"Wireless debugging\" in \"Developer options\". \"Wireless debugging\" is automatically disabled when network changes.\n\nNote, do not disable \"Developer options\" or \"USB debugging\", or AxManager will be stopped.</string>
-    <string name="open_developer_opt">Developer</string>
-    <string name="step_by_step">Step-by-Step</string>
-    <string name="instruction">Instruction</string>
-    <string name="enable_notification">Enable Notification</string>
-    <string name="start_pairing">Start Pairing</string>
-    <string name="activate_by_root">Start (for rooted devices)</string>
-    <string name="activate_by_root_msg"><![CDATA[In addition, AxManager can be started automatically on boot. If not, please check if your system or third-party tools have restricted AxManager.<br>You can refer to %s.]]></string>
-    <string name="adb_tcp_not_ready">ADB TCP not ready on port %d</string>
-    <string name="adb_tcp_stopped">Stop ADB TCP Success</string>
-    <string name="failed_to_stop_adb_tcp">Failed to stop ADB TCP</string>
-    <string name="adb_is_not_enabled">ADB is not enabled</string>
-    <string name="failed_to_connect_adb_client">Failed to connect to ADB Client</string>
-    <string name="adb_client_connected">ADB client connected</string>
-    <string name="adb_failed_to_switch_tcp">Failed to switching to TCP</string>
-    <string name="adb_failed_to_auto_active">Failed to auto activate ADB</string>
-    <string name="adb_failed_to_get_port">Failed to get Port</string>
-    <string name="wifi_failed_to_connect">Failed to connect to Wifi</string>
-    <string name="adb_wifi_failed_to_auto_active">Failed to auto activate ADB Wireless</string>
-    <string name="failed_to_emit_port">Failed to emit port</string>
-    <string name="system_default">System Default</string>
-    <string name="settings_language">Language Settings</string>
-    <string name="auto_theme">Auto Theme</string>
-    <string name="auto_theme_desc">Select theme automatically</string>
-    <string name="dynamic_color">Dynamic Color</string>
-    <string name="dynamic_color_desc">Select colors dynamically</string>
-    <string name="color_palette">Color Palette</string>
-    <string name="palette_overridden_by_dynamic">Overridden by Dynamic Color</string>
-    <string name="customize_color_palette">Customize primary color</string>
-    <string name="current_color_palette">Current Color:</string>
-    <string name="appearance">Appearance</string>
-    <string name="enable_debugging_webview">Enable Debugging WebView</string>
-    <string name="enable_debugging_webview_msg">Used to enable features for WebUI debugging, Enable when needed</string>
-    <string name="developer">Developer</string>
-    <string name="close">Close</string>
-    <string name="log_saved_to">Log saved to %s</string>
-    <string name="failed_to_save_log">Failed to save logs: %s</string>
-    <string name="ask_install_plugin">Install Plugin?</string>
-    <string name="ask_install_plugin_msg">The following modules will be installed:</string>
-    <string name="auto_enable_plugin">Auto enabled after install</string>
-    <string name="manual_enable_plugin">Will remain disabled</string>
-    <string name="log_error_code">Error code: %d.\n %s Please save and check the log.\n</string>
-    <string name="re_ignite_and_close"><![CDATA[Re-ignite & Close]]></string>
-    <string name="restart_and_close"><![CDATA[Restart & Close]]></string>
-    <string name="flashing">Flashing</string>
-    <string name="success">Success</string>
-    <string name="failed">Failed</string>
-    <string name="idle">Idle</string>
-    <string name="support_me">Support Me</string>
-    <string name="support_me_msg">AxManager is completely free and open-source. If you find it useful, please follow the project and consider giving it a star on GitHub.</string>
-    <string name="learn_more">Learn AxManager</string>
-    <string name="learn_more_msg">Learn how to use AxManager and how to make a plugin</string>
-    <string name="updating">Updating…</string>
-    <string name="server_updating_version" formatted="false"><![CDATA[Updating: %d > %d]]></string>
-    <string name="version_pid" formatted="false">Version: %d | Pid: %d</string>
-    <string name="day_singular">Day</string>
-    <string name="day_plural">Days</string>
-    <string name="home_need_fix">Need extra step</string>
-    <string name="home_need_fix_msg">Click to see how to fix</string>
-    <string name="home_not_running">Need to Activate</string>
-    <string name="home_not_running_msg">Click to activating AxManager</string>
-    <string name="home_update">Need Re-Activate</string>
-    <string name="new_version_available">New version %s is available, click to update.</string>
-    <string name="android_version">Android Version</string>
-    <string name="abi_supported">ABI Supported</string>
-    <string name="selinux_context">SELinux Context</string>
-    <string name="report_issue">Having Trouble?</string>
-    <string name="report_issue_msg">Encountered a bug or have feedback?</string>
-    <string name="report_issue_msg2">Report it as soon as possible!</string>
-    <string name="privilege_manager">Privilege Manager</string>
-    <string name="search_label_apps">Search Apps</string>
-    <string name="quick_shell">QuickShell</string>
-    <string name="quick_shell_short">QShell</string>
-    <string name="quick_shell_not_supported">Please activate AxManager first</string>
-    <string name="save">Save</string>
-    <string name="exec">Exec</string>
-    <string name="send">Send</string>
-    <string name="copy">Copy</string>
-    <string name="copied">Copied</string>
-    <string name="start">Start</string>
-    <string name="output_filter">Output Filter</string>
-    <string name="filter_output_desc">Filter output to show</string>
-    <string name="save_log_filter">Save Log Filter</string>
-    <string name="filter_save_log_desc">Filter log to save</string>
-    <string name="block_key_event">Key Event Blocker</string>
-    <string name="block_key_event_desc">Block selected key event</string>
-    <string name="shell_restriction">Shell Restriction</string>
-    <string name="shell_restriction_desc">This feature will restrict background processing.</string>
-    <string name="compat_mode">Compatibility Mode</string>
-    <string name="compat_mode_desc">Starts each session through the bundled busybox (setsid + sh) instead of the system\'s. Your commands still run in /system/bin/sh, and which tools they use follows PATH (Prefer System Binaries). Turn it off if sessions fail to start.</string>
-    <string name="prefer_system_binaries">Prefer System Binaries</string>
-    <string name="prefer_system_binaries_desc">Put Android built-in binaries before Axeron/busybox in PATH, so commands in QuickShell use the system versions.</string>
-    <string name="privilege_empty_title">Nothing here yet</string>
-    <string name="privilege_empty_desc">Installed user apps will show up here to manage.</string>
-    <string name="server_uid">Server UID</string>
-    <string name="server_mode">Server Mode</string>
-    <string name="server_version">Server Version</string>
-    <string name="privilege_grant">Axeron permission</string>
-    <!-- Axeron permission states: list label, choice label, what the server does -->
-    <string name="privilege_access_allowed">Allowed</string>
-    <string name="privilege_access_ask">Ask (default)</string>
-    <string name="privilege_access_denied">Denied</string>
-    <string name="privilege_access_allowed_desc">Uses the Axeron environment without asking.</string>
-    <string name="privilege_access_ask_desc">Asks you each time it requests access; "allow once" lasts until the app is closed.</string>
-    <string name="privilege_access_denied_desc">Refused at once, with no dialog.</string>
-    <string name="privilege_access_sheet_desc">What happens when this app asks to use the Axeron environment. Leaving Allowed stops the app.</string>
-    <string name="privilege_launch">Open app</string>
-    <string name="privilege_enable_app">Enable app</string>
-    <string name="privilege_disabled_tag">Disabled · %s</string>
-    <string name="privilege_launch_failed">Can\'t open %s</string>
-    <string name="privilege_more_soon">More per-app options will appear here in a future update.</string>
-    <string name="uid_label">UID</string>
-    <string name="package_label">Package</string>
-    <string name="status_label">Status</string>
-    <string name="sort_order">Order</string>
-    <string name="sort_by">Sort by</string>
-    <string name="web_ui_more_soon">More WebUI options soon</string>
-    <string name="web_ui_more_soon_desc">This section is reserved for upcoming WebUI features.</string>
-    <string name="privilege_filter_show">Show</string>
-    <string name="privilege_filter_installed">Installed</string>
-    <string name="privilege_filter_system">System</string>
-    <string name="privilege_filter_shizuku">Shizuku</string>
-    <string name="privilege_filter_count">%d apps</string>
-    <string name="privilege_filter_access">Access</string>
-    <string name="privilege_filter_all">All</string>
-    <string name="privilege_filter_desc">Choose which apps appear and how they are sorted.</string>
-    <string name="plugin_filter_desc">Choose how plugins are sorted.</string>
-    <string name="webui_shortcut_title">Add to Home Screen</string>
-    <string name="webui_shortcut_desc">Pick a name and an icon for this WebUI shortcut.</string>
-    <string name="shortcut_name">Shortcut name</string>
-    <string name="shortcut_icon">Icon</string>
-    <string name="shortcut_icon_banner">Banner</string>
-    <string name="shortcut_icon_initials">Initials</string>
-    <string name="shortcut_icon_gallery">Gallery</string>
-    <string name="shortcut_icon_no_banner">No banner</string>
-    <string name="shortcut_icon_pick">Pick an image</string>
-    <string name="shortcut_add">Add shortcut</string>
-    <string name="shortcut_updated">Shortcut updated</string>
-    <string name="shortcut_not_supported">Your launcher doesn\'t support pinned shortcuts</string>
-    <string name="shortcut_failed">Couldn\'t add the shortcut</string>
-    <string name="shortcut_added">\"%s\" added to the home screen</string>
-    <string name="shortcut_plugin_uninstalled">This plugin has been uninstalled</string>
-    <string name="webui_service_not_running">AxManager isn\'t active yet</string>
-    <string name="webui_plugin_removed">This plugin is being removed</string>
-    <string name="webui_plugin_disabled">This plugin is disabled</string>
-    <string name="webui_plugin_no_webui">This plugin has no WebUI</string>
-    <string name="shortcut_permission_title">Allow home screen shortcuts</string>
-    <string name="shortcut_permission_msg">Your system is blocking AxManager from adding shortcuts to the home screen. Open AxManager\'s permission settings, allow \"Home screen shortcuts\", then try again.</string>
-    <string name="boot_watchdog_channel">Start after reboot</string>
-    <string name="boot_watchdog_title">Starting AxManager</string>
-    <string name="boot_watchdog_progress">Step %1$d of %2$d</string>
-    <string name="boot_watchdog_step_wifi">Waiting for Wi-Fi — turn it on</string>
-    <string name="boot_watchdog_step_wireless_debugging">Turning on wireless debugging</string>
-    <string name="boot_watchdog_step_port">Looking up the wireless debugging port</string>
-    <string name="boot_watchdog_step_connect">Connecting to adbd</string>
-    <string name="boot_watchdog_step_starter">Starting the server</string>
-    <string name="boot_watchdog_step_server">Waiting for the server to connect</string>
-    <string name="boot_watchdog_done">AxManager is active</string>
-    <string name="boot_watchdog_failed">Couldn\'t start AxManager</string>
-    <string name="boot_watchdog_wifi_timeout">Wi-Fi wasn\'t turned on in time</string>
-    <string name="boot_watchdog_timeout">The server didn\'t come up in time</string>
-    <string name="boot_watchdog_action_wifi">Open Wi-Fi</string>
-    <string name="boot_watchdog_action_retry">Retry</string>
-    <string name="activate_access_secure">Secure</string>
-    <string name="activate_access_system">System</string>
-    <string name="activate_access_granted">Granted</string>
-    <string name="activate_access_missing">Not granted</string>
-    <string name="activate_section_this_device">This device</string>
-    <string name="activate_section_other_device">Another device</string>
-    <string name="adb_tcp_not_active">TCP debugging isn\'t active</string>
-    <string name="tcp_debugging">TCP Debugging</string>
-    <string name="tcp_will_stop_notice">TCP/IP is on but TCP mode is off — the next wireless debugging activation will turn TCP/IP off.</string>
-    <string name="activation_auto_close">Closing in %d s</string>
-    <string name="activation_running">Activating…</string>
-    <string name="activation_success">AxManager is running</string>
-    <string name="activation_failed">Activation failed</string>
-    <string name="activation_copy_log">Copy log</string>
-    <string name="command_running">Running…</string>
-    <string name="command_success">Completed</string>
-    <string name="command_failed">Failed</string>
-    <string name="command_exit_code">exit %d</string>
-    <string name="command_waiting_output">Waiting for output…</string>
-    <string name="command_word_wrap">Word wrap</string>
-    <string name="terminal_scroll_top">Scroll to top</string>
-    <string name="terminal_scroll_bottom">Scroll to bottom</string>
-    <string name="terminal_line_short">Ln</string>
-    <string name="terminal_goto_title">Go to line</string>
-    <string name="terminal_goto_range">Lines %1$d–%2$d · line or line:column</string>
-    <string name="terminal_goto">Go</string>
-    <string name="terminal_search">Search output</string>
-    <string name="terminal_search_hint">Find in output</string>
-    <string name="terminal_search_previous">Previous match</string>
-    <string name="terminal_search_next">Next match</string>
-    <string name="terminal_select_all">Select all</string>
-    <string name="terminal_auto_scroll">Auto-scroll</string>
-    <string name="terminal_auto_scroll_desc">Follow new output while at the bottom</string>
-    <string name="terminal_copy_truncated">Copied the first %d characters</string>
-    <string name="terminal_view_options">Output view</string>
-    <string name="terminal_line_numbers">Line numbers</string>
-    <string name="terminal_line_numbers_desc">Show the line number beside each line</string>
-    <string name="terminal_text_size">Text size</string>
-    <string name="activation_error_count">%d errors</string>
-    <string name="activation_server_timeout">The starter ran, but the AxManager server didn\'t connect. Check the log above.</string>
-    <string name="activation_pairing_started">Pairing started — follow the notification to pair, then try again.</string>
-    <string name="activation_tcp_stop">Stop TCP debugging</string>
-    <string name="activate_by_otg">Activate via OTG</string>
-    <string name="activate_by_otg_desc">Use this phone as the computer: connect another phone with an OTG cable and start AxManager on it.</string>
-    <string name="otg_not_supported">This phone doesn\'t support USB host (OTG).</string>
-    <string name="otg_open">Start OTG</string>
-    <string name="otg_steps_title">On the other phone</string>
-    <string name="otg_steps">1. Install AxManager\n2. Turn on USB debugging\n3. Open Activate via OTG there and choose Target (shows its progress)\n4. Connect both phones with an OTG cable\n5. Tap \"Allow\" when asked about USB debugging</string>
-    <string name="otg_sheet_desc">Open this on both phones and pick a role on each: the computer activates the target.</string>
-    <string name="otg_role_title">This phone</string>
-    <string name="otg_role_computer">Computer</string>
-    <string name="otg_role_computer_desc">Activates the other phone</string>
-    <string name="otg_role_target">Target</string>
-    <string name="otg_role_target_desc">Gets activated</string>
-    <string name="otg_role_unsupported">No USB host support</string>
-    <string name="otg_target_only">This phone can only be the target (no USB host support).</string>
-    <string name="otg_no_device_hint">Using a USB-C to USB-C cable? The other phone may have become the host. Open the USB notification on either phone and set \"USB controlled by\" so this phone is in control.</string>
-    <string name="otg_target_status_waiting">Waiting for the computer phone…</string>
-    <string name="otg_target_status_linked">Connected — waiting for activation</string>
-    <string name="otg_target_status_host">This phone became the USB host</string>
-    <string name="otg_target_status_done">AxManager is active on this phone</string>
-    <string name="otg_target_host_warning">The other phone must be in control of USB. Open the USB notification and set \"USB controlled by\" to the connected device.</string>
-    <string name="otg_target_check_debugging">USB debugging is on</string>
-    <string name="otg_target_check_debugging_off">USB debugging is off</string>
-    <string name="otg_target_open_dev">Open</string>
-    <string name="otg_target_check_link">Connected to the computer phone</string>
-    <string name="otg_target_check_cable">Cable connected, waiting for the debugging link</string>
-    <string name="otg_target_check_waiting_cable">Waiting for the cable</string>
-    <string name="otg_target_check_server">AxManager is running on this phone</string>
-    <string name="otg_target_check_server_waiting">Waiting for the computer phone to start AxManager</string>
-    <string name="otg_status_scanning">Looking for a device…</string>
-    <string name="otg_status_no_device">No device found. Check the cable and USB debugging.</string>
-    <string name="otg_status_found">Ready: %s</string>
-    <string name="otg_status_connecting">Connecting… check the other phone for a prompt</string>
-    <string name="otg_status_activating">Starting AxManager on the other phone…</string>
-    <string name="otg_status_success">AxManager is active on the other phone</string>
-    <string name="otg_failed_permission">USB access wasn\'t allowed</string>
-    <string name="otg_failed_connection">Connection failed. Replug the cable and try again.</string>
-    <string name="otg_failed_not_installed">AxManager isn\'t installed on the other phone</string>
-    <string name="otg_failed_start">AxManager couldn\'t start on the other phone</string>
-    <string name="otg_scan">Scan again</string>
-    <string name="otg_activate">Activate</string>
-    <string name="home_badge_stopped">Stopped</string>
-    <string name="home_badge_action">Action needed</string>
-    <string name="home_updating_msg">Replacing the server with the new version…</string>
-    <string name="home_strip_last_method">Last: %s</string>
-    <string name="home_strip_boot">Boot</string>
-    <string name="home_strip_on">On</string>
-    <string name="home_strip_off">Off</string>
-    <string name="home_method_adb">ADB</string>
-    <string name="home_method_root">Root</string>
-    <string name="home_method_root_shell">Root (shell)</string>
-    <string name="home_method_never">never started</string>
-    <string name="home_section_device">Device Information</string>
-    <string name="home_section_help">Help &amp; Support</string>
-    <string name="device_model">Device</string>
-    <string name="security_patch">Security Patch</string>
-    <string name="kernel_version">Kernel</string>
-    <string name="settings_section_environment">Environment</string>
-    <string name="settings_section_general">General</string>
-    <string name="settings_section_maintenance">Maintenance</string>
-    <string name="settings_section_more">More</string>
-    <string name="axeron_permission">AX-Permission Intercept</string>
-    <string name="axeron_permission_desc">Intercept permission manager built on Shizuku-API using Ax-Environment</string>
-    <string name="plugin_dev_info_title">Developer info</string>
-    <string name="plugin_dev_info_unavailable">Server info is unavailable. Is the server running?</string>
-    <string name="plugin_dev_info_server">Server</string>
-    <string name="plugin_dev_info_paths">Paths (as plugin scripts see them)</string>
-    <string name="plugin_dev_info_plugins">Plugins</string>
-    <string name="plugin_dev_info_counts">%1$d installed · %2$d enabled · %3$d waiting for re-ignite</string>
-    <string name="plugin_dev_info_marker">Process marker</string>
-    <string name="plugin_dev_info_on">On</string>
-    <string name="plugin_dev_info_off">Off</string>
-    <string name="plugin_dev_info_hint">Tap a value to copy it. Every process a plugin starts carries the marker, so it is stopped with the plugin.</string>
-    <string name="stealth">AX-Stealth Mode</string>
-    <string name="stealth_desc">Apps you haven\'t allowed can\'t see AxManager.</string>
-    <string name="stealth_detail">While on:\n• An app you haven\'t allowed gets no permission dialog and no answer. To it, AxManager isn\'t installed.\n• Shizuku clients through Permission Intercept are included: they get no binder until you allow them.\n• Allow a new app from the app list in AxManager; it connects right away.\n\nNot affected: apps you already allowed keep working.\n\nAxManager itself still shows in the launcher, and to apps that can list every installed app.</string>
-    <string name="stop_plugins_with_server">Stop plugins with the server</string>
-    <string name="stop_plugins_with_server_desc">Plugins stop when the server stops.</string>
-    <string name="stop_plugins_with_server_detail">While on:\n• Shutdown and Restart from AxManager stop every plugin first, shown in their log. Restart then ignites them again.\n• If the server dies any other way, plugins are stopped right after.\n\nOff: plugins keep running on their own when the server stops.</string>
-    <string name="settings_about">About %1$s</string>
-    <string name="settings_env_locked">Set by AxManager or Android. It is shown here, but can\'t be changed.</string>
-    <string name="settings_env_ref_kept">Always kept</string>
-    <string name="settings_env_ref_desc">$%1$s stands for the default %1$s that AxManager and Android set, listed below in order. It can\'t be removed: your entries only go before or after it.</string>
-    <string name="settings_env_before">Before $%1$s</string>
-    <string name="settings_env_before_hint">Looked in first, ahead of the default. Separate entries with \":\".</string>
-    <string name="settings_env_after">After $%1$s</string>
-    <string name="settings_env_after_hint">Looked in last, after the default. Separate entries with \":\".</string>
-    <string name="settings_env_badge_locked">Locked</string>
-    <string name="settings_env_badge_before">+%d before</string>
-    <string name="settings_env_badge_after">+%d after</string>
-    <string name="settings_env_nothing_added">Nothing added: $%1$s is used as it is.</string>
+<!-- Axeron permission states: list label, choice label, what the server does -->
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <plurals name="settings_env_added">
         <item quantity="one">%d entry added to the default</item>
         <item quantity="other">%d entries added to the default</item>
     </plurals>
-    <string name="server_shutdown">Stopping the server</string>
-    <string name="server_restart">Restarting the server</string>
-    <string name="axeron_permission_shizuku_missing">Some older Shizuku apps (e.g. old ZArchiver) only connect when the Shizuku app is installed. Install it if such an app can\'t find Shizuku; it doesn\'t need to be started.</string>
-    <string name="tcp_mode">TCP Mode</string>
-    <string name="tcp_mode_desc">Allows AxManager to restart without Wi-Fi (AxManager must have started once since reboot)</string>
-    <string name="invalid_port">Port must be between 1024 and 65535</string>
-    <string name="reactive_to_apply">Re-Activate to apply changes</string>
-    <string name="active_on_boot">Activate on Boot</string>
-    <string name="failed_to_start">Failed to start</string>
-    <string name="activate_success">Activate Successfully</string>
-    <string name="please_wait">Please wait…</string>
-    <string name="view_command_message">`%s`\n\nThere are some other considerations, please confirm that you have read the help first.</string>
-    <string name="activate_by_computer">Start by connecting to a computer</string>
-    <string name="activate_by_computer_desc">For devices without root, you need to use adb to start AxManager (requires computer connection). This process needs to be repeated every time the device restarted.</string>
-    <string name="activate_by_wireless">Start via Wireless Debugging</string>
-    <string name="activate_by_wireless_desc">On Android 11 or above, you can enable Wireless debugging and start AxManager directly from your device, without connecting to a computer.\n\nPlease view step-by-step guide first.</string>
-    <string name="view_command">View Command</string>
-    <string name="share_command">Share Command</string>
-    <string name="active_on_boot_desc">Auto activate AxManager on boot (Root / ADB on Android 11+ (Experimental))</string>
-    <string name="ignite_when_relog">Relog to Ignite</string>
-    <string name="ignite_when_relog_desc">When you relog AxManager will Re-Ignite</string>
-    <string name="reset_path">Reset AxManager</string>
-    <string name="reset_path_desc">This action will disable and remove all of your plugins</string>
-    <string name="ask_reset_path">Reset AxManager Now?</string>
-    <string name="ask_reset_path_desc">This action will disable and remove all of your plugins\n\nat %s</string>
-    <string name="reset">Reset</string>
-    <string name="settings_editor">Settings Editor</string>
-    <string name="process_manager">Process Manager</string>
-    <string name="process_search">Search name, PID, user, package…</string>
-    <string name="process_pause">Pause live refresh</string>
-    <string name="process_resume">Resume live refresh</string>
-    <string name="process_options">Sort &amp; filter</string>
-    <string name="process_count">%1$d of %2$d processes</string>
-    <string name="process_empty">No matching process</string>
-    <string name="process_empty_desc">Change the search or clear the filter.</string>
-    <string name="process_tree">Tree</string>
-    <string name="process_apps_only">Apps</string>
-    <string name="process_from_server">From AxManager</string>
-    <string name="process_filter">Filter</string>
-    <string name="process_category_system">System</string>
-    <string name="process_category_kernel">Kernel</string>
-    <string name="process_state_running">Running</string>
-    <string name="process_state_sleeping">Sleeping</string>
-    <string name="process_state_disk">Disk wait</string>
-    <string name="process_state_zombie">Zombie</string>
-    <string name="process_state_stopped">Stopped</string>
-    <string name="process_state_idle">Idle</string>
-    <string name="process_filter_clear">Clear filter</string>
-    <string name="process_new">NEW</string>
-    <string name="process_gone">exited</string>
-    <string name="process_copied">Copied</string>
-    <string name="process_copy_pid">Copy PID</string>
-    <string name="process_copy_cmdline">Copy command line</string>
-    <string name="process_show_children">Show children</string>
-    <string name="process_same_group">Same process group</string>
-    <string name="process_same_uid">Same UID</string>
-    <string name="process_signal_term">Terminate (SIGTERM)</string>
-    <string name="process_signal_kill">Kill (SIGKILL)</string>
-    <string name="process_signal_confirm">Send signal?</string>
-    <string name="process_signal_sent">%1$s sent to %2$s</string>
-    <string name="process_send">Send</string>
-    <string name="process_signals">Signals</string>
-    <string name="process_whole_group">Whole group (%d)</string>
-    <string name="process_force_stop">Force stop %s</string>
-    <string name="process_force_stopped">%s stopped</string>
-    <string name="process_sort">Sort by</string>
-    <string name="process_state">State</string>
-    <string name="process_min_rss">Min RSS (MB)</string>
-    <string name="process_max_rss">Max RSS (MB)</string>
-    <string name="process_interval">Refresh every</string>
-    <string name="process_interval_desc">How often the list updates while live refresh runs. Shorter catches short-lived processes; longer saves battery.</string>
-    <string name="process_interval_seconds">%ds</string>
-    <string name="process_options_desc">Order the list and narrow it down. Filters add up: a process must match all of them.</string>
-    <string name="process_sort_pid">PID</string>
-    <string name="process_sort_pid_hint">Start order: newest is highest</string>
-    <string name="process_sort_name">Name</string>
-    <string name="process_sort_name_hint">App label or process name</string>
-    <string name="process_sort_rss">Memory (RSS)</string>
-    <string name="process_sort_rss_hint">RAM in use right now</string>
-    <string name="process_sort_vsz">Virtual (VSZ)</string>
-    <string name="process_sort_vsz_hint">Address space reserved</string>
-    <string name="process_sort_cpu">CPU</string>
-    <string name="process_sort_cpu_hint">Average since it started</string>
-    <string name="process_sort_uid">Owner (UID)</string>
-    <string name="process_sort_uid_hint">Groups processes by owner</string>
-    <string name="process_filter_ids">Process IDs</string>
-    <string name="process_filter_ids_desc">Every process has numbers that tie it to others. Leave a field empty to ignore it.</string>
-    <string name="process_filter_pid_hint">Exactly one process</string>
-    <string name="process_filter_ppid_hint">Children of this process (processes it started)</string>
-    <string name="process_filter_pgid_hint">One process group, e.g. a shell pipeline or an app and its helpers</string>
-    <string name="process_filter_uid_hint">Owner: 0 root, 1000 system, 2000 shell, 10000+ apps</string>
-    <string name="process_filter_memory">Memory</string>
-    <string name="process_filter_memory_desc">Physical memory (RSS) in MB. Use Min to find heavy processes.</string>
-    <string name="process_state_filter_desc">What the process is doing at the moment of the snapshot. Most processes sleep, waiting for work.</string>
-    <string name="process_show_children_note">Processes started by PID %d</string>
-    <string name="process_same_group_note">Everything in group %d</string>
-    <string name="process_same_uid_note">Everything owned by %1$s (%2$d)</string>
-    <string name="process_reload">Reload</string>
-    <string name="process_section_usage">Usage</string>
-    <string name="process_stat_rss">Memory (RSS)</string>
-    <string name="process_stat_rss_hint">RAM it holds right now</string>
-    <string name="process_stat_vsz">Virtual (VSZ)</string>
-    <string name="process_stat_vsz_hint">Address space reserved, mostly not real RAM</string>
-    <string name="process_stat_swap">Swap</string>
-    <string name="process_stat_swap_hint">Moved out of RAM to swap or zRAM</string>
-    <string name="process_stat_threads">Threads</string>
-    <string name="process_stat_threads_hint">Tasks running in parallel inside it</string>
-    <string name="process_stat_cpu">CPU (average)</string>
-    <string name="process_stat_cpu_hint">Share of one core since it started, not right now</string>
-    <string name="process_stat_cpu_time">CPU time</string>
-    <string name="process_stat_cpu_time_hint">Total processor time used</string>
-    <string name="process_stat_uptime">Running for</string>
-    <string name="process_stat_uptime_hint">Since start, [days-]hh:mm:ss</string>
-    <string name="process_stat_oom">Kill priority (oom_score_adj)</string>
-    <string name="process_oom_never">Never killed for memory (core system)</string>
-    <string name="process_oom_system">Important system process</string>
-    <string name="process_oom_foreground">App on screen: killed last</string>
-    <string name="process_oom_visible">Visible app</string>
-    <string name="process_oom_perceptible">Noticeable in background (music, navigation)</string>
-    <string name="process_oom_service">Background service</string>
-    <string name="process_oom_cached">Cached: killed first when RAM runs low</string>
-    <string name="process_section_identity">Identity</string>
-    <string name="process_info_pid">Unique number of this process while it runs</string>
-    <string name="process_info_ppid">Parent: the process that started this one</string>
-    <string name="process_info_pgid">Group: a signal sent to the group reaches every member</string>
-    <string name="process_info_uid">Owner. 0 root, 1000 system, 2000 shell, 10000+ apps</string>
-    <string name="process_info_app">App</string>
-    <string name="process_info_selinux">Security context: decides what it may access</string>
-    <string name="process_info_policy">Scheduling group</string>
-    <string name="process_info_policy_desc">How much CPU time Android gives it compared to others</string>
-    <string name="process_info_nice">Nice from -20 (most CPU) to 19 (least)</string>
-    <string name="process_info_exe">Program file</string>
-    <string name="process_info_cwd">Working folder</string>
-    <string name="process_policy_fg">foreground</string>
-    <string name="process_policy_bg">background, limited CPU</string>
-    <string name="process_policy_ta">top app, the one on screen</string>
-    <string name="process_policy_rs">restricted</string>
-    <string name="process_policy_audio">audio</string>
-    <string name="process_policy_rt">real-time</string>
-    <string name="process_section_cmdline">Command line</string>
-    <string name="process_cmdline_empty">Kernel threads have no command line</string>
-    <string name="process_signals_desc">A signal is a message from the kernel to the process. Tap one to send it; refused sends show the reason.</string>
-    <string name="process_whole_group_desc">Send to every process in this group, not just this one</string>
-    <string name="process_sig_term">Ask it to exit cleanly. It may save work first, or ignore it.</string>
-    <string name="process_sig_kill">End it at once. Cannot be caught or ignored; nothing is saved.</string>
-    <string name="process_sig_int">Interrupt, like Ctrl+C in a terminal.</string>
-    <string name="process_sig_hup">Hang up. Daemons often reload their config; others exit.</string>
-    <string name="process_sig_quit">Android apps write a stack dump to /data/anr; others exit.</string>
-    <string name="process_sig_stop">Freeze it. Cannot be ignored; CONT resumes it.</string>
-    <string name="process_sig_cont">Resume a frozen process.</string>
-    <string name="process_sig_usr">Free for the program to use; its meaning depends on the program.</string>
-    <string name="process_section_app">App</string>
-    <string name="process_force_stop_desc">Force stop ends every process of the app and stops its alarms and jobs until it is opened again.</string>
-    <string name="process_section_internals">From /proc</string>
-    <string name="process_env">Environment</string>
-    <string name="process_env_desc">Variables the process started with</string>
-    <string name="process_fds">Open files</string>
-    <string name="process_fds_desc">Files, sockets and pipes it holds open</string>
-    <string name="process_fds_summary">%1$d files · %2$d sockets · %3$d pipes · %4$d other</string>
-    <string name="process_limits">Limits</string>
-    <string name="process_limits_desc">Resource caps the kernel enforces</string>
-    <string name="process_limits_soft_hard">soft / hard</string>
-    <string name="process_cgroup_desc">Control groups Android uses to share CPU and memory</string>
-    <string name="process_status_desc">Everything the kernel reports about it</string>
-    <string name="process_show_all">Show all %d</string>
-    <string name="process_show_less">Show less</string>
-    <string name="process_state_running_desc">Using the CPU now, or ready to.</string>
-    <string name="process_state_sleeping_desc">Waiting for something to do (input, a timer, data). The normal state.</string>
-    <string name="process_state_disk_desc">Waiting on storage or hardware; cannot be interrupted until that finishes.</string>
-    <string name="process_state_zombie_desc">Already exited; its parent has not collected the exit status yet. Holds no memory.</string>
-    <string name="process_state_stopped_desc">Frozen by a signal or a debugger. SIGCONT resumes it.</string>
-    <string name="process_state_idle_desc">Kernel thread with nothing to do.</string>
-    <string name="developer_and_maintainer">Developer | Maintainer</string>
-    <string name="github">GitHub</string>
-    <string name="telegram">Telegram</string>
-    <string name="ask_remove_settings">Remove Settings Now?</string>
-    <string name="ask_remove_settings_msg">This action will remove this setting permanently</string>
-    <string name="remove">Remove</string>
-    <string name="failed_to_remove_settings">Failed to remove settings</string>
-    <string name="key_copied">Key Copied</string>
-    <string name="value_copied">Value Copied</string>
-    <string name="failed_to_save_settings">Failed to save settings</string>
-    <string name="add_key_settings">Add Key</string>
-    <string name="add_value_settings">Add Value</string>
-    <string name="edit_value_settings">Edit Value</string>
-    <string name="settings_search">Search key or value</string>
-    <string name="settings_tab_all">All</string>
-    <string name="settings_tab_global">Global</string>
-    <string name="settings_tab_secure">Secure</string>
-    <string name="settings_tab_system">System</string>
-    <string name="settings_tab_props">Props</string>
-    <string name="settings_tab_env">Environment</string>
-    <string name="settings_overview">Overview</string>
-    <string name="settings_overview_desc">Entries per source. Tap one to open it.</string>
-    <string name="settings_count">%d entries</string>
-    <string name="settings_count_matched">%1$d of %2$d match</string>
-    <string name="settings_empty">No settings found</string>
-    <string name="settings_empty_desc">Nothing matches the search, or this source is empty.</string>
-    <string name="settings_empty_value">(empty)</string>
-    <string name="settings_add_title">Add setting</string>
-    <string name="settings_edit_title">Edit setting</string>
-    <string name="settings_source">Source</string>
-    <string name="settings_key">Key</string>
-    <string name="settings_value">Value</string>
-    <string name="settings_value_modified">Modified · tap reset to restore the current value</string>
-    <string name="settings_reset_value">Reset</string>
-    <string name="countdown_cancels_in">Cancels in %d s</string>
-    <string name="privilege_actions">Actions</string>
-    <string name="privilege_force_stop">Force stop</string>
-    <string name="privilege_force_stop_desc">Stop %s and all of its processes now? Unsaved work in it is lost.</string>
-    <string name="privilege_clear_cache">Clear cache</string>
-    <string name="privilege_clear_cache_desc">Delete the cached files of %s? The app rebuilds them as needed.</string>
-    <string name="privilege_clear_cache_partial">Cleared the external cache. The internal cache needs root.</string>
-    <string name="privilege_clear_data">Clear data</string>
-    <string name="privilege_clear_data_desc">Delete all data of %s: files, settings, accounts and databases. This can\'t be undone.</string>
-    <string name="privilege_uninstall">Uninstall</string>
-    <string name="privilege_uninstall_desc">Uninstall %s?</string>
-    <string name="privilege_uninstall_system_desc">%s is a system app. It is removed for this user only and can be restored later.</string>
-    <string name="privilege_keep_data">Keep app data and cache</string>
-    <string name="privilege_keep_data_desc">Reinstalling later picks up where it left off</string>
-    <string name="privilege_action_done">%s: done</string>
-    <string name="privilege_app_gone">%s is no longer installed</string>
-    <string name="privilege_action_failed">%1$s failed: %2$s</string>
-    <string name="privilege_needs_server">Needs the server running</string>
-    <string name="privilege_needs_root">not permitted in shell mode, needs root</string>
-    <string name="privilege_general">General</string>
-    <string name="privilege_battery_unrestricted">Unrestricted battery</string>
-    <string name="privilege_background_activity">Background activity</string>
-    <string name="privilege_app_enabled">App enabled</string>
-    <string name="privilege_battery_unrestricted_desc">Exempt from battery optimization, so Android doesn\'t delay or stop it while the device is idle.</string>
-    <string name="privilege_background_activity_desc">When off, Android stops the app from running in the background (RUN_ANY_IN_BACKGROUND).</string>
-    <string name="privilege_app_enabled_desc">When off, the app is disabled: hidden from the launcher and unable to run until enabled again. Its data is kept.</string>
-    <string name="special_access_overlay">Display over other apps</string>
-    <string name="special_access_overlay_desc">Lets the app draw on top of other apps, such as chat heads or floating windows.</string>
-    <string name="special_access_write_settings">Modify system settings</string>
-    <string name="special_access_write_settings_desc">Lets the app change system settings such as brightness, screen timeout or ringtone.</string>
-    <string name="special_access_usage">Usage access</string>
-    <string name="special_access_usage_desc">Lets the app see which other apps you use and how often, plus your carrier and language settings.</string>
-    <string name="special_access_all_files">All files access</string>
-    <string name="special_access_all_files_desc">Lets the app read, change and delete every file in shared storage, not only media.</string>
-    <string name="special_access_install">Install unknown apps</string>
-    <string name="special_access_install_desc">Lets the app install other apps from outside the app store.</string>
-    <string name="special_access_alarms">Alarms &amp; reminders</string>
-    <string name="special_access_alarms_desc">Lets the app set alarms and run time-critical actions at an exact time.</string>
-    <string name="special_access_media">Media management</string>
-    <string name="special_access_media_desc">Lets the app change or delete media files made by other apps without asking each time.</string>
-    <string name="special_access_full_screen">Full screen notifications</string>
-    <string name="special_access_full_screen_desc">Lets the app show notifications that take up the whole screen, like incoming calls or alarms.</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <!-- MIUI / HyperOS only -->
-    <string name="miui_op_autostart">Autostart</string>
-    <string name="miui_op_autostart_desc">Lets the system and other apps start this app when it isn\'t running. Off, it can\'t be woken from the background.</string>
-    <string name="miui_op_shortcut">Home screen shortcuts</string>
-    <string name="miui_op_shortcut_desc">Lets the app add shortcuts to the home screen; while off, its requests are dropped silently.</string>
-    <string name="miui_op_background_start">Open new windows while running in the background</string>
-    <string name="miui_op_background_start_desc">Lets the app open screens while it isn\'t in front.</string>
-    <string name="privilege_disable_app">Disable app</string>
-    <string name="privilege_disable_app_desc">Disable %s? It disappears from the launcher and can\'t run until enabled again.</string>
-    <string name="privilege_special_access">Special access</string>
-    <string name="privilege_uninstall_user_only_short">This user</string>
-    <string name="privilege_clear_cache_external_short">External</string>
-    <string name="privilege_permissions_other_short">Granted at install or by signature</string>
-    <string name="appop_package_mode_short">App mode</string>
-    <string name="appop_uid_mode_short">Uid-wide mode</string>
-    <string name="permission_kind_unknown_short">Undefined</string>
-    <string name="appop_mode_allow">Allow</string>
-    <string name="appop_mode_allow_desc">Always allowed</string>
-    <string name="appop_mode_foreground">Foreground only</string>
-    <string name="appop_mode_foreground_desc">Allowed only while the app is in use</string>
-    <string name="appop_mode_ignore">Ignore</string>
-    <string name="appop_mode_ignore_desc">Refused quietly: the app gets no error, just nothing</string>
-    <string name="appop_mode_deny">Deny</string>
-    <string name="appop_mode_deny_desc">Refused with an error, like turning it off in system Settings</string>
-    <string name="appop_mode_default">Default</string>
-    <string name="appop_mode_default_desc">Follows the permission grant, which ordinary apps don\'t hold</string>
-    <string name="appop_not_set">not set</string>
-    <string name="appop_target">Apply to</string>
-    <string name="appop_target_package">Package</string>
-    <string name="appop_target_uid">Whole uid</string>
-    <string name="appop_target_package_desc">This package only, as Settings does it. The uid-wide mode is checked first, so if it is anything but Default it is reset here, or this choice wouldn\'t take effect.</string>
-    <string name="appop_target_uid_desc">Every package that shares this uid. It is checked before the package mode and wins over it unless it is Default, which hands the decision back to the package mode. The package mode is left as it is.</string>
-    <string name="appop_uid_override">The uid-wide mode (%s) overrides the app mode, so the app mode has no effect. Picking a mode below resets it to Default.</string>
-    <string name="privilege_permissions">Permissions</string>
-    <string name="privilege_permissions_summary">%1$d of %2$d granted</string>
-    <string name="privilege_permissions_none">This app requests no permissions.</string>
-    <string name="privilege_permissions_other">Other permissions (%d)</string>
-    <string name="privilege_app_ops_other">Other app-ops (%d)</string>
-    <string name="privilege_app_ops_other_short">Everything else the system tracks for this app, the ROM\'s own included</string>
-    <string name="app_op_unknown_desc">Set by the system or this ROM; what it controls isn\'t known here.</string>
-    <string name="privilege_permission_failed">Couldn\'t change %1$s: %2$s</string>
-    <string name="permission_kind_runtime">Runtime</string>
-    <string name="permission_kind_development">Development</string>
-    <string name="permission_kind_special">Special access</string>
-    <string name="permission_kind_normal">Normal</string>
-    <string name="permission_kind_signature">Signature</string>
-    <string name="permission_granted">Granted</string>
-    <string name="permission_not_granted">Not granted</string>
-    <string name="home_wakelock">Wakelock</string>
-    <string name="home_signature">Signature</string>
-    <string name="home_signature_match">Match</string>
-    <string name="home_signature_mismatch">Mismatch</string>
-    <string name="home_signature_unverified">Unverified</string>
-    <string name="home_signature_binder">Server binder</string>
-    <string name="home_signature_server">Server trusts</string>
-    <string name="home_signature_this">This manager</string>
-    <string name="home_signature_called_back">Verified · %1$s</string>
-    <string name="home_signature_called_back_wrong">Not verified · %1$s</string>
-    <string name="home_signature_no_callback">No callback yet</string>
-    <string name="home_signature_match_msg">The server was started by a manager signed like this one.</string>
-    <string name="home_signature_mismatch_msg">The server was started by a manager with another signature. Restart it from this app.</string>
-    <string name="home_signature_unverified_msg">The binder has not called back as root or shell, so nothing it reports is trusted.</string>
-    <string name="home_signature_about">Whether the running server was started by a manager signed with the same certificate as this app, and whether the binder that answered is really the server\'s.</string>
-    <string name="home_signature_copy_hint">Tap a signature to copy it.</string>
-    <string name="quickshell_input_hint">Type a command</string>
-    <string name="quickshell_bookmark">Save snippet</string>
-    <string name="quickshell_bookmarks">Snippets</string>
-    <string name="quickshell_bookmark_saved">Saved to snippets</string>
-    <string name="quickshell_bookmarks_desc">Select text in the command or the output and pick Save snippet</string>
-    <string name="quickshell_bookmarks_empty">No snippets yet</string>
-    <string name="quickshell_insert">Insert</string>
-    <string name="quickshell_settings">Shell settings</string>
-    <string name="quickshell_snippets_count">%d saved</string>
-    <string name="quickshell_add_snippet">Add snippet</string>
-    <string name="quickshell_add_snippet_desc">A command or a whole script; long ones scroll</string>
-    <string name="quickshell_output_section">Output</string>
-    <string name="quickshell_output_desc">Show: on screen · Save: in saved logs</string>
-    <string name="quickshell_show">Show</string>
-    <string name="quickshell_save_column">Save</string>
-    <string name="quickshell_shell_section">Shell</string>
-    <string name="run_in_any_terminal">Run in any terminal</string>
-    <string name="run_in_any_terminal_desc">Same arguments as sh, e.g. -c \'id\'. The terminal needs storage access (termux-setup-storage in Termux).</string>
-    <string name="run_in_any_terminal_run">Run with sh</string>
-    <string name="run_in_any_terminal_install">Install in Termux, then just axsh</string>
-    <string name="run_in_any_terminal_failed">Can\'t write %s: is the server running?</string>
-    <string name="axsh_keep_alive">Keep axsh ready</string>
-    <string name="run_in_any_terminal_keep_alive_hint">After an app\'s first axsh command, a small helper stays in that app so the next ones start at once. Change it per app under Keep axsh ready in Privilege.</string>
-    <string name="axsh_keep_alive_pick">Changing it restarts the helper</string>
-    <string name="axsh_keep_alive_off">Off</string>
-    <string name="axsh_keep_alive_off_note">Every command starts a new helper, about a second each.</string>
-    <string name="axsh_keep_alive_smart">Smart</string>
-    <string name="axsh_keep_alive_smart_note">Stays while this app uses axsh; leaves after %d minutes without a command.</string>
-    <string name="axsh_keep_alive_never">No limit</string>
-    <string name="axsh_keep_alive_never_note">Stays until the server stops or AxManager updates. About 3 MB of memory.</string>
-    <string name="quickshell_snippet">Snippet</string>
-    <string name="quickshell_snippet_stats">%1$d lines · %2$d chars</string>
-    <string name="quickshell_snippet_long_hint">%1$d lines · %2$d chars · tap to view all</string>
-    <string name="quickshell_view_edit">View / edit</string>
-    <string name="quickshell_save_changes">Save changes</string>
-    <string name="quickshell_snippet_updated">Snippet updated</string>
-    <string name="quickshell_run">Run</string>
-    <string name="quick_settings">Quick Settings</string>
-    <string name="quick_settings_desc">Change your saved settings in one tap</string>
-    <string name="quick_settings_empty">No quick settings yet</string>
-    <string name="quick_settings_empty_desc">Long-press a setting in Settings Editor and choose Add to Quick Settings.</string>
-    <string name="quick_settings_add">Add to Quick Settings</string>
-    <string name="quick_settings_edit">Edit quick setting</string>
-    <string name="quick_settings_remove">Remove from Quick Settings</string>
-    <string name="quick_settings_offline_desc">Server is off. Global, Secure and System settings still apply through the app\'s settings permissions.</string>
-    <string name="quick_settings_needs_server">Needs the server running</string>
-    <string name="quick_settings_needs_permission">Needs the server, or the settings permission it grants</string>
-    <string name="quick_settings_move_up">Move up</string>
-    <string name="quick_settings_move_down">Move down</string>
-    <string name="quick_settings_saved">Added to Quick Settings</string>
-    <string name="quick_settings_label">Name</string>
-    <string name="quick_settings_mode">Control</string>
-    <string name="quick_settings_mode_custom">Custom value</string>
-    <string name="quick_settings_mode_custom_desc">A bookmark: shows the current value, and you type any new value to apply.</string>
-    <string name="quick_settings_mode_toggle">Switch</string>
-    <string name="quick_settings_mode_choice">Options</string>
-    <string name="quick_settings_mode_slider">Slider</string>
-    <string name="quick_settings_on_value">Value when on</string>
-    <string name="quick_settings_off_value">Value when off</string>
-    <string name="quick_settings_option_label">Label</string>
-    <string name="quick_settings_option_value">Value</string>
-    <string name="quick_settings_add_option">Add option</string>
-    <string name="quick_settings_number_type">Number type</string>
-    <string name="quick_settings_integer">Integer</string>
-    <string name="quick_settings_decimal">Decimal</string>
-    <string name="quick_settings_min">Min</string>
-    <string name="quick_settings_max">Max</string>
-    <string name="quick_settings_step">Step</string>
-    <string name="quick_settings_current">Current: %s</string>
-    <string name="quick_settings_unset">(not set)</string>
-    <string name="quick_settings_apply_failed">Failed to apply %s</string>
-    <string name="quick_settings_error_toggle">Enter both values, and make them different</string>
-    <string name="quick_settings_error_options">Add at least two options with different values</string>
-    <string name="quick_settings_error_numbers">Enter valid numbers for min, max and step</string>
-    <string name="quick_settings_error_integer">An integer slider needs whole numbers</string>
-    <string name="quick_settings_error_range">Min must be below max, and the step must fit in the range</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <plurals name="settings_value_matches">
         <item quantity="one">%1$d match for “%2$s”</item>
         <item quantity="other">%1$d matches for “%2$s”</item>
     </plurals>
-    <string name="settings_value_match_position">Match %1$d of %2$d for “%3$s”</string>
-    <string name="settings_value_truncated">%1$d lines · %2$d chars · tap to see all</string>
-    <string name="settings_value_scroll_hint">%1$d lines · %2$d chars · scroll inside to read all</string>
-    <string name="settings_copy_key">Copy key</string>
-    <string name="settings_copy_value">Copy value</string>
-    <string name="settings_saved">Saved</string>
-    <string name="settings_removed">Removed</string>
-    <string name="support_or_donate">Support / Donate</string>
-    <string name="permission_request">Permission Request</string>
-    <string name="permission_request_desc">The app requires permission to continue operating.\nGrant permission so the feature can run properly.</string>
-    <string name="permission_allow_all_time">Allow all the time</string>
-    <string name="permission_allow_one_time">Allow once this time</string>
-    <string name="permission_dont_allow">Don\'t Allow</string>
-    <string name="permission_dont_allow_countdown">Don\'t Allow (%ds)</string>
-    <string name="reset_root">Reset Root</string>
-    <string name="reset_shell">Reset Shell</string>
-    <string name="reset_both">Reset Both</string>
-    <string name="reset_current_mode">Current</string>
-    <string name="uid_value">UID: %d</string>
-    <string name="start_as_shell">Start as Shell</string>
-    <string name="permission_need_more_step">Additional Steps Required</string>
-    <string name="permission_grant_runtime_not_allowed">This feature requires special permissions that are not currently enabled. Please read the documentation to learn how to grant the necessary permissions.</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     <!-- QuickShell line types and volume keys -->
-    <string name="type_command">Type Command</string>
-    <string name="type_start">Type Start</string>
-    <string name="type_stdin">Type Input</string>
-    <string name="type_stdout">Type Output</string>
-    <string name="type_stderr">Type Error</string>
-    <string name="type_throw">Type Throw</string>
-    <string name="type_space">Type Space</string>
-    <string name="type_exit">Type Exit</string>
-    <string name="volume_up">Volume UP</string>
-    <string name="volume_down">Volume DOWN</string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     <!-- ZAKO: four-mode identity gate -->
-    <string name="zako_identity_title"><![CDATA[Pick a mode, zako~]]></string>
-    <string name="zako_identity_subtitle"><![CDATA[One tap now, remembered from next launch.]]></string>
-    <string name="zako_identity_adb"><![CDATA[ADB]]></string>
-    <string name="zako_identity_adb_desc"><![CDATA[Shell / Shizuku-style. Wireless debugging or a computer.]]></string>
-    <string name="zako_identity_root"><![CDATA[Root]]></string>
-    <string name="zako_identity_root_desc"><![CDATA[Use the root backend when the device is rooted.]]></string>
-    <string name="zako_identity_owner"><![CDATA[Device owner]]></string>
-    <string name="zako_identity_owner_desc"><![CDATA[Borrow Dhizuku DeviceOwner power. Dhizuku stays the owner.]]></string>
-    <string name="zako_identity_both"><![CDATA[ADB + owner]]></string>
-    <string name="zako_identity_both_desc"><![CDATA[Both services live side by side. Neither replaces the other.]]></string>
-    <string name="zako_identity_dhizuku_btn"><![CDATA[Open Dhizuku to grant]]></string>
-    <string name="zako_identity_cmd_btn"><![CDATA[Copy activation command]]></string>
-    <string name="zako_identity_cmd_label"><![CDATA[Activation command]]></string>
-    <string name="zako_identity_dhizuku_installed"><![CDATA[Dhizuku installed]]></string>
-    <string name="zako_identity_dhizuku_missing"><![CDATA[Dhizuku not installed]]></string>
-    <string name="zako_identity_dhizuku_active"><![CDATA[Dhizuku is device owner]]></string>
-    <string name="zako_identity_dhizuku_inactive"><![CDATA[Dhizuku not activated yet]]></string>
-    <string name="zako_identity_note"><![CDATA[This app never sets itself as device owner. Dhizuku keeps its power and ADB keeps running.]]></string>
-    <string name="zako_identity_pick"><![CDATA[Pick this one]]></string>
-    <string name="zako_identity_copied"><![CDATA[Copied~]]></string>
-    <string name="zako_identity_section"><![CDATA[Identity]]></string>
-    <string name="zako_identity_reselect"><![CDATA[Pick another mode]]></string>
-    <string name="zako_identity_reselect_desc"><![CDATA[Open the four-mode picker again.]]></string>
-    <string name="zako_identity_adb_state"><![CDATA[ADB service]]></string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     <!-- ZAKO: root manager (phase 3/4/5) -->
-    <string name="zako_root_manager"><![CDATA[Root manager]]></string>
-    <string name="zako_root_manager_desc"><![CDATA[Magisk / KernelSU install, apps, modules, logs.]]></string>
+    <string name="abi_supported"><![CDATA[ABI Supported]]></string>
+    <string name="action"><![CDATA[Action]]></string>
+    <string name="activate"><![CDATA[Activate]]></string>
+    <string name="activate_access_granted"><![CDATA[Granted]]></string>
+    <string name="activate_access_missing"><![CDATA[Not granted]]></string>
+    <string name="activate_access_secure"><![CDATA[Secure]]></string>
+    <string name="activate_access_system"><![CDATA[System]]></string>
+    <string name="activate_by_computer"><![CDATA[Start by connecting to a computer]]></string>
+    <string name="activate_by_computer_desc"><![CDATA[For devices without root, you need to use adb to start AxManager (requires computer connection). This process needs to be repeated every time the device restarted.]]></string>
+    <string name="activate_by_otg"><![CDATA[Activate via OTG]]></string>
+    <string name="activate_by_otg_desc"><![CDATA[Use this phone as the computer: connect another phone with an OTG cable and start AxManager on it.]]></string>
+    <string name="activate_by_root"><![CDATA[Start (for rooted devices)]]></string>
+    <string name="activate_by_root_msg"><![CDATA[In addition, AxManager can be started automatically on boot. If not, please check if your system or third-party tools have restricted AxManager.<br>You can refer to %s.]]></string>
+    <string name="activate_by_tcp"><![CDATA[Activate by TCP Debugging]]></string>
+    <string name="activate_by_tcp_desc"><![CDATA[You can Activate using TCP debugging, without connecting to a computer.]]></string>
+    <string name="activate_by_wireless"><![CDATA[Start via Wireless Debugging]]></string>
+    <string name="activate_by_wireless_desc"><![CDATA[On Android 11 or above, you can enable Wireless debugging and start AxManager directly from your device, without connecting to a computer.\n\nPlease view step-by-step guide first.]]></string>
+    <string name="activate_section_other_device"><![CDATA[Another device]]></string>
+    <string name="activate_section_this_device"><![CDATA[This device]]></string>
+    <string name="activate_success"><![CDATA[Activate Successfully]]></string>
+    <string name="activation_auto_close"><![CDATA[Closing in %d s]]></string>
+    <string name="activation_copy_log"><![CDATA[Copy log]]></string>
+    <string name="activation_error_count"><![CDATA[%d errors]]></string>
+    <string name="activation_failed"><![CDATA[Activation failed]]></string>
+    <string name="activation_pairing_started"><![CDATA[Pairing started — follow the notification to pair, then try again.]]></string>
+    <string name="activation_running"><![CDATA[Activating…]]></string>
+    <string name="activation_server_timeout"><![CDATA[The starter ran, but the AxManager server didn\'t connect. Check the log above.]]></string>
+    <string name="activation_success"><![CDATA[AxManager is running]]></string>
+    <string name="activation_tcp_stop"><![CDATA[Stop TCP debugging]]></string>
+    <string name="active_on_boot"><![CDATA[Activate on Boot]]></string>
+    <string name="active_on_boot_desc"><![CDATA[Auto activate AxManager on boot (Root / ADB on Android 11+ (Experimental))]]></string>
+    <string name="adb_client_connected"><![CDATA[ADB client connected]]></string>
+    <string name="adb_failed_to_auto_active"><![CDATA[Failed to auto activate ADB]]></string>
+    <string name="adb_failed_to_get_port"><![CDATA[Failed to get Port]]></string>
+    <string name="adb_failed_to_switch_tcp"><![CDATA[Failed to switching to TCP]]></string>
+    <string name="adb_is_not_enabled"><![CDATA[ADB is not enabled]]></string>
+    <string name="adb_tcp_not_active"><![CDATA[TCP debugging isn\'t active]]></string>
+    <string name="adb_tcp_not_ready"><![CDATA[ADB TCP not ready on port %d]]></string>
+    <string name="adb_tcp_stopped"><![CDATA[Stop ADB TCP Success]]></string>
+    <string name="adb_wifi_failed_to_auto_active"><![CDATA[Failed to auto activate ADB Wireless]]></string>
+    <string name="add_key_settings"><![CDATA[Add Key]]></string>
+    <string name="add_value_settings"><![CDATA[Add Value]]></string>
+    <string name="add_web_ui_shortcut"><![CDATA[Add WebUI Shortcut]]></string>
+    <string name="add_web_ui_shortcut_msg"><![CDATA[Add WebUI shortcut of this plugin to your homescreen]]></string>
+    <string name="android_properties"><![CDATA[Android Properties]]></string>
+    <string name="android_version"><![CDATA[Android Version]]></string>
+    <string name="app_name"><![CDATA[Zako Manager]]></string>
+    <string name="app_op_unknown_desc"><![CDATA[Set by the system or this ROM; what it controls isn\'t known here.]]></string>
+    <string name="appearance"><![CDATA[Appearance]]></string>
+    <string name="appop_mode_allow"><![CDATA[Allow]]></string>
+    <string name="appop_mode_allow_desc"><![CDATA[Always allowed]]></string>
+    <string name="appop_mode_default"><![CDATA[Default]]></string>
+    <string name="appop_mode_default_desc"><![CDATA[Follows the permission grant, which ordinary apps don\'t hold]]></string>
+    <string name="appop_mode_deny"><![CDATA[Deny]]></string>
+    <string name="appop_mode_deny_desc"><![CDATA[Refused with an error, like turning it off in system Settings]]></string>
+    <string name="appop_mode_foreground"><![CDATA[Foreground only]]></string>
+    <string name="appop_mode_foreground_desc"><![CDATA[Allowed only while the app is in use]]></string>
+    <string name="appop_mode_ignore"><![CDATA[Ignore]]></string>
+    <string name="appop_mode_ignore_desc"><![CDATA[Refused quietly: the app gets no error, just nothing]]></string>
+    <string name="appop_not_set"><![CDATA[not set]]></string>
+    <string name="appop_package_mode_short"><![CDATA[App mode]]></string>
+    <string name="appop_target"><![CDATA[Apply to]]></string>
+    <string name="appop_target_package"><![CDATA[Package]]></string>
+    <string name="appop_target_package_desc"><![CDATA[This package only, as Settings does it. The uid-wide mode is checked first, so if it is anything but Default it is reset here, or this choice wouldn\'t take effect.]]></string>
+    <string name="appop_target_uid"><![CDATA[Whole uid]]></string>
+    <string name="appop_target_uid_desc"><![CDATA[Every package that shares this uid. It is checked before the package mode and wins over it unless it is Default, which hands the decision back to the package mode. The package mode is left as it is.]]></string>
+    <string name="appop_uid_mode_short"><![CDATA[Uid-wide mode]]></string>
+    <string name="appop_uid_override"><![CDATA[The uid-wide mode (%s) overrides the app mode, so the app mode has no effect. Picking a mode below resets it to Default.]]></string>
+    <string name="ascending"><![CDATA[Ascending]]></string>
+    <string name="ask_install_plugin"><![CDATA[Install Plugin?]]></string>
+    <string name="ask_install_plugin_msg"><![CDATA[The following modules will be installed:]]></string>
+    <string name="ask_remove_settings"><![CDATA[Remove Settings Now?]]></string>
+    <string name="ask_remove_settings_msg"><![CDATA[This action will remove this setting permanently]]></string>
+    <string name="ask_reset_path"><![CDATA[Reset AxManager Now?]]></string>
+    <string name="ask_reset_path_desc"><![CDATA[This action will disable and remove all of your plugins\n\nat %s]]></string>
+    <string name="ask_restore_plugin"><![CDATA[Restore Plugin?]]></string>
+    <string name="ask_uninstall_plugin"><![CDATA[Uninstall Plugin?]]></string>
+    <string name="auto_enable_plugin"><![CDATA[Auto enabled after install]]></string>
+    <string name="auto_theme"><![CDATA[Auto Theme]]></string>
+    <string name="auto_theme_desc"><![CDATA[Select theme automatically]]></string>
+    <string name="axeron_environment"><![CDATA[Axeron Environment]]></string>
+    <string name="axeron_permission"><![CDATA[AX-Permission Intercept]]></string>
+    <string name="axeron_permission_desc"><![CDATA[Intercept permission manager built on Shizuku-API using Ax-Environment]]></string>
+    <string name="axeron_permission_shizuku_missing"><![CDATA[Some older Shizuku apps (e.g. old ZArchiver) only connect when the Shizuku app is installed. Install it if such an app can\'t find Shizuku; it doesn\'t need to be started.]]></string>
+    <string name="axsh_keep_alive"><![CDATA[Keep axsh ready]]></string>
+    <string name="axsh_keep_alive_never"><![CDATA[No limit]]></string>
+    <string name="axsh_keep_alive_never_note"><![CDATA[Stays until the server stops or AxManager updates. About 3 MB of memory.]]></string>
+    <string name="axsh_keep_alive_off"><![CDATA[Off]]></string>
+    <string name="axsh_keep_alive_off_note"><![CDATA[Every command starts a new helper, about a second each.]]></string>
+    <string name="axsh_keep_alive_pick"><![CDATA[Changing it restarts the helper]]></string>
+    <string name="axsh_keep_alive_smart"><![CDATA[Smart]]></string>
+    <string name="axsh_keep_alive_smart_note"><![CDATA[Stays while this app uses axsh; leaves after %d minutes without a command.]]></string>
+    <string name="block_key_event"><![CDATA[Key Event Blocker]]></string>
+    <string name="block_key_event_desc"><![CDATA[Block selected key event]]></string>
+    <string name="boot_watchdog_action_retry"><![CDATA[Retry]]></string>
+    <string name="boot_watchdog_action_wifi"><![CDATA[Open Wi-Fi]]></string>
+    <string name="boot_watchdog_channel"><![CDATA[Start after reboot]]></string>
+    <string name="boot_watchdog_done"><![CDATA[AxManager is active]]></string>
+    <string name="boot_watchdog_failed"><![CDATA[Couldn\'t start AxManager]]></string>
+    <string name="boot_watchdog_progress"><![CDATA[Step %1$d of %2$d]]></string>
+    <string name="boot_watchdog_step_connect"><![CDATA[Connecting to adbd]]></string>
+    <string name="boot_watchdog_step_port"><![CDATA[Looking up the wireless debugging port]]></string>
+    <string name="boot_watchdog_step_server"><![CDATA[Waiting for the server to connect]]></string>
+    <string name="boot_watchdog_step_starter"><![CDATA[Starting the server]]></string>
+    <string name="boot_watchdog_step_wifi"><![CDATA[Waiting for Wi-Fi — turn it on]]></string>
+    <string name="boot_watchdog_step_wireless_debugging"><![CDATA[Turning on wireless debugging]]></string>
+    <string name="boot_watchdog_timeout"><![CDATA[The server didn\'t come up in time]]></string>
+    <string name="boot_watchdog_title"><![CDATA[Starting AxManager]]></string>
+    <string name="boot_watchdog_wifi_timeout"><![CDATA[Wi-Fi wasn\'t turned on in time]]></string>
+    <string name="cancel"><![CDATA[Cancel]]></string>
+    <string name="changelog"><![CDATA[Changelog]]></string>
+    <string name="close"><![CDATA[Close]]></string>
+    <string name="color_palette"><![CDATA[Color Palette]]></string>
+    <string name="command_exit_code"><![CDATA[exit %d]]></string>
+    <string name="command_failed"><![CDATA[Failed]]></string>
+    <string name="command_running"><![CDATA[Running…]]></string>
+    <string name="command_success"><![CDATA[Completed]]></string>
+    <string name="command_waiting_output"><![CDATA[Waiting for output…]]></string>
+    <string name="command_word_wrap"><![CDATA[Word wrap]]></string>
+    <string name="compat_mode"><![CDATA[Compatibility Mode]]></string>
+    <string name="compat_mode_desc"><![CDATA[Starts each session through the bundled busybox (setsid + sh) instead of the system\'s. Your commands still run in /system/bin/sh, and which tools they use follows PATH (Prefer System Binaries). Turn it off if sessions fail to start.]]></string>
+    <string name="connect_tcp_debugging"><![CDATA[Connect to TCP]]></string>
+    <string name="copied"><![CDATA[Copied]]></string>
+    <string name="copy"><![CDATA[Copy]]></string>
+    <string name="countdown_cancels_in"><![CDATA[Cancels in %d s]]></string>
+    <string name="current_color_palette"><![CDATA[Current Color:]]></string>
+    <string name="customize_color_palette"><![CDATA[Customize primary color]]></string>
+    <string name="day_plural"><![CDATA[Days]]></string>
+    <string name="day_singular"><![CDATA[Day]]></string>
+    <string name="descending"><![CDATA[Descending]]></string>
+    <string name="developer"><![CDATA[Developer]]></string>
+    <string name="developer_and_maintainer"><![CDATA[Developer | Maintainer]]></string>
+    <string name="device_model"><![CDATA[Device]]></string>
+    <string name="disable"><![CDATA[Disable]]></string>
+    <string name="downloading_plugin"><![CDATA[Downloading plugin: %s]]></string>
+    <string name="dynamic_color"><![CDATA[Dynamic Color]]></string>
+    <string name="dynamic_color_desc"><![CDATA[Select colors dynamically]]></string>
+    <string name="edit_value_settings"><![CDATA[Edit Value]]></string>
+    <string name="enable"><![CDATA[Enable]]></string>
+    <string name="enable_debugging_webview"><![CDATA[Enable Debugging WebView]]></string>
+    <string name="enable_debugging_webview_msg"><![CDATA[Used to enable features for WebUI debugging, Enable when needed]]></string>
+    <string name="enable_developer_mode"><![CDATA[Enable Developer Mode]]></string>
+    <string name="enable_developer_mode_msg"><![CDATA[Show hidden settings and debug info relevant only for developers.]]></string>
+    <string name="enable_notification"><![CDATA[Enable Notification]]></string>
+    <string name="enable_wireless_debugging"><![CDATA[Enable Wireless Debugging]]></string>
+    <string name="enable_wireless_debugging_msg"><![CDATA[Please enable \"Wireless debugging\" in \"Developer options\". \"Wireless debugging\" is automatically disabled when network changes.\n\nNote, do not disable \"Developer options\" or \"USB debugging\", or AxManager will be stopped.]]></string>
+    <string name="exec"><![CDATA[Exec]]></string>
+    <string name="failed"><![CDATA[Failed]]></string>
+    <string name="failed_disable_plugin"><![CDATA[Failed to disable plugin: %s]]></string>
+    <string name="failed_enable_plugin"><![CDATA[Failed to enable plugin: %s]]></string>
+    <string name="failed_to_connect_adb_client"><![CDATA[Failed to connect to ADB Client]]></string>
+    <string name="failed_to_emit_port"><![CDATA[Failed to emit port]]></string>
+    <string name="failed_to_remove_settings"><![CDATA[Failed to remove settings]]></string>
+    <string name="failed_to_save_log"><![CDATA[Failed to save logs: %s]]></string>
+    <string name="failed_to_save_settings"><![CDATA[Failed to save settings]]></string>
+    <string name="failed_to_start"><![CDATA[Failed to start]]></string>
+    <string name="failed_to_stop_adb_tcp"><![CDATA[Failed to stop ADB TCP]]></string>
+    <string name="failed_to_uninstall_plugin"><![CDATA[Failed to uninstall plugin: %s]]></string>
+    <string name="fetch_changelog_failed"><![CDATA[Fetch changelog failed: %s]]></string>
+    <string name="filter_output_desc"><![CDATA[Filter output to show]]></string>
+    <string name="filter_save_log_desc"><![CDATA[Filter log to save]]></string>
+    <string name="filter_settings"><![CDATA[Filter Settings]]></string>
+    <string name="flashing"><![CDATA[Flashing]]></string>
+    <string name="github"><![CDATA[GitHub]]></string>
+    <string name="global_settings"><![CDATA[Global Settings]]></string>
+    <string name="home"><![CDATA[Home]]></string>
+    <string name="home_badge_action"><![CDATA[Action needed]]></string>
+    <string name="home_badge_stopped"><![CDATA[Stopped]]></string>
+    <string name="home_method_adb"><![CDATA[ADB]]></string>
+    <string name="home_method_never"><![CDATA[never started]]></string>
+    <string name="home_method_root"><![CDATA[Root]]></string>
+    <string name="home_method_root_shell"><![CDATA[Root (shell)]]></string>
+    <string name="home_need_fix"><![CDATA[Need extra step]]></string>
+    <string name="home_need_fix_msg"><![CDATA[Click to see how to fix]]></string>
+    <string name="home_not_running"><![CDATA[Need to Activate]]></string>
+    <string name="home_not_running_msg"><![CDATA[Click to activating AxManager]]></string>
+    <string name="home_running"><![CDATA[Running]]></string>
+    <string name="home_section_device"><![CDATA[Device Information]]></string>
+    <string name="home_section_help"><![CDATA[Help &amp; Support]]></string>
+    <string name="home_signature"><![CDATA[Signature]]></string>
+    <string name="home_signature_about"><![CDATA[Whether the running server was started by a manager signed with the same certificate as this app, and whether the binder that answered is really the server\'s.]]></string>
+    <string name="home_signature_binder"><![CDATA[Server binder]]></string>
+    <string name="home_signature_called_back"><![CDATA[Verified · %1$s]]></string>
+    <string name="home_signature_called_back_wrong"><![CDATA[Not verified · %1$s]]></string>
+    <string name="home_signature_copy_hint"><![CDATA[Tap a signature to copy it.]]></string>
+    <string name="home_signature_match"><![CDATA[Match]]></string>
+    <string name="home_signature_match_msg"><![CDATA[The server was started by a manager signed like this one.]]></string>
+    <string name="home_signature_mismatch"><![CDATA[Mismatch]]></string>
+    <string name="home_signature_mismatch_msg"><![CDATA[The server was started by a manager with another signature. Restart it from this app.]]></string>
+    <string name="home_signature_no_callback"><![CDATA[No callback yet]]></string>
+    <string name="home_signature_server"><![CDATA[Server trusts]]></string>
+    <string name="home_signature_this"><![CDATA[This manager]]></string>
+    <string name="home_signature_unverified"><![CDATA[Unverified]]></string>
+    <string name="home_signature_unverified_msg"><![CDATA[The binder has not called back as root or shell, so nothing it reports is trusted.]]></string>
+    <string name="home_strip_boot"><![CDATA[Boot]]></string>
+    <string name="home_strip_last_method"><![CDATA[Last: %s]]></string>
+    <string name="home_strip_off"><![CDATA[Off]]></string>
+    <string name="home_strip_on"><![CDATA[On]]></string>
+    <string name="home_update"><![CDATA[Need Re-Activate]]></string>
+    <string name="home_updating_msg"><![CDATA[Replacing the server with the new version…]]></string>
+    <string name="home_wakelock"><![CDATA[Wakelock]]></string>
+    <string name="idle"><![CDATA[Idle]]></string>
+    <string name="ignite"><![CDATA[Ignite]]></string>
+    <string name="ignite_when_relog"><![CDATA[Relog to Ignite]]></string>
+    <string name="ignite_when_relog_desc"><![CDATA[When you relog AxManager will Re-Ignite]]></string>
+    <string name="install"><![CDATA[Install]]></string>
+    <string name="instruction"><![CDATA[Instruction]]></string>
+    <string name="invalid_port"><![CDATA[Port must be between 1024 and 65535]]></string>
+    <string name="kernel_version"><![CDATA[Kernel]]></string>
+    <string name="key_copied"><![CDATA[Key Copied]]></string>
+    <string name="learn_more"><![CDATA[Learn AxManager]]></string>
+    <string name="learn_more_msg"><![CDATA[Learn how to use AxManager and how to make a plugin]]></string>
+    <string name="log_error_code"><![CDATA[Error code: %d.\n %s Please save and check the log.\n]]></string>
+    <string name="log_saved_to"><![CDATA[Log saved to %s]]></string>
+    <string name="manual_enable_plugin"><![CDATA[Will remain disabled]]></string>
+    <string name="miui_op_autostart"><![CDATA[Autostart]]></string>
+    <string name="miui_op_autostart_desc"><![CDATA[Lets the system and other apps start this app when it isn\'t running. Off, it can\'t be woken from the background.]]></string>
+    <string name="miui_op_background_start"><![CDATA[Open new windows while running in the background]]></string>
+    <string name="miui_op_background_start_desc"><![CDATA[Lets the app open screens while it isn\'t in front.]]></string>
+    <string name="miui_op_shortcut"><![CDATA[Home screen shortcuts]]></string>
+    <string name="miui_op_shortcut_desc"><![CDATA[Lets the app add shortcuts to the home screen; while off, its requests are dropped silently.]]></string>
+    <string name="name"><![CDATA[Name]]></string>
+    <string name="new_version_available"><![CDATA[New version %s is available, click to update.]]></string>
+    <string name="no_plugin_installed"><![CDATA[No plugin installed]]></string>
+    <string name="notification_warn_miui"><![CDATA[MIUI users may need to switch notification style to \"Android\" from \"Notification\" - \"Notification shade\" in system settings.]]></string>
+    <string name="notification_warn_miui_2"><![CDATA[Otherwise, you may not able to enter paring code from the notification.]]></string>
+    <string name="open"><![CDATA[Open]]></string>
+    <string name="open_developer_opt"><![CDATA[Developer]]></string>
+    <string name="otg_activate"><![CDATA[Activate]]></string>
+    <string name="otg_failed_connection"><![CDATA[Connection failed. Replug the cable and try again.]]></string>
+    <string name="otg_failed_not_installed"><![CDATA[AxManager isn\'t installed on the other phone]]></string>
+    <string name="otg_failed_permission"><![CDATA[USB access wasn\'t allowed]]></string>
+    <string name="otg_failed_start"><![CDATA[AxManager couldn\'t start on the other phone]]></string>
+    <string name="otg_no_device_hint"><![CDATA[Using a USB-C to USB-C cable? The other phone may have become the host. Open the USB notification on either phone and set \"USB controlled by\" so this phone is in control.]]></string>
+    <string name="otg_not_supported"><![CDATA[This phone doesn\'t support USB host (OTG).]]></string>
+    <string name="otg_open"><![CDATA[Start OTG]]></string>
+    <string name="otg_role_computer"><![CDATA[Computer]]></string>
+    <string name="otg_role_computer_desc"><![CDATA[Activates the other phone]]></string>
+    <string name="otg_role_target"><![CDATA[Target]]></string>
+    <string name="otg_role_target_desc"><![CDATA[Gets activated]]></string>
+    <string name="otg_role_title"><![CDATA[This phone]]></string>
+    <string name="otg_role_unsupported"><![CDATA[No USB host support]]></string>
+    <string name="otg_scan"><![CDATA[Scan again]]></string>
+    <string name="otg_sheet_desc"><![CDATA[Open this on both phones and pick a role on each: the computer activates the target.]]></string>
+    <string name="otg_status_activating"><![CDATA[Starting AxManager on the other phone…]]></string>
+    <string name="otg_status_connecting"><![CDATA[Connecting… check the other phone for a prompt]]></string>
+    <string name="otg_status_found"><![CDATA[Ready: %s]]></string>
+    <string name="otg_status_no_device"><![CDATA[No device found. Check the cable and USB debugging.]]></string>
+    <string name="otg_status_scanning"><![CDATA[Looking for a device…]]></string>
+    <string name="otg_status_success"><![CDATA[AxManager is active on the other phone]]></string>
+    <string name="otg_steps"><![CDATA[1. Install AxManager\n2. Turn on USB debugging\n3. Open Activate via OTG there and choose Target (shows its progress)\n4. Connect both phones with an OTG cable\n5. Tap \"Allow\" when asked about USB debugging]]></string>
+    <string name="otg_steps_title"><![CDATA[On the other phone]]></string>
+    <string name="otg_target_check_cable"><![CDATA[Cable connected, waiting for the debugging link]]></string>
+    <string name="otg_target_check_debugging"><![CDATA[USB debugging is on]]></string>
+    <string name="otg_target_check_debugging_off"><![CDATA[USB debugging is off]]></string>
+    <string name="otg_target_check_link"><![CDATA[Connected to the computer phone]]></string>
+    <string name="otg_target_check_server"><![CDATA[AxManager is running on this phone]]></string>
+    <string name="otg_target_check_server_waiting"><![CDATA[Waiting for the computer phone to start AxManager]]></string>
+    <string name="otg_target_check_waiting_cable"><![CDATA[Waiting for the cable]]></string>
+    <string name="otg_target_host_warning"><![CDATA[The other phone must be in control of USB. Open the USB notification and set \"USB controlled by\" to the connected device.]]></string>
+    <string name="otg_target_only"><![CDATA[This phone can only be the target (no USB host support).]]></string>
+    <string name="otg_target_open_dev"><![CDATA[Open]]></string>
+    <string name="otg_target_status_done"><![CDATA[AxManager is active on this phone]]></string>
+    <string name="otg_target_status_host"><![CDATA[This phone became the USB host]]></string>
+    <string name="otg_target_status_linked"><![CDATA[Connected — waiting for activation]]></string>
+    <string name="otg_target_status_waiting"><![CDATA[Waiting for the computer phone…]]></string>
+    <string name="output_filter"><![CDATA[Output Filter]]></string>
+    <string name="package_label"><![CDATA[Package]]></string>
+    <string name="palette_overridden_by_dynamic"><![CDATA[Overridden by Dynamic Color]]></string>
+    <string name="permission_allow_all_time"><![CDATA[Allow all the time]]></string>
+    <string name="permission_allow_one_time"><![CDATA[Allow once this time]]></string>
+    <string name="permission_denied"><![CDATA[Permission Denied]]></string>
+    <string name="permission_dont_allow"><![CDATA[Don\'t Allow]]></string>
+    <string name="permission_dont_allow_countdown"><![CDATA[Don\'t Allow (%ds)]]></string>
+    <string name="permission_grant_runtime_not_allowed"><![CDATA[This feature requires special permissions that are not currently enabled. Please read the documentation to learn how to grant the necessary permissions.]]></string>
+    <string name="permission_granted"><![CDATA[Granted]]></string>
+    <string name="permission_kind_development"><![CDATA[Development]]></string>
+    <string name="permission_kind_normal"><![CDATA[Normal]]></string>
+    <string name="permission_kind_runtime"><![CDATA[Runtime]]></string>
+    <string name="permission_kind_signature"><![CDATA[Signature]]></string>
+    <string name="permission_kind_special"><![CDATA[Special access]]></string>
+    <string name="permission_kind_unknown_short"><![CDATA[Undefined]]></string>
+    <string name="permission_need_more_step"><![CDATA[Additional Steps Required]]></string>
+    <string name="permission_not_granted"><![CDATA[Not granted]]></string>
+    <string name="permission_request"><![CDATA[Permission Request]]></string>
+    <string name="permission_request_desc"><![CDATA[The app requires permission to continue operating.\nGrant permission so the feature can run properly.]]></string>
+    <string name="please_wait"><![CDATA[Please wait…]]></string>
+    <string name="plugin"><![CDATA[Plugin]]></string>
+    <string name="plugin_author"><![CDATA[Author]]></string>
+    <string name="plugin_axeron_support"><![CDATA[AxeronSupport]]></string>
+    <string name="plugin_dev_info_counts"><![CDATA[%1$d installed · %2$d enabled · %3$d waiting for re-ignite]]></string>
+    <string name="plugin_dev_info_hint"><![CDATA[Tap a value to copy it. Every process a plugin starts carries the marker, so it is stopped with the plugin.]]></string>
+    <string name="plugin_dev_info_marker"><![CDATA[Process marker]]></string>
+    <string name="plugin_dev_info_off"><![CDATA[Off]]></string>
+    <string name="plugin_dev_info_on"><![CDATA[On]]></string>
+    <string name="plugin_dev_info_paths"><![CDATA[Paths (as plugin scripts see them)]]></string>
+    <string name="plugin_dev_info_plugins"><![CDATA[Plugins]]></string>
+    <string name="plugin_dev_info_server"><![CDATA[Server]]></string>
+    <string name="plugin_dev_info_title"><![CDATA[Developer info]]></string>
+    <string name="plugin_dev_info_unavailable"><![CDATA[Server info is unavailable. Is the server running?]]></string>
+    <string name="plugin_filter_desc"><![CDATA[Choose how plugins are sorted.]]></string>
+    <string name="plugin_id"><![CDATA[ID]]></string>
+    <string name="plugin_plural"><![CDATA[Plugins]]></string>
+    <string name="plugin_uninstalled"><![CDATA[%s uninstalled]]></string>
+    <string name="plugin_update_json"><![CDATA[UpdateJson]]></string>
+    <string name="plugin_update_json_empty"><![CDATA[Empty]]></string>
+    <string name="plugin_version"><![CDATA[Version]]></string>
+    <string name="plugin_version_code"><![CDATA[VersionCode]]></string>
+    <string name="prefer_system_binaries"><![CDATA[Prefer System Binaries]]></string>
+    <string name="prefer_system_binaries_desc"><![CDATA[Put Android built-in binaries before Axeron/busybox in PATH, so commands in QuickShell use the system versions.]]></string>
+    <string name="privilege"><![CDATA[Privilege]]></string>
+    <string name="privilege_access_allowed"><![CDATA[Allowed]]></string>
+    <string name="privilege_access_allowed_desc"><![CDATA[Uses the Axeron environment without asking.]]></string>
+    <string name="privilege_access_ask"><![CDATA[Ask (default)]]></string>
+    <string name="privilege_access_ask_desc"><![CDATA[Asks you each time it requests access; "allow once" lasts until the app is closed.]]></string>
+    <string name="privilege_access_denied"><![CDATA[Denied]]></string>
+    <string name="privilege_access_denied_desc"><![CDATA[Refused at once, with no dialog.]]></string>
+    <string name="privilege_access_sheet_desc"><![CDATA[What happens when this app asks to use the Axeron environment. Leaving Allowed stops the app.]]></string>
+    <string name="privilege_action_done"><![CDATA[%s: done]]></string>
+    <string name="privilege_action_failed"><![CDATA[%1$s failed: %2$s]]></string>
+    <string name="privilege_actions"><![CDATA[Actions]]></string>
+    <string name="privilege_app_enabled"><![CDATA[App enabled]]></string>
+    <string name="privilege_app_enabled_desc"><![CDATA[When off, the app is disabled: hidden from the launcher and unable to run until enabled again. Its data is kept.]]></string>
+    <string name="privilege_app_gone"><![CDATA[%s is no longer installed]]></string>
+    <string name="privilege_app_ops_other"><![CDATA[Other app-ops (%d)]]></string>
+    <string name="privilege_app_ops_other_short"><![CDATA[Everything else the system tracks for this app, the ROM\'s own included]]></string>
+    <string name="privilege_background_activity"><![CDATA[Background activity]]></string>
+    <string name="privilege_background_activity_desc"><![CDATA[When off, Android stops the app from running in the background (RUN_ANY_IN_BACKGROUND).]]></string>
+    <string name="privilege_battery_unrestricted"><![CDATA[Unrestricted battery]]></string>
+    <string name="privilege_battery_unrestricted_desc"><![CDATA[Exempt from battery optimization, so Android doesn\'t delay or stop it while the device is idle.]]></string>
+    <string name="privilege_clear_cache"><![CDATA[Clear cache]]></string>
+    <string name="privilege_clear_cache_desc"><![CDATA[Delete the cached files of %s? The app rebuilds them as needed.]]></string>
+    <string name="privilege_clear_cache_external_short"><![CDATA[External]]></string>
+    <string name="privilege_clear_cache_partial"><![CDATA[Cleared the external cache. The internal cache needs root.]]></string>
+    <string name="privilege_clear_data"><![CDATA[Clear data]]></string>
+    <string name="privilege_clear_data_desc"><![CDATA[Delete all data of %s: files, settings, accounts and databases. This can\'t be undone.]]></string>
+    <string name="privilege_disable_app"><![CDATA[Disable app]]></string>
+    <string name="privilege_disable_app_desc"><![CDATA[Disable %s? It disappears from the launcher and can\'t run until enabled again.]]></string>
+    <string name="privilege_disabled_tag"><![CDATA[Disabled · %s]]></string>
+    <string name="privilege_empty_desc"><![CDATA[Installed user apps will show up here to manage.]]></string>
+    <string name="privilege_empty_title"><![CDATA[Nothing here yet]]></string>
+    <string name="privilege_enable_app"><![CDATA[Enable app]]></string>
+    <string name="privilege_filter_access"><![CDATA[Access]]></string>
+    <string name="privilege_filter_all"><![CDATA[All]]></string>
+    <string name="privilege_filter_count"><![CDATA[%d apps]]></string>
+    <string name="privilege_filter_desc"><![CDATA[Choose which apps appear and how they are sorted.]]></string>
+    <string name="privilege_filter_installed"><![CDATA[Installed]]></string>
+    <string name="privilege_filter_shizuku"><![CDATA[Shizuku]]></string>
+    <string name="privilege_filter_show"><![CDATA[Show]]></string>
+    <string name="privilege_filter_system"><![CDATA[System]]></string>
+    <string name="privilege_force_stop"><![CDATA[Force stop]]></string>
+    <string name="privilege_force_stop_desc"><![CDATA[Stop %s and all of its processes now? Unsaved work in it is lost.]]></string>
+    <string name="privilege_general"><![CDATA[General]]></string>
+    <string name="privilege_grant"><![CDATA[Axeron permission]]></string>
+    <string name="privilege_keep_data"><![CDATA[Keep app data and cache]]></string>
+    <string name="privilege_keep_data_desc"><![CDATA[Reinstalling later picks up where it left off]]></string>
+    <string name="privilege_launch"><![CDATA[Open app]]></string>
+    <string name="privilege_launch_failed"><![CDATA[Can\'t open %s]]></string>
+    <string name="privilege_manager"><![CDATA[Privilege Manager]]></string>
+    <string name="privilege_more_soon"><![CDATA[More per-app options will appear here in a future update.]]></string>
+    <string name="privilege_needs_root"><![CDATA[not permitted in shell mode, needs root]]></string>
+    <string name="privilege_needs_server"><![CDATA[Needs the server running]]></string>
+    <string name="privilege_permission_failed"><![CDATA[Couldn\'t change %1$s: %2$s]]></string>
+    <string name="privilege_permissions"><![CDATA[Permissions]]></string>
+    <string name="privilege_permissions_none"><![CDATA[This app requests no permissions.]]></string>
+    <string name="privilege_permissions_other"><![CDATA[Other permissions (%d)]]></string>
+    <string name="privilege_permissions_other_short"><![CDATA[Granted at install or by signature]]></string>
+    <string name="privilege_permissions_summary"><![CDATA[%1$d of %2$d granted]]></string>
+    <string name="privilege_plural"><![CDATA[Privileges]]></string>
+    <string name="privilege_special_access"><![CDATA[Special access]]></string>
+    <string name="privilege_uninstall"><![CDATA[Uninstall]]></string>
+    <string name="privilege_uninstall_desc"><![CDATA[Uninstall %s?]]></string>
+    <string name="privilege_uninstall_system_desc"><![CDATA[%s is a system app. It is removed for this user only and can be restored later.]]></string>
+    <string name="privilege_uninstall_user_only_short"><![CDATA[This user]]></string>
+    <string name="process_apps_only"><![CDATA[Apps]]></string>
+    <string name="process_category_kernel"><![CDATA[Kernel]]></string>
+    <string name="process_category_system"><![CDATA[System]]></string>
+    <string name="process_cgroup_desc"><![CDATA[Control groups Android uses to share CPU and memory]]></string>
+    <string name="process_cmdline_empty"><![CDATA[Kernel threads have no command line]]></string>
+    <string name="process_copied"><![CDATA[Copied]]></string>
+    <string name="process_copy_cmdline"><![CDATA[Copy command line]]></string>
+    <string name="process_copy_pid"><![CDATA[Copy PID]]></string>
+    <string name="process_count"><![CDATA[%1$d of %2$d processes]]></string>
+    <string name="process_empty"><![CDATA[No matching process]]></string>
+    <string name="process_empty_desc"><![CDATA[Change the search or clear the filter.]]></string>
+    <string name="process_env"><![CDATA[Environment]]></string>
+    <string name="process_env_desc"><![CDATA[Variables the process started with]]></string>
+    <string name="process_fds"><![CDATA[Open files]]></string>
+    <string name="process_fds_desc"><![CDATA[Files, sockets and pipes it holds open]]></string>
+    <string name="process_fds_summary"><![CDATA[%1$d files · %2$d sockets · %3$d pipes · %4$d other]]></string>
+    <string name="process_filter"><![CDATA[Filter]]></string>
+    <string name="process_filter_clear"><![CDATA[Clear filter]]></string>
+    <string name="process_filter_ids"><![CDATA[Process IDs]]></string>
+    <string name="process_filter_ids_desc"><![CDATA[Every process has numbers that tie it to others. Leave a field empty to ignore it.]]></string>
+    <string name="process_filter_memory"><![CDATA[Memory]]></string>
+    <string name="process_filter_memory_desc"><![CDATA[Physical memory (RSS) in MB. Use Min to find heavy processes.]]></string>
+    <string name="process_filter_pgid_hint"><![CDATA[One process group, e.g. a shell pipeline or an app and its helpers]]></string>
+    <string name="process_filter_pid_hint"><![CDATA[Exactly one process]]></string>
+    <string name="process_filter_ppid_hint"><![CDATA[Children of this process (processes it started)]]></string>
+    <string name="process_filter_uid_hint"><![CDATA[Owner: 0 root, 1000 system, 2000 shell, 10000+ apps]]></string>
+    <string name="process_force_stop"><![CDATA[Force stop %s]]></string>
+    <string name="process_force_stop_desc"><![CDATA[Force stop ends every process of the app and stops its alarms and jobs until it is opened again.]]></string>
+    <string name="process_force_stopped"><![CDATA[%s stopped]]></string>
+    <string name="process_from_server"><![CDATA[From AxManager]]></string>
+    <string name="process_gone"><![CDATA[exited]]></string>
+    <string name="process_info_app"><![CDATA[App]]></string>
+    <string name="process_info_cwd"><![CDATA[Working folder]]></string>
+    <string name="process_info_exe"><![CDATA[Program file]]></string>
+    <string name="process_info_nice"><![CDATA[Nice from -20 (most CPU) to 19 (least)]]></string>
+    <string name="process_info_pgid"><![CDATA[Group: a signal sent to the group reaches every member]]></string>
+    <string name="process_info_pid"><![CDATA[Unique number of this process while it runs]]></string>
+    <string name="process_info_policy"><![CDATA[Scheduling group]]></string>
+    <string name="process_info_policy_desc"><![CDATA[How much CPU time Android gives it compared to others]]></string>
+    <string name="process_info_ppid"><![CDATA[Parent: the process that started this one]]></string>
+    <string name="process_info_selinux"><![CDATA[Security context: decides what it may access]]></string>
+    <string name="process_info_uid"><![CDATA[Owner. 0 root, 1000 system, 2000 shell, 10000+ apps]]></string>
+    <string name="process_interval"><![CDATA[Refresh every]]></string>
+    <string name="process_interval_desc"><![CDATA[How often the list updates while live refresh runs. Shorter catches short-lived processes; longer saves battery.]]></string>
+    <string name="process_interval_seconds"><![CDATA[%ds]]></string>
+    <string name="process_limits"><![CDATA[Limits]]></string>
+    <string name="process_limits_desc"><![CDATA[Resource caps the kernel enforces]]></string>
+    <string name="process_limits_soft_hard"><![CDATA[soft / hard]]></string>
+    <string name="process_manager"><![CDATA[Process Manager]]></string>
+    <string name="process_max_rss"><![CDATA[Max RSS (MB)]]></string>
+    <string name="process_min_rss"><![CDATA[Min RSS (MB)]]></string>
+    <string name="process_new"><![CDATA[NEW]]></string>
+    <string name="process_oom_cached"><![CDATA[Cached: killed first when RAM runs low]]></string>
+    <string name="process_oom_foreground"><![CDATA[App on screen: killed last]]></string>
+    <string name="process_oom_never"><![CDATA[Never killed for memory (core system)]]></string>
+    <string name="process_oom_perceptible"><![CDATA[Noticeable in background (music, navigation)]]></string>
+    <string name="process_oom_service"><![CDATA[Background service]]></string>
+    <string name="process_oom_system"><![CDATA[Important system process]]></string>
+    <string name="process_oom_visible"><![CDATA[Visible app]]></string>
+    <string name="process_options"><![CDATA[Sort &amp; filter]]></string>
+    <string name="process_options_desc"><![CDATA[Order the list and narrow it down. Filters add up: a process must match all of them.]]></string>
+    <string name="process_pause"><![CDATA[Pause live refresh]]></string>
+    <string name="process_policy_audio"><![CDATA[audio]]></string>
+    <string name="process_policy_bg"><![CDATA[background, limited CPU]]></string>
+    <string name="process_policy_fg"><![CDATA[foreground]]></string>
+    <string name="process_policy_rs"><![CDATA[restricted]]></string>
+    <string name="process_policy_rt"><![CDATA[real-time]]></string>
+    <string name="process_policy_ta"><![CDATA[top app, the one on screen]]></string>
+    <string name="process_reload"><![CDATA[Reload]]></string>
+    <string name="process_resume"><![CDATA[Resume live refresh]]></string>
+    <string name="process_same_group"><![CDATA[Same process group]]></string>
+    <string name="process_same_group_note"><![CDATA[Everything in group %d]]></string>
+    <string name="process_same_uid"><![CDATA[Same UID]]></string>
+    <string name="process_same_uid_note"><![CDATA[Everything owned by %1$s (%2$d)]]></string>
+    <string name="process_search"><![CDATA[Search name, PID, user, package…]]></string>
+    <string name="process_section_app"><![CDATA[App]]></string>
+    <string name="process_section_cmdline"><![CDATA[Command line]]></string>
+    <string name="process_section_identity"><![CDATA[Identity]]></string>
+    <string name="process_section_internals"><![CDATA[From /proc]]></string>
+    <string name="process_section_usage"><![CDATA[Usage]]></string>
+    <string name="process_send"><![CDATA[Send]]></string>
+    <string name="process_show_all"><![CDATA[Show all %d]]></string>
+    <string name="process_show_children"><![CDATA[Show children]]></string>
+    <string name="process_show_children_note"><![CDATA[Processes started by PID %d]]></string>
+    <string name="process_show_less"><![CDATA[Show less]]></string>
+    <string name="process_sig_cont"><![CDATA[Resume a frozen process.]]></string>
+    <string name="process_sig_hup"><![CDATA[Hang up. Daemons often reload their config; others exit.]]></string>
+    <string name="process_sig_int"><![CDATA[Interrupt, like Ctrl+C in a terminal.]]></string>
+    <string name="process_sig_kill"><![CDATA[End it at once. Cannot be caught or ignored; nothing is saved.]]></string>
+    <string name="process_sig_quit"><![CDATA[Android apps write a stack dump to /data/anr; others exit.]]></string>
+    <string name="process_sig_stop"><![CDATA[Freeze it. Cannot be ignored; CONT resumes it.]]></string>
+    <string name="process_sig_term"><![CDATA[Ask it to exit cleanly. It may save work first, or ignore it.]]></string>
+    <string name="process_sig_usr"><![CDATA[Free for the program to use; its meaning depends on the program.]]></string>
+    <string name="process_signal_confirm"><![CDATA[Send signal?]]></string>
+    <string name="process_signal_kill"><![CDATA[Kill (SIGKILL)]]></string>
+    <string name="process_signal_sent"><![CDATA[%1$s sent to %2$s]]></string>
+    <string name="process_signal_term"><![CDATA[Terminate (SIGTERM)]]></string>
+    <string name="process_signals"><![CDATA[Signals]]></string>
+    <string name="process_signals_desc"><![CDATA[A signal is a message from the kernel to the process. Tap one to send it; refused sends show the reason.]]></string>
+    <string name="process_sort"><![CDATA[Sort by]]></string>
+    <string name="process_sort_cpu"><![CDATA[CPU]]></string>
+    <string name="process_sort_cpu_hint"><![CDATA[Average since it started]]></string>
+    <string name="process_sort_name"><![CDATA[Name]]></string>
+    <string name="process_sort_name_hint"><![CDATA[App label or process name]]></string>
+    <string name="process_sort_pid"><![CDATA[PID]]></string>
+    <string name="process_sort_pid_hint"><![CDATA[Start order: newest is highest]]></string>
+    <string name="process_sort_rss"><![CDATA[Memory (RSS)]]></string>
+    <string name="process_sort_rss_hint"><![CDATA[RAM in use right now]]></string>
+    <string name="process_sort_uid"><![CDATA[Owner (UID)]]></string>
+    <string name="process_sort_uid_hint"><![CDATA[Groups processes by owner]]></string>
+    <string name="process_sort_vsz"><![CDATA[Virtual (VSZ)]]></string>
+    <string name="process_sort_vsz_hint"><![CDATA[Address space reserved]]></string>
+    <string name="process_stat_cpu"><![CDATA[CPU (average)]]></string>
+    <string name="process_stat_cpu_hint"><![CDATA[Share of one core since it started, not right now]]></string>
+    <string name="process_stat_cpu_time"><![CDATA[CPU time]]></string>
+    <string name="process_stat_cpu_time_hint"><![CDATA[Total processor time used]]></string>
+    <string name="process_stat_oom"><![CDATA[Kill priority (oom_score_adj)]]></string>
+    <string name="process_stat_rss"><![CDATA[Memory (RSS)]]></string>
+    <string name="process_stat_rss_hint"><![CDATA[RAM it holds right now]]></string>
+    <string name="process_stat_swap"><![CDATA[Swap]]></string>
+    <string name="process_stat_swap_hint"><![CDATA[Moved out of RAM to swap or zRAM]]></string>
+    <string name="process_stat_threads"><![CDATA[Threads]]></string>
+    <string name="process_stat_threads_hint"><![CDATA[Tasks running in parallel inside it]]></string>
+    <string name="process_stat_uptime"><![CDATA[Running for]]></string>
+    <string name="process_stat_uptime_hint"><![CDATA[Since start, [days-]hh:mm:ss]]></string>
+    <string name="process_stat_vsz"><![CDATA[Virtual (VSZ)]]></string>
+    <string name="process_stat_vsz_hint"><![CDATA[Address space reserved, mostly not real RAM]]></string>
+    <string name="process_state"><![CDATA[State]]></string>
+    <string name="process_state_disk"><![CDATA[Disk wait]]></string>
+    <string name="process_state_disk_desc"><![CDATA[Waiting on storage or hardware; cannot be interrupted until that finishes.]]></string>
+    <string name="process_state_filter_desc"><![CDATA[What the process is doing at the moment of the snapshot. Most processes sleep, waiting for work.]]></string>
+    <string name="process_state_idle"><![CDATA[Idle]]></string>
+    <string name="process_state_idle_desc"><![CDATA[Kernel thread with nothing to do.]]></string>
+    <string name="process_state_running"><![CDATA[Running]]></string>
+    <string name="process_state_running_desc"><![CDATA[Using the CPU now, or ready to.]]></string>
+    <string name="process_state_sleeping"><![CDATA[Sleeping]]></string>
+    <string name="process_state_sleeping_desc"><![CDATA[Waiting for something to do (input, a timer, data). The normal state.]]></string>
+    <string name="process_state_stopped"><![CDATA[Stopped]]></string>
+    <string name="process_state_stopped_desc"><![CDATA[Frozen by a signal or a debugger. SIGCONT resumes it.]]></string>
+    <string name="process_state_zombie"><![CDATA[Zombie]]></string>
+    <string name="process_state_zombie_desc"><![CDATA[Already exited; its parent has not collected the exit status yet. Holds no memory.]]></string>
+    <string name="process_status_desc"><![CDATA[Everything the kernel reports about it]]></string>
+    <string name="process_tree"><![CDATA[Tree]]></string>
+    <string name="process_whole_group"><![CDATA[Whole group (%d)]]></string>
+    <string name="process_whole_group_desc"><![CDATA[Send to every process in this group, not just this one]]></string>
+    <string name="quick_settings"><![CDATA[Quick Settings]]></string>
+    <string name="quick_settings_add"><![CDATA[Add to Quick Settings]]></string>
+    <string name="quick_settings_add_option"><![CDATA[Add option]]></string>
+    <string name="quick_settings_apply_failed"><![CDATA[Failed to apply %s]]></string>
+    <string name="quick_settings_current"><![CDATA[Current: %s]]></string>
+    <string name="quick_settings_decimal"><![CDATA[Decimal]]></string>
+    <string name="quick_settings_desc"><![CDATA[Change your saved settings in one tap]]></string>
+    <string name="quick_settings_edit"><![CDATA[Edit quick setting]]></string>
+    <string name="quick_settings_empty"><![CDATA[No quick settings yet]]></string>
+    <string name="quick_settings_empty_desc"><![CDATA[Long-press a setting in Settings Editor and choose Add to Quick Settings.]]></string>
+    <string name="quick_settings_error_integer"><![CDATA[An integer slider needs whole numbers]]></string>
+    <string name="quick_settings_error_numbers"><![CDATA[Enter valid numbers for min, max and step]]></string>
+    <string name="quick_settings_error_options"><![CDATA[Add at least two options with different values]]></string>
+    <string name="quick_settings_error_range"><![CDATA[Min must be below max, and the step must fit in the range]]></string>
+    <string name="quick_settings_error_toggle"><![CDATA[Enter both values, and make them different]]></string>
+    <string name="quick_settings_integer"><![CDATA[Integer]]></string>
+    <string name="quick_settings_label"><![CDATA[Name]]></string>
+    <string name="quick_settings_max"><![CDATA[Max]]></string>
+    <string name="quick_settings_min"><![CDATA[Min]]></string>
+    <string name="quick_settings_mode"><![CDATA[Control]]></string>
+    <string name="quick_settings_mode_choice"><![CDATA[Options]]></string>
+    <string name="quick_settings_mode_custom"><![CDATA[Custom value]]></string>
+    <string name="quick_settings_mode_custom_desc"><![CDATA[A bookmark: shows the current value, and you type any new value to apply.]]></string>
+    <string name="quick_settings_mode_slider"><![CDATA[Slider]]></string>
+    <string name="quick_settings_mode_toggle"><![CDATA[Switch]]></string>
+    <string name="quick_settings_move_down"><![CDATA[Move down]]></string>
+    <string name="quick_settings_move_up"><![CDATA[Move up]]></string>
+    <string name="quick_settings_needs_permission"><![CDATA[Needs the server, or the settings permission it grants]]></string>
+    <string name="quick_settings_needs_server"><![CDATA[Needs the server running]]></string>
+    <string name="quick_settings_number_type"><![CDATA[Number type]]></string>
+    <string name="quick_settings_off_value"><![CDATA[Value when off]]></string>
+    <string name="quick_settings_offline_desc"><![CDATA[Server is off. Global, Secure and System settings still apply through the app\'s settings permissions.]]></string>
+    <string name="quick_settings_on_value"><![CDATA[Value when on]]></string>
+    <string name="quick_settings_option_label"><![CDATA[Label]]></string>
+    <string name="quick_settings_option_value"><![CDATA[Value]]></string>
+    <string name="quick_settings_remove"><![CDATA[Remove from Quick Settings]]></string>
+    <string name="quick_settings_saved"><![CDATA[Added to Quick Settings]]></string>
+    <string name="quick_settings_step"><![CDATA[Step]]></string>
+    <string name="quick_settings_unset"><![CDATA[(not set)]]></string>
+    <string name="quick_shell"><![CDATA[QuickShell]]></string>
+    <string name="quick_shell_not_supported"><![CDATA[Please activate AxManager first]]></string>
+    <string name="quick_shell_short"><![CDATA[QShell]]></string>
+    <string name="quickshell_add_snippet"><![CDATA[Add snippet]]></string>
+    <string name="quickshell_add_snippet_desc"><![CDATA[A command or a whole script; long ones scroll]]></string>
+    <string name="quickshell_bookmark"><![CDATA[Save snippet]]></string>
+    <string name="quickshell_bookmark_saved"><![CDATA[Saved to snippets]]></string>
+    <string name="quickshell_bookmarks"><![CDATA[Snippets]]></string>
+    <string name="quickshell_bookmarks_desc"><![CDATA[Select text in the command or the output and pick Save snippet]]></string>
+    <string name="quickshell_bookmarks_empty"><![CDATA[No snippets yet]]></string>
+    <string name="quickshell_input_hint"><![CDATA[Type a command]]></string>
+    <string name="quickshell_insert"><![CDATA[Insert]]></string>
+    <string name="quickshell_output_desc"><![CDATA[Show: on screen · Save: in saved logs]]></string>
+    <string name="quickshell_output_section"><![CDATA[Output]]></string>
+    <string name="quickshell_run"><![CDATA[Run]]></string>
+    <string name="quickshell_save_changes"><![CDATA[Save changes]]></string>
+    <string name="quickshell_save_column"><![CDATA[Save]]></string>
+    <string name="quickshell_settings"><![CDATA[Shell settings]]></string>
+    <string name="quickshell_shell_section"><![CDATA[Shell]]></string>
+    <string name="quickshell_show"><![CDATA[Show]]></string>
+    <string name="quickshell_snippet"><![CDATA[Snippet]]></string>
+    <string name="quickshell_snippet_long_hint"><![CDATA[%1$d lines · %2$d chars · tap to view all]]></string>
+    <string name="quickshell_snippet_stats"><![CDATA[%1$d lines · %2$d chars]]></string>
+    <string name="quickshell_snippet_updated"><![CDATA[Snippet updated]]></string>
+    <string name="quickshell_snippets_count"><![CDATA[%d saved]]></string>
+    <string name="quickshell_view_edit"><![CDATA[View / edit]]></string>
+    <string name="re_ignite_and_close"><![CDATA[Re-ignite & Close]]></string>
+    <string name="re_ignite_now"><![CDATA[Re-ignite now]]></string>
+    <string name="reactive_to_apply"><![CDATA[Re-Activate to apply changes]]></string>
+    <string name="remove"><![CDATA[Remove]]></string>
+    <string name="report_issue"><![CDATA[Having Trouble?]]></string>
+    <string name="report_issue_msg"><![CDATA[Encountered a bug or have feedback?]]></string>
+    <string name="report_issue_msg2"><![CDATA[Report it as soon as possible!]]></string>
+    <string name="reset"><![CDATA[Reset]]></string>
+    <string name="reset_both"><![CDATA[Reset Both]]></string>
+    <string name="reset_current_mode"><![CDATA[Current]]></string>
+    <string name="reset_path"><![CDATA[Reset AxManager]]></string>
+    <string name="reset_path_desc"><![CDATA[This action will disable and remove all of your plugins]]></string>
+    <string name="reset_root"><![CDATA[Reset Root]]></string>
+    <string name="reset_shell"><![CDATA[Reset Shell]]></string>
+    <string name="restart_and_close"><![CDATA[Restart & Close]]></string>
+    <string name="restart_service"><![CDATA[Restart Service]]></string>
+    <string name="restore"><![CDATA[Restore]]></string>
+    <string name="restore_plugin_confirmation"><![CDATA[Are you sure you want to restore plugin %s?]]></string>
+    <string name="run_in_any_terminal"><![CDATA[Run in any terminal]]></string>
+    <string name="run_in_any_terminal_desc"><![CDATA[Same arguments as sh, e.g. -c \'id\'. The terminal needs storage access (termux-setup-storage in Termux).]]></string>
+    <string name="run_in_any_terminal_failed"><![CDATA[Can\'t write %s: is the server running?]]></string>
+    <string name="run_in_any_terminal_install"><![CDATA[Install in Termux, then just axsh]]></string>
+    <string name="run_in_any_terminal_keep_alive_hint"><![CDATA[After an app\'s first axsh command, a small helper stays in that app so the next ones start at once. Change it per app under Keep axsh ready in Privilege.]]></string>
+    <string name="run_in_any_terminal_run"><![CDATA[Run with sh]]></string>
+    <string name="save"><![CDATA[Save]]></string>
+    <string name="save_log_filter"><![CDATA[Save Log Filter]]></string>
+    <string name="search_label"><![CDATA[Search]]></string>
+    <string name="search_label_apps"><![CDATA[Search Apps]]></string>
+    <string name="search_label_plugin"><![CDATA[Search Plugin]]></string>
+    <string name="secure_settings"><![CDATA[Secure Settings]]></string>
+    <string name="security_patch"><![CDATA[Security Patch]]></string>
+    <string name="selinux_context"><![CDATA[SELinux Context]]></string>
+    <string name="send"><![CDATA[Send]]></string>
+    <string name="server_mode"><![CDATA[Server Mode]]></string>
+    <string name="server_restart"><![CDATA[Restarting the server]]></string>
+    <string name="server_shutdown"><![CDATA[Stopping the server]]></string>
+    <string name="server_uid"><![CDATA[Server UID]]></string>
+    <string name="server_updating_version"><![CDATA[Updating: %d > %d]]></string>
+    <string name="server_version"><![CDATA[Server Version]]></string>
+    <string name="settings"><![CDATA[Settings]]></string>
+    <string name="settings_about"><![CDATA[About %1$s]]></string>
+    <string name="settings_add_title"><![CDATA[Add setting]]></string>
+    <string name="settings_copy_key"><![CDATA[Copy key]]></string>
+    <string name="settings_copy_value"><![CDATA[Copy value]]></string>
+    <string name="settings_count"><![CDATA[%d entries]]></string>
+    <string name="settings_count_matched"><![CDATA[%1$d of %2$d match]]></string>
+    <string name="settings_edit_title"><![CDATA[Edit setting]]></string>
+    <string name="settings_editor"><![CDATA[Settings Editor]]></string>
+    <string name="settings_empty"><![CDATA[No settings found]]></string>
+    <string name="settings_empty_desc"><![CDATA[Nothing matches the search, or this source is empty.]]></string>
+    <string name="settings_empty_value"><![CDATA[(empty)]]></string>
+    <string name="settings_env_after"><![CDATA[After $%1$s]]></string>
+    <string name="settings_env_after_hint"><![CDATA[Looked in last, after the default. Separate entries with \":\".]]></string>
+    <string name="settings_env_badge_after"><![CDATA[+%d after]]></string>
+    <string name="settings_env_badge_before"><![CDATA[+%d before]]></string>
+    <string name="settings_env_badge_locked"><![CDATA[Locked]]></string>
+    <string name="settings_env_before"><![CDATA[Before $%1$s]]></string>
+    <string name="settings_env_before_hint"><![CDATA[Looked in first, ahead of the default. Separate entries with \":\".]]></string>
+    <string name="settings_env_locked"><![CDATA[Set by AxManager or Android. It is shown here, but can\'t be changed.]]></string>
+    <string name="settings_env_nothing_added"><![CDATA[Nothing added: $%1$s is used as it is.]]></string>
+    <string name="settings_env_ref_desc"><![CDATA[$%1$s stands for the default %1$s that AxManager and Android set, listed below in order. It can\'t be removed: your entries only go before or after it.]]></string>
+    <string name="settings_env_ref_kept"><![CDATA[Always kept]]></string>
+    <string name="settings_key"><![CDATA[Key]]></string>
+    <string name="settings_language"><![CDATA[Language Settings]]></string>
+    <string name="settings_overview"><![CDATA[Overview]]></string>
+    <string name="settings_overview_desc"><![CDATA[Entries per source. Tap one to open it.]]></string>
+    <string name="settings_removed"><![CDATA[Removed]]></string>
+    <string name="settings_reset_value"><![CDATA[Reset]]></string>
+    <string name="settings_saved"><![CDATA[Saved]]></string>
+    <string name="settings_search"><![CDATA[Search key or value]]></string>
+    <string name="settings_section_environment"><![CDATA[Environment]]></string>
+    <string name="settings_section_general"><![CDATA[General]]></string>
+    <string name="settings_section_maintenance"><![CDATA[Maintenance]]></string>
+    <string name="settings_section_more"><![CDATA[More]]></string>
+    <string name="settings_source"><![CDATA[Source]]></string>
+    <string name="settings_tab_all"><![CDATA[All]]></string>
+    <string name="settings_tab_env"><![CDATA[Environment]]></string>
+    <string name="settings_tab_global"><![CDATA[Global]]></string>
+    <string name="settings_tab_props"><![CDATA[Props]]></string>
+    <string name="settings_tab_secure"><![CDATA[Secure]]></string>
+    <string name="settings_tab_system"><![CDATA[System]]></string>
+    <string name="settings_value"><![CDATA[Value]]></string>
+    <string name="settings_value_match_position"><![CDATA[Match %1$d of %2$d for “%3$s”]]></string>
+    <string name="settings_value_modified"><![CDATA[Modified · tap reset to restore the current value]]></string>
+    <string name="settings_value_scroll_hint"><![CDATA[%1$d lines · %2$d chars · scroll inside to read all]]></string>
+    <string name="settings_value_truncated"><![CDATA[%1$d lines · %2$d chars · tap to see all]]></string>
+    <string name="share_command"><![CDATA[Share Command]]></string>
+    <string name="shell_restriction"><![CDATA[Shell Restriction]]></string>
+    <string name="shell_restriction_desc"><![CDATA[This feature will restrict background processing.]]></string>
+    <string name="shortcut_add"><![CDATA[Add shortcut]]></string>
+    <string name="shortcut_added"><![CDATA[\"%s\" added to the home screen]]></string>
+    <string name="shortcut_failed"><![CDATA[Couldn\'t add the shortcut]]></string>
+    <string name="shortcut_icon"><![CDATA[Icon]]></string>
+    <string name="shortcut_icon_banner"><![CDATA[Banner]]></string>
+    <string name="shortcut_icon_gallery"><![CDATA[Gallery]]></string>
+    <string name="shortcut_icon_initials"><![CDATA[Initials]]></string>
+    <string name="shortcut_icon_no_banner"><![CDATA[No banner]]></string>
+    <string name="shortcut_icon_pick"><![CDATA[Pick an image]]></string>
+    <string name="shortcut_name"><![CDATA[Shortcut name]]></string>
+    <string name="shortcut_not_supported"><![CDATA[Your launcher doesn\'t support pinned shortcuts]]></string>
+    <string name="shortcut_permission_msg"><![CDATA[Your system is blocking AxManager from adding shortcuts to the home screen. Open AxManager\'s permission settings, allow \"Home screen shortcuts\", then try again.]]></string>
+    <string name="shortcut_permission_title"><![CDATA[Allow home screen shortcuts]]></string>
+    <string name="shortcut_plugin_uninstalled"><![CDATA[This plugin has been uninstalled]]></string>
+    <string name="shortcut_updated"><![CDATA[Shortcut updated]]></string>
+    <string name="size"><![CDATA[Size]]></string>
+    <string name="sort_by"><![CDATA[Sort by]]></string>
+    <string name="sort_order"><![CDATA[Order]]></string>
+    <string name="special_access_alarms"><![CDATA[Alarms &amp; reminders]]></string>
+    <string name="special_access_alarms_desc"><![CDATA[Lets the app set alarms and run time-critical actions at an exact time.]]></string>
+    <string name="special_access_all_files"><![CDATA[All files access]]></string>
+    <string name="special_access_all_files_desc"><![CDATA[Lets the app read, change and delete every file in shared storage, not only media.]]></string>
+    <string name="special_access_full_screen"><![CDATA[Full screen notifications]]></string>
+    <string name="special_access_full_screen_desc"><![CDATA[Lets the app show notifications that take up the whole screen, like incoming calls or alarms.]]></string>
+    <string name="special_access_install"><![CDATA[Install unknown apps]]></string>
+    <string name="special_access_install_desc"><![CDATA[Lets the app install other apps from outside the app store.]]></string>
+    <string name="special_access_media"><![CDATA[Media management]]></string>
+    <string name="special_access_media_desc"><![CDATA[Lets the app change or delete media files made by other apps without asking each time.]]></string>
+    <string name="special_access_overlay"><![CDATA[Display over other apps]]></string>
+    <string name="special_access_overlay_desc"><![CDATA[Lets the app draw on top of other apps, such as chat heads or floating windows.]]></string>
+    <string name="special_access_usage"><![CDATA[Usage access]]></string>
+    <string name="special_access_usage_desc"><![CDATA[Lets the app see which other apps you use and how often, plus your carrier and language settings.]]></string>
+    <string name="special_access_write_settings"><![CDATA[Modify system settings]]></string>
+    <string name="special_access_write_settings_desc"><![CDATA[Lets the app change system settings such as brightness, screen timeout or ringtone.]]></string>
+    <string name="start"><![CDATA[Start]]></string>
+    <string name="start_as_shell"><![CDATA[Start as Shell]]></string>
+    <string name="start_downloading_plugin"><![CDATA[Start downloading plugin: %s]]></string>
+    <string name="start_pairing"><![CDATA[Start Pairing]]></string>
+    <string name="status_label"><![CDATA[Status]]></string>
+    <string name="stealth"><![CDATA[AX-Stealth Mode]]></string>
+    <string name="stealth_desc"><![CDATA[Apps you haven\'t allowed can\'t see AxManager.]]></string>
+    <string name="stealth_detail"><![CDATA[While on:\n• An app you haven\'t allowed gets no permission dialog and no answer. To it, AxManager isn\'t installed.\n• Shizuku clients through Permission Intercept are included: they get no binder until you allow them.\n• Allow a new app from the app list in AxManager; it connects right away.\n\nNot affected: apps you already allowed keep working.\n\nAxManager itself still shows in the launcher, and to apps that can list every installed app.]]></string>
+    <string name="step_by_step"><![CDATA[Step-by-Step]]></string>
+    <string name="stop_plugins_with_server"><![CDATA[Stop plugins with the server]]></string>
+    <string name="stop_plugins_with_server_desc"><![CDATA[Plugins stop when the server stops.]]></string>
+    <string name="stop_plugins_with_server_detail"><![CDATA[While on:\n• Shutdown and Restart from AxManager stop every plugin first, shown in their log. Restart then ignites them again.\n• If the server dies any other way, plugins are stopped right after.\n\nOff: plugins keep running on their own when the server stops.]]></string>
+    <string name="stop_tcp_debugging"><![CDATA[Stop TCP]]></string>
+    <string name="success"><![CDATA[Success]]></string>
+    <string name="support_me"><![CDATA[Support Me]]></string>
+    <string name="support_me_msg"><![CDATA[AxManager is completely free and open-source. If you find it useful, please follow the project and consider giving it a star on GitHub.]]></string>
+    <string name="support_or_donate"><![CDATA[Support / Donate]]></string>
+    <string name="system_default"><![CDATA[System Default]]></string>
+    <string name="system_settings"><![CDATA[System Settings]]></string>
+    <string name="tcp_debugging"><![CDATA[TCP Debugging]]></string>
+    <string name="tcp_mode"><![CDATA[TCP Mode]]></string>
+    <string name="tcp_mode_desc"><![CDATA[Allows AxManager to restart without Wi-Fi (AxManager must have started once since reboot)]]></string>
+    <string name="tcp_port"><![CDATA[TCP Port]]></string>
+    <string name="tcp_port_value"><![CDATA[TCP Port: %d]]></string>
+    <string name="tcp_will_stop_notice"><![CDATA[TCP/IP is on but TCP mode is off — the next wireless debugging activation will turn TCP/IP off.]]></string>
+    <string name="telegram"><![CDATA[Telegram]]></string>
+    <string name="terminal_auto_scroll"><![CDATA[Auto-scroll]]></string>
+    <string name="terminal_auto_scroll_desc"><![CDATA[Follow new output while at the bottom]]></string>
+    <string name="terminal_copy_truncated"><![CDATA[Copied the first %d characters]]></string>
+    <string name="terminal_goto"><![CDATA[Go]]></string>
+    <string name="terminal_goto_range"><![CDATA[Lines %1$d–%2$d · line or line:column]]></string>
+    <string name="terminal_goto_title"><![CDATA[Go to line]]></string>
+    <string name="terminal_line_numbers"><![CDATA[Line numbers]]></string>
+    <string name="terminal_line_numbers_desc"><![CDATA[Show the line number beside each line]]></string>
+    <string name="terminal_line_short"><![CDATA[Ln]]></string>
+    <string name="terminal_scroll_bottom"><![CDATA[Scroll to bottom]]></string>
+    <string name="terminal_scroll_top"><![CDATA[Scroll to top]]></string>
+    <string name="terminal_search"><![CDATA[Search output]]></string>
+    <string name="terminal_search_hint"><![CDATA[Find in output]]></string>
+    <string name="terminal_search_next"><![CDATA[Next match]]></string>
+    <string name="terminal_search_previous"><![CDATA[Previous match]]></string>
+    <string name="terminal_select_all"><![CDATA[Select all]]></string>
+    <string name="terminal_text_size"><![CDATA[Text size]]></string>
+    <string name="terminal_view_options"><![CDATA[Output view]]></string>
+    <string name="type_command"><![CDATA[Type Command]]></string>
+    <string name="type_exit"><![CDATA[Type Exit]]></string>
+    <string name="type_space"><![CDATA[Type Space]]></string>
+    <string name="type_start"><![CDATA[Type Start]]></string>
+    <string name="type_stderr"><![CDATA[Type Error]]></string>
+    <string name="type_stdin"><![CDATA[Type Input]]></string>
+    <string name="type_stdout"><![CDATA[Type Output]]></string>
+    <string name="type_throw"><![CDATA[Type Throw]]></string>
+    <string name="uid_label"><![CDATA[UID]]></string>
+    <string name="uid_value"><![CDATA[UID: %d]]></string>
+    <string name="understand"><![CDATA[I Understand]]></string>
+    <string name="uninstall"><![CDATA[Uninstall]]></string>
+    <string name="uninstall_plugin_confirmation"><![CDATA[Are you sure you want to uninstall plugin %s?]]></string>
+    <string name="update"><![CDATA[Update]]></string>
+    <string name="updating"><![CDATA[Updating…]]></string>
+    <string name="value_copied"><![CDATA[Value Copied]]></string>
+    <string name="version_pid"><![CDATA[Version: %d | Pid: %d]]></string>
+    <string name="view_command"><![CDATA[View Command]]></string>
+    <string name="view_command_message"><![CDATA[`%s`\n\nThere are some other considerations, please confirm that you have read the help first.]]></string>
+    <string name="volume_down"><![CDATA[Volume DOWN]]></string>
+    <string name="volume_up"><![CDATA[Volume UP]]></string>
+    <string name="web_ui"><![CDATA[WebUI]]></string>
+    <string name="web_ui_configuration"><![CDATA[WebUI Configuration]]></string>
+    <string name="web_ui_more_soon"><![CDATA[More WebUI options soon]]></string>
+    <string name="web_ui_more_soon_desc"><![CDATA[This section is reserved for upcoming WebUI features.]]></string>
+    <string name="webui_plugin_disabled"><![CDATA[This plugin is disabled]]></string>
+    <string name="webui_plugin_no_webui"><![CDATA[This plugin has no WebUI]]></string>
+    <string name="webui_plugin_removed"><![CDATA[This plugin is being removed]]></string>
+    <string name="webui_service_not_running"><![CDATA[AxManager isn\'t active yet]]></string>
+    <string name="webui_shortcut_desc"><![CDATA[Pick a name and an icon for this WebUI shortcut.]]></string>
+    <string name="webui_shortcut_title"><![CDATA[Add to Home Screen]]></string>
+    <string name="what_is_ignite"><![CDATA[What Is Ignite?]]></string>
+    <string name="what_is_ignite_msg"><![CDATA[Ignite was a replace method of reboot in AxManager, you can ignite on Home > Reignite]]></string>
+    <string name="wifi_failed_to_connect"><![CDATA[Failed to connect to Wifi]]></string>
+    <string name="zako_identity_adb"><![CDATA[ADB]]></string>
+    <string name="zako_identity_adb_desc"><![CDATA[Shell / Shizuku-style. Wireless debugging or a computer.]]></string>
+    <string name="zako_identity_note"><![CDATA[ADB and root are two separate paths. One pick, remembered.]]></string>
+    <string name="zako_identity_pick"><![CDATA[Pick this one]]></string>
+    <string name="zako_identity_reselect"><![CDATA[Pick another mode]]></string>
+    <string name="zako_identity_reselect_desc"><![CDATA[Open the four-mode picker again.]]></string>
+    <string name="zako_identity_root"><![CDATA[Root]]></string>
+    <string name="zako_identity_root_desc"><![CDATA[Use the root backend when the device is rooted.]]></string>
+    <string name="zako_identity_section"><![CDATA[Identity]]></string>
+    <string name="zako_identity_subtitle"><![CDATA[One tap now, remembered from next launch.]]></string>
+    <string name="zako_identity_title"><![CDATA[Pick a mode, zako~]]></string>
+    <string name="zako_root_app_count"><![CDATA[Granted apps]]></string>
+    <string name="zako_root_avb_blocked"><![CDATA[Bootloader locked / AVB still on. Unlock and disable verification first.]]></string>
+    <string name="zako_root_back_home"><![CDATA[Back to main]]></string>
+    <string name="zako_root_backend_hint"><![CDATA[Pick which backend to manage after root mode.]]></string>
     <string name="zako_root_backend_ksu"><![CDATA[Kernel-level (Zako)]]></string>
     <string name="zako_root_backend_magisk"><![CDATA[User-level (Mask)]]></string>
-    <string name="zako_root_backend_hint"><![CDATA[Pick which backend to manage after root mode.]]></string>
-    <string name="zako_root_tab_status"><![CDATA[Status]]></string>
-    <string name="zako_root_tab_install"><![CDATA[Install]]></string>
-    <string name="zako_root_tab_apps"><![CDATA[Apps]]></string>
-    <string name="zako_root_tab_modules"><![CDATA[Modules]]></string>
-    <string name="zako_root_tab_logs"><![CDATA[Logs]]></string>
-    <string name="zako_root_tab_shell"><![CDATA[Shell]]></string>
-    <string name="zako_root_back_home"><![CDATA[Back to main]]></string>
-    <string name="zako_root_not_running"><![CDATA[Backend not detected yet. Install it first, or check root / bootloader.]]></string>
-    <string name="zako_root_running"><![CDATA[Running]]></string>
-    <string name="zako_root_version"><![CDATA[Version]]></string>
-    <string name="zako_root_uid"><![CDATA[UID]]></string>
-    <string name="zako_root_module_count"><![CDATA[Modules]]></string>
-    <string name="zako_root_app_count"><![CDATA[Granted apps]]></string>
-    <string name="zako_root_refresh"><![CDATA[Refresh]]></string>
-    <string name="zako_root_pick_img"><![CDATA[Pick boot / init_boot img]]></string>
-    <string name="zako_root_patch"><![CDATA[Patch and flash]]></string>
-    <string name="zako_root_restore"><![CDATA[Restore backup]]></string>
-    <string name="zako_root_partition"><![CDATA[Target partition]]></string>
+    <string name="zako_root_bin_missing"><![CDATA[magiskboot / ksud not bundled in this build; wizard will guide you.]]></string>
+    <string name="zako_root_cmd_label"><![CDATA[Fastboot commands]]></string>
     <string name="zako_root_confirm_partition"><![CDATA[Confirm partition]]></string>
-    <string name="zako_root_avb_blocked"><![CDATA[Bootloader locked / AVB still on. Unlock and disable verification first.]]></string>
-    <string name="zako_root_no_root"><![CDATA[No root shell: copy the fastboot commands below and flash from a computer.]]></string>
-    <string name="zako_root_reboot_hint"><![CDATA[Patched. Reboot to activate the backend, then come back.]]></string>
-    <string name="zako_root_rollback"><![CDATA[Rolled back from backup]]></string>
     <string name="zako_root_empty"><![CDATA[Nothing here yet, zako~]]></string>
-    <string name="zako_root_toggle"><![CDATA[Enable / disable]]></string>
+    <string name="zako_root_log"><![CDATA[Log]]></string>
+    <string name="zako_root_manager"><![CDATA[Root manager]]></string>
+    <string name="zako_root_manager_desc"><![CDATA[Magisk / KernelSU install, apps, modules, logs.]]></string>
+    <string name="zako_root_module_count"><![CDATA[Modules]]></string>
+    <string name="zako_root_no_root"><![CDATA[No root shell: copy the fastboot commands below and flash from a computer.]]></string>
+    <string name="zako_root_not_running"><![CDATA[Backend not detected yet. Install it first, or check root / bootloader.]]></string>
+    <string name="zako_root_partition"><![CDATA[Target partition]]></string>
+    <string name="zako_root_patch"><![CDATA[Patch and flash]]></string>
+    <string name="zako_root_pick_img"><![CDATA[Pick boot / init_boot img]]></string>
+    <string name="zako_root_reboot_hint"><![CDATA[Patched. Reboot to activate the backend, then come back.]]></string>
+    <string name="zako_root_refresh"><![CDATA[Refresh]]></string>
     <string name="zako_root_remove"><![CDATA[Remove]]></string>
+    <string name="zako_root_restore"><![CDATA[Restore backup]]></string>
+    <string name="zako_root_rollback"><![CDATA[Rolled back from backup]]></string>
+    <string name="zako_root_running"><![CDATA[Running]]></string>
     <string name="zako_root_shell_hint"><![CDATA[One command at a time, via the same privileged shell.]]></string>
     <string name="zako_root_shell_run"><![CDATA[Run]]></string>
-    <string name="zako_root_log"><![CDATA[Log]]></string>
-    <string name="zako_root_cmd_label"><![CDATA[Fastboot commands]]></string>
-    <string name="zako_root_bin_missing"><![CDATA[magiskboot / ksud not bundled in this build; wizard will guide you.]]></string>
+    <string name="zako_root_tab_apps"><![CDATA[Apps]]></string>
+    <string name="zako_root_tab_install"><![CDATA[Install]]></string>
+    <string name="zako_root_tab_logs"><![CDATA[Logs]]></string>
+    <string name="zako_root_tab_modules"><![CDATA[Modules]]></string>
+    <string name="zako_root_tab_shell"><![CDATA[Shell]]></string>
+    <string name="zako_root_tab_status"><![CDATA[Status]]></string>
+    <string name="zako_root_toggle"><![CDATA[Enable / disable]]></string>
+    <string name="zako_root_uid"><![CDATA[UID]]></string>
+    <string name="zako_root_version"><![CDATA[Version]]></string>
+    <string name="zako_ui_cancel"><![CDATA[Cancel]]></string>
+    <string name="zako_ui_color_palette"><![CDATA[Color Palette]]></string>
+    <string name="zako_ui_confirm"><![CDATA[Confirm]]></string>
+    <string name="zako_ui_copy_log"><![CDATA[Copy Log]]></string>
+    <string name="zako_ui_crash_log"><![CDATA[Crash Log]]></string>
+    <string name="zako_ui_no_apps"><![CDATA[No apps added yet]]></string>
+    <string name="zako_ui_reset"><![CDATA[Reset]]></string>
+    <string name="zako_ui_restart"><![CDATA[Restart]]></string>
+    <string name="zako_ui_search_text"><![CDATA[Search text]]></string>
+    <string name="zako_ui_wheel"><![CDATA[Wheel]]></string>
 </resources>

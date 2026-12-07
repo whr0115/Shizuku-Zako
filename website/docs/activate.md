@@ -37,8 +37,8 @@ Chrome on Android works too: connect the device to another phone with an OTG cab
 
 After you allow USB debugging, the page:
 
-1. Asks AxManager for its TCP mode and port (`content call --uri content://frb.axeron.manager.server --method getTcpConfig`). When TCP mode is on and ADB isn't on that port yet, it switches ADB to it (`adb tcpip <port>`) and reconnects over USB, which ADB keeps serving.
-2. Runs `pm path frb.axeron.manager` to find where AxManager is installed.
+1. Asks AxManager for its TCP mode and port (`content call --uri content://moe.zako.axeron.server --method getTcpConfig`). When TCP mode is on and ADB isn't on that port yet, it switches ADB to it (`adb tcpip <port>`) and reconnects over USB, which ADB keeps serving.
+2. Runs `pm path moe.zako.axeron` to find where AxManager is installed.
 3. Runs `libaxeron.so` from that install, the same starter the app shows under **View Command**.
 4. Checks that `axeron_server` is running.
 

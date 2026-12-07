@@ -43,6 +43,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import frb.axeron.manager.ui.theme.AxManagerTheme
 import kotlin.system.exitProcess
+import androidx.compose.ui.res.stringResource
+import frb.axeron.manager.R
 
 class CrashActivity : ComponentActivity() {
 
@@ -97,7 +99,7 @@ class CrashActivity : ComponentActivity() {
                         ) {
                             Icon(Icons.Default.ContentCopy, null)
                             Spacer(Modifier.width(8.dp))
-                            Text("Copy Log")
+                            Text(stringResource(R.string.zako_ui_copy_log))
                         }
                         Button(
                             onClick = onRestart,
@@ -105,7 +107,7 @@ class CrashActivity : ComponentActivity() {
                         ) {
                             Icon(Icons.Default.RestartAlt, null)
                             Spacer(Modifier.width(8.dp))
-                            Text("Restart")
+                            Text(stringResource(R.string.zako_ui_restart))
                         }
                     }
                 }

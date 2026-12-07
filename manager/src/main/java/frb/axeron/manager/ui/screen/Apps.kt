@@ -55,6 +55,8 @@ import frb.axeron.manager.ui.component.SearchAppBar
 import frb.axeron.manager.ui.util.LocalFloatingBarInset
 import frb.axeron.manager.ui.component.FloatingBarFab
 import frb.axeron.manager.ui.viewmodel.ViewModelGlobal
+import androidx.compose.ui.res.stringResource
+import frb.axeron.manager.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Destination<RootGraph>
@@ -127,7 +129,7 @@ fun AppsScreen(navigator: DestinationsNavigator, viewModelGlobal: ViewModelGloba
                     .padding(paddingValues),
                 contentAlignment = Alignment.Center
             ) {
-                Text("No apps added yet")
+                Text(stringResource(R.string.zako_ui_no_apps))
             }
         } else {
             LazyColumn(

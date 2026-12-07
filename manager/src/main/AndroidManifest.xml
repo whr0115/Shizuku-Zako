@@ -23,9 +23,9 @@
         android:maxSdkVersion="32" />
 
     <permission
-        android:name="frb.axeron.manager.permission.MANAGER"
+        android:name="moe.zako.axeron.permission.MANAGER"
         android:protectionLevel="signature" />
-    <uses-permission android:name="frb.axeron.manager.permission.MANAGER" />
+    <uses-permission android:name="moe.zako.axeron.permission.MANAGER" />
 
     <application
         android:name=".AxeronApplication"
@@ -189,7 +189,7 @@
             android:directBootAware="true"
             android:enabled="true"
             android:exported="true"
-            android:permission="frb.axeron.manager.permission.MANAGER">
+            android:permission="moe.zako.axeron.permission.MANAGER">
             <intent-filter>
                 <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
             </intent-filter>

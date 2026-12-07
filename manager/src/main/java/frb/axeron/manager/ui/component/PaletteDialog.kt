@@ -40,6 +40,8 @@ import com.github.skydoves.colorpicker.compose.HsvColorPicker
 import com.github.skydoves.colorpicker.compose.rememberColorPickerController
 import frb.axeron.manager.ui.theme.hexToColor
 import kotlin.math.roundToInt
+import androidx.compose.ui.res.stringResource
+import frb.axeron.manager.R
 
 fun colorToHex(color: Color): String {
     val r = (color.red * 255).roundToInt()
@@ -71,7 +73,7 @@ fun PaletteDialog(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Text("Color Palette")
+                Text(stringResource(R.string.zako_ui_color_palette))
                 Box(
                     modifier = Modifier
                         .size(24.dp)
@@ -93,7 +95,7 @@ fun PaletteDialog(
                     Tab(
                         selected = selectedTab == 0,
                         onClick = { selectedTab = 0 },
-                        text = { Text("Wheel") }
+                        text = { Text(stringResource(R.string.zako_ui_wheel)) }
                     )
                     Tab(
                         selected = selectedTab == 1,
@@ -191,16 +193,16 @@ fun PaletteDialog(
         },
         confirmButton = {
             TextButton(onClick = { onConfirm(colorToHex(selectedColor)) }) {
-                Text("Confirm")
+                Text(stringResource(R.string.zako_ui_confirm))
             }
         },
         dismissButton = {
             Row {
                 TextButton(onClick = onReset) {
-                    Text("Reset")
+                    Text(stringResource(R.string.zako_ui_reset))
                 }
                 TextButton(onClick = onDismiss) {
-                    Text("Cancel")
+                    Text(stringResource(R.string.zako_ui_cancel))
                 }
             }
         }
