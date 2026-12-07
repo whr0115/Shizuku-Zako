@@ -116,3 +116,16 @@ ksud (from KernelSU, https://github.com/tiann/KernelSU)
 Dhizuku (https://github.com/iamr0s/Dhizuku, GPL-3.0) is NOT bundled: the app
 only detects it and guides the user to grant access. Dhizuku remains the
 device owner; this app never calls dpm set-device-owner for itself.
+
+========================================================================
+ZAKO phase 3/4/5 (root backends)
+========================================================================
+
+Magisk (https://github.com/topjohnwu/Magisk, GPL-3.0) and
+KernelSU (https://github.com/tiann/KernelSU) are NOT bundled as source.
+The manager only talks to an already-installed backend through the
+privileged shell and ships their official CLI binaries (magiskboot / ksud)
+fetched by CI. Their trademarks and copyrights remain with their owners.
+
+Dhizuku (https://github.com/iamr0s/Dhizuku, GPL-3.0) is NOT bundled either:
+the app detects it and guides granting. It stays the device owner.

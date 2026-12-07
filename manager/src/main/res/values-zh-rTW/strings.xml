@@ -25,4 +25,42 @@
     <string name="zako_identity_reselect"><![CDATA[重新選身份]]></string>
     <string name="zako_identity_reselect_desc"><![CDATA[再開一次那四選一的頁面。]]></string>
     <string name="zako_identity_adb_state"><![CDATA[ADB 服務]]></string>
+
+    <!-- ZAKO: root manager (phase 3/4/5) -->
+    <string name="zako_root_manager"><![CDATA[Root 管理器]]></string>
+    <string name="zako_root_manager_desc"><![CDATA[裝鏡像、授權、模組、日誌都在這兒。]]></string>
+    <string name="zako_root_backend_ksu"><![CDATA[核心級 · 雜魚]]></string>
+    <string name="zako_root_backend_magisk"><![CDATA[使用者級 · 面具]]></string>
+    <string name="zako_root_backend_hint"><![CDATA[root 模式下要管哪個後端，選一個。]]></string>
+    <string name="zako_root_tab_status"><![CDATA[狀態]]></string>
+    <string name="zako_root_tab_install"><![CDATA[安裝]]></string>
+    <string name="zako_root_tab_apps"><![CDATA[授權]]></string>
+    <string name="zako_root_tab_modules"><![CDATA[模組]]></string>
+    <string name="zako_root_tab_logs"><![CDATA[日誌]]></string>
+    <string name="zako_root_tab_shell"><![CDATA[終端]]></string>
+    <string name="zako_root_back_home"><![CDATA[回主介面]]></string>
+    <string name="zako_root_not_running"><![CDATA[還沒認到後端：先裝，或者看看 root / 解鎖狀態。]]></string>
+    <string name="zako_root_running"><![CDATA[工作中]]></string>
+    <string name="zako_root_version"><![CDATA[版本]]></string>
+    <string name="zako_root_uid"><![CDATA[UID]]></string>
+    <string name="zako_root_module_count"><![CDATA[模組數]]></string>
+    <string name="zako_root_app_count"><![CDATA[已授權應用]]></string>
+    <string name="zako_root_refresh"><![CDATA[刷新]]></string>
+    <string name="zako_root_pick_img"><![CDATA[挑一個 boot / init_boot 鏡像]]></string>
+    <string name="zako_root_patch"><![CDATA[打補丁並刷入]]></string>
+    <string name="zako_root_restore"><![CDATA[還原備份]]></string>
+    <string name="zako_root_partition"><![CDATA[目標分區]]></string>
+    <string name="zako_root_confirm_partition"><![CDATA[確認用這個分區]]></string>
+    <string name="zako_root_avb_blocked"><![CDATA[還鎖著 bootloader 或 AVB 沒關：先解鎖、禁校驗再來。]]></string>
+    <string name="zako_root_no_root"><![CDATA[沒有 root shell：把下面 fastboot 指令抄到電腦上刷。]]></string>
+    <string name="zako_root_reboot_hint"><![CDATA[補好了，重啟讓後端生效，再回來看看。]]></string>
+    <string name="zako_root_rollback"><![CDATA[已經從備份還原啦]]></string>
+    <string name="zako_root_empty"><![CDATA[這兒還空著呢，雜魚～]]></string>
+    <string name="zako_root_toggle"><![CDATA[啟用 / 停用]]></string>
+    <string name="zako_root_remove"><![CDATA[刪掉]]></string>
+    <string name="zako_root_shell_hint"><![CDATA[一次一條，走同一個特權 shell。]]></string>
+    <string name="zako_root_shell_run"><![CDATA[跑起來]]></string>
+    <string name="zako_root_log"><![CDATA[輸出]]></string>
+    <string name="zako_root_cmd_label"><![CDATA[Fastboot 指令]]></string>
+    <string name="zako_root_bin_missing"><![CDATA[這版沒帶上 magiskboot / ksud，精靈會給你指令。]]></string>
 </resources>

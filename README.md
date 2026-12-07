@@ -159,3 +159,18 @@ This branch keeps the full AxManager codebase and adds:
 - **Phase 2 flash framework** (`zako/flash/`): automatic `init_boot` / `boot` detection, AVB / locked-bootloader guard, pre-flash backup to `/data/adb/zako-backup/` with sha256 manifest and one-tap restore, and a checkpointed patch/flash chain. `magiskboot` / `ksud` are fetched from official releases by CI and shipped in `assets/zako-bin/`.
 
 License and attribution: the upstream Apache-2.0 LICENSE and NOTICE are preserved above.
+
+---
+
+## Phases 3 / 4 / 5 — root backends
+
+`ZakoRootManagerActivity` is a standalone manager for both root backends.
+It is deliberately **not** part of AxManager's navigation graph, so the ADB,
+device-owner and ADB+device-owner paths are untouched.
+
+- **Kernel-level (KernelSU / "Zako")**: `ksud boot-patch` on GKI kernels; non-GKI devices are not force-flashed, the wizard shows the matching-kernel guide instead.
+- **User-level (Magisk / "Mask")**: `magiskboot unpack` / `repack` on the picked boot image.
+- Shared wizard: automatic `init_boot` / `boot` detection with a confirm step, AVB / locked-bootloader guard, pre-flash backup to `/data/adb/zako-backup/`, `dd` flash when root is available, fastboot commands otherwise, and one-tap restore on failure.
+- Manager tabs: backend status/version/UID, granted apps (magisk.db / ksu .allowlist), `/data/adb/modules` enable/disable/remove, logs, and a privileged shell.
+
+Selection: on first launch, the root card offers the two backend buttons; Settings keeps a "Root manager" entry and "pick another mode". Neither ADB nor the device-owner mode is restarted, replaced or stopped.

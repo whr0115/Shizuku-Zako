@@ -822,4 +822,42 @@
     <string name="zako_identity_reselect"><![CDATA[Pick another mode]]></string>
     <string name="zako_identity_reselect_desc"><![CDATA[Open the four-mode picker again.]]></string>
     <string name="zako_identity_adb_state"><![CDATA[ADB service]]></string>
+
+    <!-- ZAKO: root manager (phase 3/4/5) -->
+    <string name="zako_root_manager"><![CDATA[Root manager]]></string>
+    <string name="zako_root_manager_desc"><![CDATA[Magisk / KernelSU install, apps, modules, logs.]]></string>
+    <string name="zako_root_backend_ksu"><![CDATA[Kernel-level (Zako)]]></string>
+    <string name="zako_root_backend_magisk"><![CDATA[User-level (Mask)]]></string>
+    <string name="zako_root_backend_hint"><![CDATA[Pick which backend to manage after root mode.]]></string>
+    <string name="zako_root_tab_status"><![CDATA[Status]]></string>
+    <string name="zako_root_tab_install"><![CDATA[Install]]></string>
+    <string name="zako_root_tab_apps"><![CDATA[Apps]]></string>
+    <string name="zako_root_tab_modules"><![CDATA[Modules]]></string>
+    <string name="zako_root_tab_logs"><![CDATA[Logs]]></string>
+    <string name="zako_root_tab_shell"><![CDATA[Shell]]></string>
+    <string name="zako_root_back_home"><![CDATA[Back to main]]></string>
+    <string name="zako_root_not_running"><![CDATA[Backend not detected yet. Install it first, or check root / bootloader.]]></string>
+    <string name="zako_root_running"><![CDATA[Running]]></string>
+    <string name="zako_root_version"><![CDATA[Version]]></string>
+    <string name="zako_root_uid"><![CDATA[UID]]></string>
+    <string name="zako_root_module_count"><![CDATA[Modules]]></string>
+    <string name="zako_root_app_count"><![CDATA[Granted apps]]></string>
+    <string name="zako_root_refresh"><![CDATA[Refresh]]></string>
+    <string name="zako_root_pick_img"><![CDATA[Pick boot / init_boot img]]></string>
+    <string name="zako_root_patch"><![CDATA[Patch and flash]]></string>
+    <string name="zako_root_restore"><![CDATA[Restore backup]]></string>
+    <string name="zako_root_partition"><![CDATA[Target partition]]></string>
+    <string name="zako_root_confirm_partition"><![CDATA[Confirm partition]]></string>
+    <string name="zako_root_avb_blocked"><![CDATA[Bootloader locked / AVB still on. Unlock and disable verification first.]]></string>
+    <string name="zako_root_no_root"><![CDATA[No root shell: copy the fastboot commands below and flash from a computer.]]></string>
+    <string name="zako_root_reboot_hint"><![CDATA[Patched. Reboot to activate the backend, then come back.]]></string>
+    <string name="zako_root_rollback"><![CDATA[Rolled back from backup]]></string>
+    <string name="zako_root_empty"><![CDATA[Nothing here yet, zako~]]></string>
+    <string name="zako_root_toggle"><![CDATA[Enable / disable]]></string>
+    <string name="zako_root_remove"><![CDATA[Remove]]></string>
+    <string name="zako_root_shell_hint"><![CDATA[One command at a time, via the same privileged shell.]]></string>
+    <string name="zako_root_shell_run"><![CDATA[Run]]></string>
+    <string name="zako_root_log"><![CDATA[Log]]></string>
+    <string name="zako_root_cmd_label"><![CDATA[Fastboot commands]]></string>
+    <string name="zako_root_bin_missing"><![CDATA[magiskboot / ksud not bundled in this build; wizard will guide you.]]></string>
 </resources>

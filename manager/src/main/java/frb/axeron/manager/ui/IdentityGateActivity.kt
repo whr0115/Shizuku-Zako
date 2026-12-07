@@ -39,6 +39,8 @@ import androidx.compose.ui.unit.dp
 import frb.axeron.manager.R
 import frb.axeron.manager.ui.theme.AxManagerTheme
 import frb.axeron.manager.zako.identity.IdentityRuntime
+import frb.axeron.manager.zako.root.ZakoBackend
+import frb.axeron.manager.zako.root.ZakoRootManagerActivity
 
 /**
  * ZAKO 阶段一：首次启动的四身份闸门。
@@ -57,9 +59,9 @@ class IdentityGateActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
-        val prefs = getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val p = prefs()
         val force = intent.getBooleanExtra(EXTRA_FORCE, false)
-        val saved = prefs.getString(KEY, null)
+        val saved = p.getString(KEY, null)
 
         if (!force && saved != null) {
             goMain()
@@ -71,10 +73,11 @@ class IdentityGateActivity : ComponentActivity() {
                 IdentityScreen(
                     current = saved,
                     onPick = { mode ->
-                        prefs.edit().putString(KEY, mode).apply()
+                        p.edit().putString(KEY, mode).apply()
                         IdentityRuntime.apply(mode, this@IdentityGateActivity)
                         goMain()
-                    }
+                    },
+                    onPickRoot = { backendId -> goRoot(backendId) }
                 )
             }
         }
@@ -84,10 +87,30 @@ class IdentityGateActivity : ComponentActivity() {
         startActivity(Intent(this, AxActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         finish()
     }
+
+    /** root 身份：记录后端并进独立管理器；主界面入口保持不变。 */
+    private fun goRoot(backendId: String) {
+        prefs().edit()
+            .putString(KEY, IdentityRuntime.ROOT)
+            .putString("root_backend", backendId)
+            .apply()
+        IdentityRuntime.apply(IdentityRuntime.ROOT, this)
+        startActivity(
+            Intent(this, ZakoRootManagerActivity::class.java)
+                .putExtra(ZakoRootManagerActivity.EXTRA_BACKEND, backendId)
+        )
+        finish()
+    }
+
+    private fun prefs() = getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 }
 
 @Composable
-private fun IdentityScreen(current: String?, onPick: (String) -> Unit) {
+private fun IdentityScreen(
+    current: String?,
+    onPick: (String) -> Unit,
+    onPickRoot: (String) -> Unit
+) {
     val context = LocalContext.current
     val dhizukuInstalled = remember { IdentityRuntime.isDhizukuInstalled(context) }
     val dhizukuActive = remember { IdentityRuntime.isDhizukuDeviceOwner(context) }
@@ -129,6 +152,34 @@ private fun IdentityScreen(current: String?, onPick: (String) -> Unit) {
                 chosen = current == IdentityRuntime.ROOT,
                 onPick = { onPick(IdentityRuntime.ROOT) }
             )
+
+            // root 模式再选后端：内核级走 KSU，用户级走 Magisk
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                colors = CardDefaults.cardColors(
+                    containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+                )
+            ) {
+                Column(modifier = Modifier.padding(16.dp)) {
+                    Text(
+                        text = stringResource(R.string.zako_root_backend_hint),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    Spacer(Modifier.height(10.dp))
+                    Row(modifier = Modifier.fillMaxWidth()) {
+                        Button(
+                            onClick = { onPickRoot(ZakoBackend.KERNELSU.id) },
+                            modifier = Modifier.weight(1f)
+                        ) { Text(stringResource(R.string.zako_root_backend_ksu)) }
+                        Spacer(Modifier.width(8.dp))
+                        Button(
+                            onClick = { onPickRoot(ZakoBackend.MAGISK.id) },
+                            modifier = Modifier.weight(1f)
+                        ) { Text(stringResource(R.string.zako_root_backend_magisk)) }
+                    }
+                }
+            }
 
             Card(
                 modifier = Modifier.fillMaxWidth(),

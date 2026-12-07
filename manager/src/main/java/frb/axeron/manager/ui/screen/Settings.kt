@@ -272,6 +272,20 @@ fun SettingsScreen(navigator: DestinationsNavigator, viewModelGlobal: ViewModelG
             SettingsSectionHeader(stringResource(R.string.zako_identity_section))
             SettingsGroup {
                 SettingsRow(
+                    iconVector = androidx.compose.material.icons.Icons.Filled.Memory,
+                    label = stringResource(R.string.zako_root_manager),
+                    description = stringResource(R.string.zako_root_manager_desc),
+                    onClick = {
+                        zakoCtx.startActivity(
+                            android.content.Intent(
+                                zakoCtx,
+                                frb.axeron.manager.zako.root.ZakoRootManagerActivity::class.java
+                            )
+                        )
+                    },
+                    showDivider = true
+                )
+                SettingsRow(
                     iconVector = androidx.compose.material.icons.Icons.Filled.RestartAlt,
                     label = stringResource(R.string.zako_identity_reselect),
                     description = stringResource(R.string.zako_identity_reselect_desc),
