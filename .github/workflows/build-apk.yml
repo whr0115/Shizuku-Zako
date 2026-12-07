@@ -1,0 +1,97 @@
+name: Zako Debug APK
+
+on:
+  push:
+    branches: [ master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout (Axeron-API submodule included)
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 0
+
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Accept SDK licenses and install NDK / CMake
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;29.0.14206865" "cmake;3.31.0+" > /dev/null || true
+
+      # AxManager 的 signingConfigs.frb-project 从 local.properties 读，
+      # CI 里没有就生成一个 debug keystore，否则 storeFile=null 直接编译失败。
+      - name: Write local signing config
+        run: |
+          keytool -genkeypair -v -keystore "$GITHUB_WORKSPACE/debug.keystore" \
+            -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass android -keypass android \
+            -dname "CN=Android Debug,O=Android,C=US"
+          echo "signing.storeFile=$GITHUB_WORKSPACE/debug.keystore" > local.properties
+          echo "signing.storePassword=android" >> local.properties
+          echo "signing.keyAlias=androiddebugkey" >> local.properties
+          echo "signing.keyPassword=android" >> local.properties
+
+      - name: Gradle properties for CI
+        run: |
+          echo 'org.gradle.caching=true' >> gradle.properties
+          echo 'org.gradle.parallel=true' >> gradle.properties
+          echo 'android.native.buildOutput=verbose' >> gradle.properties
+
+      - name: Build debug APK
+        run: |
+          set -o pipefail
+          ./gradlew :manager:assembleDebug --stacktrace 2>&1 | tee /tmp/zako-build.log
+
+      - name: Surface build errors
+        if: failure()
+        run: |
+          echo "--- last 150 lines ---"
+          tail -n 150 /tmp/zako-build.log || true
+          echo "--- error annotations ---"
+          grep -E '(^e: |error:|FAILURE:|Execution failed|Caused by:|Compilation error|What went wrong)' /tmp/zako-build.log | head -n 30 | while IFS= read -r line; do
+            echo "::error::$line"
+          done || true
+
+      - name: List APK outputs
+        if: always()
+        run: find manager/build/outputs -maxdepth 5 -type f -name '*.apk' -print || true
+
+      - name: Upload debug APK
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zako-debug-apk
+          path: manager/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+      - name: Publish APK to ci-output branch
+        if: success()
+        run: |
+          APK=$(ls manager/build/outputs/apk/debug/*.apk | head -n 1)
+          cp "$APK" /tmp/zako-debug.apk
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan ci-output
+          git rm -rf . > /dev/null 2>&1 || true
+          cp /tmp/zako-debug.apk zako-debug.apk
+          git add -f zako-debug.apk
+          git commit -m "ci: debug APK for ${GITHUB_SHA::12}"
+          git push -f origin ci-output
