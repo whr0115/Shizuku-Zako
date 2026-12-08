@@ -29,7 +29,7 @@ import frb.axeron.manager.R
 class WebPreviewActivity : ComponentActivity() {
 
     companion object {
-        private const val EXTRA_URL = "ax2.preview.url"
+        private const val EXTRA_URL = "axeron.preview.url"
 
         fun intentFor(context: Context, url: String): Intent =
             Intent(context, WebPreviewActivity::class.java).putExtra(EXTRA_URL, url)
@@ -64,13 +64,13 @@ class WebPreviewActivity : ComponentActivity() {
             setPadding(dp(12), dp(10), dp(12), dp(10))
         }
         val back = TextView(this).apply {
-            text = getString(R.string.ax2_web_preview_back)
+            text = getString(R.string.axeron_web_preview_back)
             textSize = 14f
             setPadding(dp(4), dp(4), dp(14), dp(4))
             setOnClickListener { onBackPressedDispatcher.onBackPressed() }
         }
         addressView = TextView(this).apply {
-            text = getString(R.string.ax2_web_preview_title)
+            text = getString(R.string.axeron_web_preview_title)
             textSize = 13f
             maxLines = 1
             layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)

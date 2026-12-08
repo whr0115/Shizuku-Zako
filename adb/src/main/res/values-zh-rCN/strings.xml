@@ -9,12 +9,12 @@
     <string name="adb_pairing_found_text">输入“无线调试”中显示的 6 位配对码。</string>
     <string name="adb_pairing_working_title">正在配对…</string>
     <string name="adb_pairing_paired_title">配对成功</string>
-    <string name="adb_pairing_starting_text">正在启动 AxManager…</string>
-    <string name="adb_pairing_activated_title">AxManager 已激活</string>
+    <string name="adb_pairing_starting_text">正在启动 Axeron…</string>
+    <string name="adb_pairing_activated_title">Axeron 已激活</string>
     <string name="adb_pairing_activated_text">服务正在运行。</string>
 
     <string name="adb_pairing_failed_title">配对失败</string>
-    <string name="adb_pairing_start_failed_title">无法启动 AxManager</string>
+    <string name="adb_pairing_start_failed_title">无法启动 Axeron</string>
     <string name="adb_pairing_timeout_title">配对超时</string>
     <string name="adb_pairing_timeout_text">打开“无线调试”，然后点按“重试”。</string>
 

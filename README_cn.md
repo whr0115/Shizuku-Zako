@@ -28,7 +28,7 @@ AxManager 以 `shell` 用户（通过无线调试、电脑或另一台手机经 
 采用熟悉的 Magisk/KernelSU 结构的模块，由 AxManager 的服务运行，而不是 root 守护进程。[插件文档](https://axmanager.app/zh/plugin/what-is-plugin.html)
 - `module.prop`、`customize.sh`、`post-fs-data.sh`、`service.sh`、`system.prop`、`action.sh`、`uninstall.sh`，以及 `system/bin`（链接到位于 `PATH` 中的 `$AXERONXBIN`）。
 - 完整的 **BusyBox**（支持独立模式），以及 `AXERON`、`AXERONVER`、`AXERONDIR`、`AXERONBIN`、`TMPDIR` 环境变量。
-- **WebUI**：兼容 KernelSU 的 `ksu` JavaScript API，加上 AxManager 自己的 `Axeron` API，并可为插件的 WebUI 创建桌面快捷方式。WebUI 只显示插件自己的页面：其他网站会在浏览器中打开，无法访问这些 API。
+- **WebUI**：兼容 KernelSU 的 `ksu` JavaScript API，加上 AxManager 自己的 `Axeron` API，并可为插件的 WebUI 创建桌面快捷方式。WebUI 只显示插件自己的页面：其他网站会在应用内预览页打开，无法访问这些 API。
 - **干净的进程生命周期**：插件启动的每个进程（无论来自其任何脚本、操作按钮还是 WebUI）都带有 `AXERON_PLUGIN=<id>` 标记，因此禁用或移除插件会停止它的全部进程，包括守护进程。
 - 可选：**服务停止时停止所有插件**，或让插件独立继续运行。
 - **开发者模式**会增加一张信息卡片，显示插件脚本看到的路径和变量值。

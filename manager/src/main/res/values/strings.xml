@@ -8,15 +8,15 @@
     <string name="activate_access_secure"><![CDATA[Secure]]></string>
     <string name="activate_access_system"><![CDATA[System]]></string>
     <string name="activate_by_computer"><![CDATA[Start by connecting to a computer]]></string>
-    <string name="activate_by_computer_desc"><![CDATA[For devices without root, you need to use adb to start AxManager (requires computer connection). This process needs to be repeated every time the device restarted.]]></string>
+    <string name="activate_by_computer_desc"><![CDATA[For devices without root, you need to use adb to start Axeron (requires computer connection). This process needs to be repeated every time the device restarted.]]></string>
     <string name="activate_by_otg"><![CDATA[Activate via OTG]]></string>
-    <string name="activate_by_otg_desc"><![CDATA[Use this phone as the computer: connect another phone with an OTG cable and start AxManager on it.]]></string>
+    <string name="activate_by_otg_desc"><![CDATA[Use this phone as the computer: connect another phone with an OTG cable and start Axeron on it.]]></string>
     <string name="activate_by_root"><![CDATA[Start (for rooted devices)]]></string>
-    <string name="activate_by_root_msg"><![CDATA[In addition, AxManager can be started automatically on boot. If not, please check if your system or third-party tools have restricted AxManager.<br>You can refer to %s.]]></string>
+    <string name="activate_by_root_msg"><![CDATA[In addition, Axeron can be started automatically on boot. If not, please check if your system or third-party tools have restricted Axeron.<br>You can refer to %s.]]></string>
     <string name="activate_by_tcp"><![CDATA[Activate by TCP Debugging]]></string>
     <string name="activate_by_tcp_desc"><![CDATA[You can Activate using TCP debugging, without connecting to a computer.]]></string>
     <string name="activate_by_wireless"><![CDATA[Start via Wireless Debugging]]></string>
-    <string name="activate_by_wireless_desc"><![CDATA[On Android 11 or above, you can enable Wireless debugging and start AxManager directly from your device, without connecting to a computer.
+    <string name="activate_by_wireless_desc"><![CDATA[On Android 11 or above, you can enable Wireless debugging and start Axeron directly from your device, without connecting to a computer.
 
 Please view step-by-step guide first.]]></string>
     <string name="activate_section_other_device"><![CDATA[Another device]]></string>
@@ -28,11 +28,11 @@ Please view step-by-step guide first.]]></string>
     <string name="activation_failed"><![CDATA[Activation failed]]></string>
     <string name="activation_pairing_started"><![CDATA[Pairing started — follow the notification to pair, then try again.]]></string>
     <string name="activation_running"><![CDATA[Activating…]]></string>
-    <string name="activation_server_timeout"><![CDATA[The starter ran, but the AxManager server didn’t connect. Check the log above.]]></string>
-    <string name="activation_success"><![CDATA[AxManager is running]]></string>
+    <string name="activation_server_timeout"><![CDATA[The starter ran, but the Axeron server didn’t connect. Check the log above.]]></string>
+    <string name="activation_success"><![CDATA[Axeron is running]]></string>
     <string name="activation_tcp_stop"><![CDATA[Stop TCP debugging]]></string>
     <string name="active_on_boot"><![CDATA[Activate on Boot]]></string>
-    <string name="active_on_boot_desc"><![CDATA[Auto activate AxManager on boot (Root / ADB on Android 11+ (Experimental))]]></string>
+    <string name="active_on_boot_desc"><![CDATA[Auto activate Axeron on boot (Root / ADB on Android 11+ (Experimental))]]></string>
     <string name="adb_client_connected"><![CDATA[ADB client connected]]></string>
     <string name="adb_failed_to_auto_active"><![CDATA[Failed to auto activate ADB]]></string>
     <string name="adb_failed_to_get_port"><![CDATA[Failed to get Port]]></string>
@@ -48,7 +48,7 @@ Please view step-by-step guide first.]]></string>
     <string name="add_web_ui_shortcut_msg"><![CDATA[Add WebUI shortcut of this plugin to your homescreen]]></string>
     <string name="android_properties"><![CDATA[Android Properties]]></string>
     <string name="android_version"><![CDATA[Android Version]]></string>
-    <string name="app_name"><![CDATA[Axeron 2 Mod]]></string>
+    <string name="app_name">Axeron</string>
     <string name="app_op_unknown_desc"><![CDATA[Set by the system or this ROM; what it controls isn’t known here.]]></string>
     <string name="appearance"><![CDATA[Appearance]]></string>
     <string name="appop_mode_allow"><![CDATA[Allow]]></string>
@@ -75,7 +75,7 @@ Please view step-by-step guide first.]]></string>
     <string name="ask_install_plugin_msg"><![CDATA[The following modules will be installed:]]></string>
     <string name="ask_remove_settings"><![CDATA[Remove Settings Now?]]></string>
     <string name="ask_remove_settings_msg"><![CDATA[This action will remove this setting permanently]]></string>
-    <string name="ask_reset_path"><![CDATA[Reset AxManager Now?]]></string>
+    <string name="ask_reset_path"><![CDATA[Reset Axeron Now?]]></string>
     <string name="ask_reset_path_desc"><![CDATA[This action will disable and remove all of your plugins
 
 at %s]]></string>
@@ -90,7 +90,7 @@ at %s]]></string>
     <string name="axeron_permission_shizuku_missing"><![CDATA[Some older Shizuku apps (e.g. old ZArchiver) only connect when the Shizuku app is installed. Install it if such an app can’t find Shizuku; it doesn’t need to be started.]]></string>
     <string name="axsh_keep_alive"><![CDATA[Keep axsh ready]]></string>
     <string name="axsh_keep_alive_never"><![CDATA[No limit]]></string>
-    <string name="axsh_keep_alive_never_note"><![CDATA[Stays until the server stops or AxManager updates. About 3 MB of memory.]]></string>
+    <string name="axsh_keep_alive_never_note"><![CDATA[Stays until the server stops or Axeron updates. About 3 MB of memory.]]></string>
     <string name="axsh_keep_alive_off"><![CDATA[Off]]></string>
     <string name="axsh_keep_alive_off_note"><![CDATA[Every command starts a new helper, about a second each.]]></string>
     <string name="axsh_keep_alive_pick"><![CDATA[Changing it restarts the helper]]></string>
@@ -101,8 +101,8 @@ at %s]]></string>
     <string name="boot_watchdog_action_retry"><![CDATA[Retry]]></string>
     <string name="boot_watchdog_action_wifi"><![CDATA[Open Wi-Fi]]></string>
     <string name="boot_watchdog_channel"><![CDATA[Start after reboot]]></string>
-    <string name="boot_watchdog_done"><![CDATA[AxManager is active]]></string>
-    <string name="boot_watchdog_failed"><![CDATA[Couldn’t start AxManager]]></string>
+    <string name="boot_watchdog_done"><![CDATA[Axeron is active]]></string>
+    <string name="boot_watchdog_failed"><![CDATA[Couldn’t start Axeron]]></string>
     <string name="boot_watchdog_progress"><![CDATA[Step %1$d of %2$d]]></string>
     <string name="boot_watchdog_step_connect"><![CDATA[Connecting to adbd]]></string>
     <string name="boot_watchdog_step_port"><![CDATA[Looking up the wireless debugging port]]></string>
@@ -111,7 +111,7 @@ at %s]]></string>
     <string name="boot_watchdog_step_wifi"><![CDATA[Waiting for Wi-Fi — turn it on]]></string>
     <string name="boot_watchdog_step_wireless_debugging"><![CDATA[Turning on wireless debugging]]></string>
     <string name="boot_watchdog_timeout"><![CDATA[The server didn’t come up in time]]></string>
-    <string name="boot_watchdog_title"><![CDATA[Starting AxManager]]></string>
+    <string name="boot_watchdog_title"><![CDATA[Starting Axeron]]></string>
     <string name="boot_watchdog_wifi_timeout"><![CDATA[Wi-Fi wasn’t turned on in time]]></string>
     <string name="cancel"><![CDATA[Cancel]]></string>
     <string name="changelog"><![CDATA[Changelog]]></string>
@@ -151,7 +151,7 @@ at %s]]></string>
     <string name="enable_wireless_debugging"><![CDATA[Enable Wireless Debugging]]></string>
     <string name="enable_wireless_debugging_msg"><![CDATA[Please enable "Wireless debugging" in "Developer options". "Wireless debugging" is automatically disabled when network changes.
 
-Note, do not disable "Developer options" or "USB debugging", or AxManager will be stopped.]]></string>
+Note, do not disable "Developer options" or "USB debugging", or Axeron will be stopped.]]></string>
     <string name="exec"><![CDATA[Exec]]></string>
     <string name="failed"><![CDATA[Failed]]></string>
     <string name="failed_disable_plugin"><![CDATA[Failed to disable plugin: %s]]></string>
@@ -181,7 +181,7 @@ Note, do not disable "Developer options" or "USB debugging", or AxManager will b
     <string name="home_need_fix"><![CDATA[Need extra step]]></string>
     <string name="home_need_fix_msg"><![CDATA[Click to see how to fix]]></string>
     <string name="home_not_running"><![CDATA[Need to Activate]]></string>
-    <string name="home_not_running_msg"><![CDATA[Click to activating AxManager]]></string>
+    <string name="home_not_running_msg"><![CDATA[Click to activating Axeron]]></string>
     <string name="home_running"><![CDATA[Running]]></string>
     <string name="home_section_device"><![CDATA[Device Information]]></string>
     <string name="home_section_help"><![CDATA[Help &amp; Support]]></string>
@@ -210,14 +210,14 @@ Note, do not disable "Developer options" or "USB debugging", or AxManager will b
     <string name="idle"><![CDATA[Idle]]></string>
     <string name="ignite"><![CDATA[Ignite]]></string>
     <string name="ignite_when_relog"><![CDATA[Relog to Ignite]]></string>
-    <string name="ignite_when_relog_desc"><![CDATA[When you relog AxManager will Re-Ignite]]></string>
+    <string name="ignite_when_relog_desc"><![CDATA[When you relog Axeron will Re-Ignite]]></string>
     <string name="install"><![CDATA[Install]]></string>
     <string name="instruction"><![CDATA[Instruction]]></string>
     <string name="invalid_port"><![CDATA[Port must be between 1024 and 65535]]></string>
     <string name="kernel_version"><![CDATA[Kernel]]></string>
     <string name="key_copied"><![CDATA[Key Copied]]></string>
-    <string name="learn_more"><![CDATA[Learn AxManager]]></string>
-    <string name="learn_more_msg"><![CDATA[Learn how to use AxManager and how to make a plugin]]></string>
+    <string name="learn_more"><![CDATA[Learn Axeron]]></string>
+    <string name="learn_more_msg"><![CDATA[Learn how to use Axeron and how to make a plugin]]></string>
     <string name="log_error_code"><![CDATA[Error code: %d.
  %s Please save and check the log.]]></string>
     <string name="log_saved_to"><![CDATA[Log saved to %s]]></string>
@@ -237,9 +237,9 @@ Note, do not disable "Developer options" or "USB debugging", or AxManager will b
     <string name="open_developer_opt"><![CDATA[Developer]]></string>
     <string name="otg_activate"><![CDATA[Activate]]></string>
     <string name="otg_failed_connection"><![CDATA[Connection failed. Replug the cable and try again.]]></string>
-    <string name="otg_failed_not_installed"><![CDATA[AxManager isn’t installed on the other phone]]></string>
+    <string name="otg_failed_not_installed"><![CDATA[Axeron isn’t installed on the other phone]]></string>
     <string name="otg_failed_permission"><![CDATA[USB access wasn’t allowed]]></string>
-    <string name="otg_failed_start"><![CDATA[AxManager couldn’t start on the other phone]]></string>
+    <string name="otg_failed_start"><![CDATA[Axeron couldn’t start on the other phone]]></string>
     <string name="otg_no_device_hint"><![CDATA[Using a USB-C to USB-C cable? The other phone may have become the host. Open the USB notification on either phone and set "USB controlled by" so this phone is in control.]]></string>
     <string name="otg_not_supported"><![CDATA[This phone doesn’t support USB host (OTG).]]></string>
     <string name="otg_open"><![CDATA[Start OTG]]></string>
@@ -251,13 +251,13 @@ Note, do not disable "Developer options" or "USB debugging", or AxManager will b
     <string name="otg_role_unsupported"><![CDATA[No USB host support]]></string>
     <string name="otg_scan"><![CDATA[Scan again]]></string>
     <string name="otg_sheet_desc"><![CDATA[Open this on both phones and pick a role on each: the computer activates the target.]]></string>
-    <string name="otg_status_activating"><![CDATA[Starting AxManager on the other phone…]]></string>
+    <string name="otg_status_activating"><![CDATA[Starting Axeron on the other phone…]]></string>
     <string name="otg_status_connecting"><![CDATA[Connecting… check the other phone for a prompt]]></string>
     <string name="otg_status_found"><![CDATA[Ready: %s]]></string>
     <string name="otg_status_no_device"><![CDATA[No device found. Check the cable and USB debugging.]]></string>
     <string name="otg_status_scanning"><![CDATA[Looking for a device…]]></string>
-    <string name="otg_status_success"><![CDATA[AxManager is active on the other phone]]></string>
-    <string name="otg_steps"><![CDATA[1. Install AxManager
+    <string name="otg_status_success"><![CDATA[Axeron is active on the other phone]]></string>
+    <string name="otg_steps"><![CDATA[1. Install Axeron
 2. Turn on USB debugging
 3. Open Activate via OTG there and choose Target (shows its progress)
 4. Connect both phones with an OTG cable
@@ -267,13 +267,13 @@ Note, do not disable "Developer options" or "USB debugging", or AxManager will b
     <string name="otg_target_check_debugging"><![CDATA[USB debugging is on]]></string>
     <string name="otg_target_check_debugging_off"><![CDATA[USB debugging is off]]></string>
     <string name="otg_target_check_link"><![CDATA[Connected to the computer phone]]></string>
-    <string name="otg_target_check_server"><![CDATA[AxManager is running on this phone]]></string>
-    <string name="otg_target_check_server_waiting"><![CDATA[Waiting for the computer phone to start AxManager]]></string>
+    <string name="otg_target_check_server"><![CDATA[Axeron is running on this phone]]></string>
+    <string name="otg_target_check_server_waiting"><![CDATA[Waiting for the computer phone to start Axeron]]></string>
     <string name="otg_target_check_waiting_cable"><![CDATA[Waiting for the cable]]></string>
     <string name="otg_target_host_warning"><![CDATA[The other phone must be in control of USB. Open the USB notification and set "USB controlled by" to the connected device.]]></string>
     <string name="otg_target_only"><![CDATA[This phone can only be the target (no USB host support).]]></string>
     <string name="otg_target_open_dev"><![CDATA[Open]]></string>
-    <string name="otg_target_status_done"><![CDATA[AxManager is active on this phone]]></string>
+    <string name="otg_target_status_done"><![CDATA[Axeron is active on this phone]]></string>
     <string name="otg_target_status_host"><![CDATA[This phone became the USB host]]></string>
     <string name="otg_target_status_linked"><![CDATA[Connected — waiting for activation]]></string>
     <string name="otg_target_status_waiting"><![CDATA[Waiting for the computer phone…]]></string>
@@ -415,7 +415,7 @@ Grant permission so the feature can run properly.]]></string>
     <string name="process_force_stop"><![CDATA[Force stop %s]]></string>
     <string name="process_force_stop_desc"><![CDATA[Force stop ends every process of the app and stops its alarms and jobs until it is opened again.]]></string>
     <string name="process_force_stopped"><![CDATA[%s stopped]]></string>
-    <string name="process_from_server"><![CDATA[From AxManager]]></string>
+    <string name="process_from_server"><![CDATA[From Axeron]]></string>
     <string name="process_gone"><![CDATA[exited]]></string>
     <string name="process_info_app"><![CDATA[App]]></string>
     <string name="process_info_cwd"><![CDATA[Working folder]]></string>
@@ -571,7 +571,7 @@ Grant permission so the feature can run properly.]]></string>
     <string name="quick_settings_step"><![CDATA[Step]]></string>
     <string name="quick_settings_unset"><![CDATA[(not set)]]></string>
     <string name="quick_shell"><![CDATA[QuickShell]]></string>
-    <string name="quick_shell_not_supported"><![CDATA[Please activate AxManager first]]></string>
+    <string name="quick_shell_not_supported"><![CDATA[Please activate Axeron first]]></string>
     <string name="quick_shell_short"><![CDATA[QShell]]></string>
     <string name="quickshell_add_snippet"><![CDATA[Add snippet]]></string>
     <string name="quickshell_add_snippet_desc"><![CDATA[A command or a whole script; long ones scroll]]></string>
@@ -606,7 +606,7 @@ Grant permission so the feature can run properly.]]></string>
     <string name="reset"><![CDATA[Reset]]></string>
     <string name="reset_both"><![CDATA[Reset Both]]></string>
     <string name="reset_current_mode"><![CDATA[Current]]></string>
-    <string name="reset_path"><![CDATA[Reset AxManager]]></string>
+    <string name="reset_path"><![CDATA[Reset Axeron]]></string>
     <string name="reset_path_desc"><![CDATA[This action will disable and remove all of your plugins]]></string>
     <string name="reset_root"><![CDATA[Reset Root]]></string>
     <string name="reset_shell"><![CDATA[Reset Shell]]></string>
@@ -654,9 +654,9 @@ Grant permission so the feature can run properly.]]></string>
     <string name="settings_env_badge_locked"><![CDATA[Locked]]></string>
     <string name="settings_env_before"><![CDATA[Before $%1$s]]></string>
     <string name="settings_env_before_hint"><![CDATA[Looked in first, ahead of the default. Separate entries with ":".]]></string>
-    <string name="settings_env_locked"><![CDATA[Set by AxManager or Android. It is shown here, but can’t be changed.]]></string>
+    <string name="settings_env_locked"><![CDATA[Set by Axeron or Android. It is shown here, but can’t be changed.]]></string>
     <string name="settings_env_nothing_added"><![CDATA[Nothing added: $%1$s is used as it is.]]></string>
-    <string name="settings_env_ref_desc"><![CDATA[$%1$s stands for the default %1$s that AxManager and Android set, listed below in order. It can’t be removed: your entries only go before or after it.]]></string>
+    <string name="settings_env_ref_desc"><![CDATA[$%1$s stands for the default %1$s that Axeron and Android set, listed below in order. It can’t be removed: your entries only go before or after it.]]></string>
     <string name="settings_env_ref_kept"><![CDATA[Always kept]]></string>
     <string name="settings_key"><![CDATA[Key]]></string>
     <string name="settings_language"><![CDATA[Language Settings]]></string>
@@ -696,7 +696,7 @@ Grant permission so the feature can run properly.]]></string>
     <string name="shortcut_icon_pick"><![CDATA[Pick an image]]></string>
     <string name="shortcut_name"><![CDATA[Shortcut name]]></string>
     <string name="shortcut_not_supported"><![CDATA[Your launcher doesn’t support pinned shortcuts]]></string>
-    <string name="shortcut_permission_msg"><![CDATA[Your system is blocking AxManager from adding shortcuts to the home screen. Open AxManager’s permission settings, allow "Home screen shortcuts", then try again.]]></string>
+    <string name="shortcut_permission_msg"><![CDATA[Your system is blocking Axeron from adding shortcuts to the home screen. Open Axeron’s permission settings, allow "Home screen shortcuts", then try again.]]></string>
     <string name="shortcut_permission_title"><![CDATA[Allow home screen shortcuts]]></string>
     <string name="shortcut_plugin_uninstalled"><![CDATA[This plugin has been uninstalled]]></string>
     <string name="shortcut_updated"><![CDATA[Shortcut updated]]></string>
@@ -725,33 +725,33 @@ Grant permission so the feature can run properly.]]></string>
     <string name="start_pairing"><![CDATA[Start Pairing]]></string>
     <string name="status_label"><![CDATA[Status]]></string>
     <string name="stealth"><![CDATA[AX-Stealth Mode]]></string>
-    <string name="stealth_desc"><![CDATA[Apps you haven’t allowed can’t see AxManager.]]></string>
+    <string name="stealth_desc"><![CDATA[Apps you haven’t allowed can’t see Axeron.]]></string>
     <string name="stealth_detail"><![CDATA[While on:
-• An app you haven’t allowed gets no permission dialog and no answer. To it, AxManager isn’t installed.
+• An app you haven’t allowed gets no permission dialog and no answer. To it, Axeron isn’t installed.
 • Shizuku clients through Permission Intercept are included: they get no binder until you allow them.
-• Allow a new app from the app list in AxManager; it connects right away.
+• Allow a new app from the app list in Axeron; it connects right away.
 
 Not affected: apps you already allowed keep working.
 
-AxManager itself still shows in the launcher, and to apps that can list every installed app.]]></string>
+Axeron itself still shows in the launcher, and to apps that can list every installed app.]]></string>
     <string name="step_by_step"><![CDATA[Step-by-Step]]></string>
     <string name="stop_plugins_with_server"><![CDATA[Stop plugins with the server]]></string>
     <string name="stop_plugins_with_server_desc"><![CDATA[Plugins stop when the server stops.]]></string>
     <string name="stop_plugins_with_server_detail"><![CDATA[While on:
-• Shutdown and Restart from AxManager stop every plugin first, shown in their log. Restart then ignites them again.
+• Shutdown and Restart from Axeron stop every plugin first, shown in their log. Restart then ignites them again.
 • If the server dies any other way, plugins are stopped right after.
 
 Off: plugins keep running on their own when the server stops.]]></string>
     <string name="stop_tcp_debugging"><![CDATA[Stop TCP]]></string>
     <string name="success"><![CDATA[Success]]></string>
     <string name="support_me"><![CDATA[Support Me]]></string>
-    <string name="support_me_msg"><![CDATA[AxManager is completely free and open-source. If you find it useful, please follow the project and consider giving it a star on GitHub.]]></string>
+    <string name="support_me_msg"><![CDATA[Axeron is completely free and open-source. If you find it useful, please follow the project and consider giving it a star on GitHub.]]></string>
     <string name="support_or_donate"><![CDATA[Support / Donate]]></string>
     <string name="system_default"><![CDATA[System Default]]></string>
     <string name="system_settings"><![CDATA[System Settings]]></string>
     <string name="tcp_debugging"><![CDATA[TCP Debugging]]></string>
     <string name="tcp_mode"><![CDATA[TCP Mode]]></string>
-    <string name="tcp_mode_desc"><![CDATA[Allows AxManager to restart without Wi-Fi (AxManager must have started once since reboot)]]></string>
+    <string name="tcp_mode_desc"><![CDATA[Allows Axeron to restart without Wi-Fi (Axeron must have started once since reboot)]]></string>
     <string name="tcp_port"><![CDATA[TCP Port]]></string>
     <string name="tcp_port_value"><![CDATA[TCP Port: %d]]></string>
     <string name="tcp_will_stop_notice"><![CDATA[TCP/IP is on but TCP mode is off — the next wireless debugging activation will turn TCP/IP off.]]></string>
@@ -804,22 +804,22 @@ There are some other considerations, please confirm that you have read the help 
     <string name="webui_plugin_disabled"><![CDATA[This plugin is disabled]]></string>
     <string name="webui_plugin_no_webui"><![CDATA[This plugin has no WebUI]]></string>
     <string name="webui_plugin_removed"><![CDATA[This plugin is being removed]]></string>
-    <string name="webui_service_not_running"><![CDATA[AxManager isn’t active yet]]></string>
+    <string name="webui_service_not_running"><![CDATA[Axeron isn’t active yet]]></string>
     <string name="webui_shortcut_desc"><![CDATA[Pick a name and an icon for this WebUI shortcut.]]></string>
     <string name="webui_shortcut_title"><![CDATA[Add to Home Screen]]></string>
     <string name="what_is_ignite"><![CDATA[What Is Ignite?]]></string>
-    <string name="what_is_ignite_msg"><![CDATA[Ignite was a replace method of reboot in AxManager, you can ignite on Home > Reignite]]></string>
+    <string name="what_is_ignite_msg"><![CDATA[Ignite was a replace method of reboot in Axeron, you can ignite on Home > Reignite]]></string>
     <string name="wifi_failed_to_connect"><![CDATA[Failed to connect to Wifi]]></string>
-    <string name="ax2_ui_cancel"><![CDATA[Cancel]]></string>
-    <string name="ax2_ui_color_palette"><![CDATA[Color Palette]]></string>
-    <string name="ax2_ui_confirm"><![CDATA[Confirm]]></string>
-    <string name="ax2_ui_copy_log"><![CDATA[Copy Log]]></string>
-    <string name="ax2_ui_crash_log"><![CDATA[Crash Log]]></string>
-    <string name="ax2_ui_no_apps"><![CDATA[No apps added yet]]></string>
-    <string name="ax2_ui_reset"><![CDATA[Reset]]></string>
-    <string name="ax2_ui_restart"><![CDATA[Restart]]></string>
-    <string name="ax2_ui_search_text"><![CDATA[Search text]]></string>
-    <string name="ax2_ui_wheel"><![CDATA[Wheel]]></string>
+    <string name="axeron_ui_cancel"><![CDATA[Cancel]]></string>
+    <string name="axeron_ui_color_palette"><![CDATA[Color Palette]]></string>
+    <string name="axeron_ui_confirm"><![CDATA[Confirm]]></string>
+    <string name="axeron_ui_copy_log"><![CDATA[Copy Log]]></string>
+    <string name="axeron_ui_crash_log"><![CDATA[Crash Log]]></string>
+    <string name="axeron_ui_no_apps"><![CDATA[No apps added yet]]></string>
+    <string name="axeron_ui_reset"><![CDATA[Reset]]></string>
+    <string name="axeron_ui_restart"><![CDATA[Restart]]></string>
+    <string name="axeron_ui_search_text"><![CDATA[Search text]]></string>
+    <string name="axeron_ui_wheel"><![CDATA[Wheel]]></string>
     <plurals name="settings_env_added">
         <item quantity="one">%d entry added to the default</item>
         <item quantity="other">%d entries added to the default</item>
@@ -829,6 +829,6 @@ There are some other considerations, please confirm that you have read the help 
         <item quantity="other">%1$d matches for “%2$s”</item>
     </plurals>
     <!-- AX2: in-app web preview -->
-    <string name="ax2_web_preview_back"><![CDATA[← Back]]></string>
-    <string name="ax2_web_preview_title"><![CDATA[In-app preview]]></string>
+    <string name="axeron_web_preview_back"><![CDATA[← Back]]></string>
+    <string name="axeron_web_preview_title"><![CDATA[In-app preview]]></string>
 </resources>

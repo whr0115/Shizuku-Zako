@@ -23,9 +23,9 @@
         android:maxSdkVersion="32" />
 
     <permission
-        android:name="moe.axeron.r2.permission.MANAGER"
+        android:name="frb.axeron.manager.permission.MANAGER"
         android:protectionLevel="signature" />
-    <uses-permission android:name="moe.axeron.r2.permission.MANAGER" />
+    <uses-permission android:name="frb.axeron.manager.permission.MANAGER" />
 
     <application
         android:name=".AxeronApplication"
@@ -109,7 +109,7 @@
             android:exported="true"
             android:theme="@style/Theme.AxManager.WebUI" />
 
-        <!-- AX2: bridge-free in-app preview for links opened from a plugin WebUI -->
+        <!-- Axeron: bridge-free in-app preview for links opened from a plugin WebUI -->
         <activity
             android:name=".ui.webui.WebPreviewActivity"
             android:exported="false"
@@ -185,7 +185,7 @@
             android:directBootAware="true"
             android:enabled="true"
             android:exported="true"
-            android:permission="moe.axeron.r2.permission.MANAGER">
+            android:permission="frb.axeron.manager.permission.MANAGER">
             <intent-filter>
                 <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
             </intent-filter>

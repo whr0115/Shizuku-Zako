@@ -41,7 +41,7 @@ Android 调试桥（`adb`）是一个多功能命令行工具，让您能够与�
 在激活页面中，打开**通过电脑命令行激活**下的**查看命令**。它会显示如下形式的命令：
 
 ```
-adb shell /data/app/~~…/moe.axeron.r2-…/lib/arm64/libaxeron.so
+adb shell /data/app/~~…/frb.axeron.manager-…/lib/arm64/libaxeron.so
 ```
 
 具体路径取决于您的安装，因此请始终从应用中复制（**复制**，或通过**分享**发送到电脑）。将其粘贴到终端中。如果没有问题，AxManager 会显示已成功启动。

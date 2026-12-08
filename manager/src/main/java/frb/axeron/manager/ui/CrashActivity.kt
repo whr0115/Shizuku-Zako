@@ -99,7 +99,7 @@ class CrashActivity : ComponentActivity() {
                         ) {
                             Icon(Icons.Default.ContentCopy, null)
                             Spacer(Modifier.width(8.dp))
-                            Text(stringResource(R.string.ax2_ui_copy_log))
+                            Text(stringResource(R.string.axeron_ui_copy_log))
                         }
                         Button(
                             onClick = onRestart,
@@ -107,7 +107,7 @@ class CrashActivity : ComponentActivity() {
                         ) {
                             Icon(Icons.Default.RestartAlt, null)
                             Spacer(Modifier.width(8.dp))
-                            Text(stringResource(R.string.ax2_ui_restart))
+                            Text(stringResource(R.string.axeron_ui_restart))
                         }
                     }
                 }

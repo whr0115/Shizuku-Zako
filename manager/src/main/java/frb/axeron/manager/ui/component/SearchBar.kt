@@ -181,7 +181,7 @@ private fun SearchPill(
 private fun SearchAppBarPreview() {
     var searchText by remember { mutableStateOf("") }
     SearchAppBar(
-        title = { Text(stringResource(R.string.ax2_ui_search_text)) },
+        title = { Text(stringResource(R.string.axeron_ui_search_text)) },
         searchText = searchText,
         onSearchTextChange = { searchText = it },
         onClearClick = { searchText = "" }

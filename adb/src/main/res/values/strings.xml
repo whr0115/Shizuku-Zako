@@ -9,12 +9,12 @@
     <string name="adb_pairing_found_text">Enter the 6-digit code shown in Wireless debugging.</string>
     <string name="adb_pairing_working_title">Pairing…</string>
     <string name="adb_pairing_paired_title">Pairing successful</string>
-    <string name="adb_pairing_starting_text">Starting AxManager…</string>
-    <string name="adb_pairing_activated_title">AxManager activated</string>
+    <string name="adb_pairing_starting_text">Starting Axeron…</string>
+    <string name="adb_pairing_activated_title">Axeron activated</string>
     <string name="adb_pairing_activated_text">The service is now running.</string>
 
     <string name="adb_pairing_failed_title">Pairing failed</string>
-    <string name="adb_pairing_start_failed_title">Couldn\'t start AxManager</string>
+    <string name="adb_pairing_start_failed_title">Couldn\'t start Axeron</string>
     <string name="adb_pairing_timeout_title">Pairing timed out</string>
     <string name="adb_pairing_timeout_text">Open Wireless debugging, then tap Retry.</string>
 

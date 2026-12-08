@@ -8,15 +8,15 @@
     <string name="activate_access_secure"><![CDATA[安全设置]]></string>
     <string name="activate_access_system"><![CDATA[系统设置]]></string>
     <string name="activate_by_computer"><![CDATA[通过电脑命令行激活]]></string>
-    <string name="activate_by_computer_desc"><![CDATA[对于没有 Root 的设备，需要使用 ADB 激活 Axeron 2 改版（需要连接电脑）。每次设备重启后都需要重复此操作。]]></string>
+    <string name="activate_by_computer_desc"><![CDATA[对于没有 Root 的设备，需要使用 ADB 激活 Axeron（需要连接电脑）。每次设备重启后都需要重复此操作。]]></string>
     <string name="activate_by_otg"><![CDATA[通过 OTG 激活]]></string>
-    <string name="activate_by_otg_desc"><![CDATA[把这台手机当电脑用：拿 OTG 线连另一台手机，在那台上也打开Axeron 2 改版。]]></string>
+    <string name="activate_by_otg_desc"><![CDATA[把这台手机当电脑用：拿 OTG 线连另一台手机，在那台上也打开 Axeron。]]></string>
     <string name="activate_by_root"><![CDATA[直接激活（仅限拥有 Root 权限的设备）]]></string>
-    <string name="activate_by_root_msg"><![CDATA[此外，Axeron 2 改版 还可以通过 Root 权限实现开机自启。如果未实现，请检查系统或 Root 管理器是否限制了 Axeron 2 改版。<br>您可以参考%s。]]></string>
+    <string name="activate_by_root_msg"><![CDATA[此外，Axeron 还可以通过 Root 权限实现开机自启。如果未实现，请检查系统或 Root 管理器是否限制了 Axeron。<br>您可以参考%s。]]></string>
     <string name="activate_by_tcp"><![CDATA[通过无线调试激活]]></string>
     <string name="activate_by_tcp_desc"><![CDATA[您可以使用无线调试来激活，而无需连接到计算机。]]></string>
     <string name="activate_by_wireless"><![CDATA[通过无线调试激活]]></string>
-    <string name="activate_by_wireless_desc"><![CDATA[在 Android 11 或更高版本上，您可以通过无线调试激活 Axeron 2 改版，而无需连接到计算机。
+    <string name="activate_by_wireless_desc"><![CDATA[在 Android 11 或更高版本上，您可以通过无线调试激活 Axeron，而无需连接到计算机。
 
 请先查看步骤指南。]]></string>
     <string name="activate_section_other_device"><![CDATA[另一台设备]]></string>
@@ -29,10 +29,10 @@
     <string name="activation_pairing_started"><![CDATA[已开始配对——按通知里的提示配对，然后再试一次。]]></string>
     <string name="activation_running"><![CDATA[正在激活…]]></string>
     <string name="activation_server_timeout"><![CDATA[启动器跑起来了，但服务没连上。看看上面的日志。]]></string>
-    <string name="activation_success"><![CDATA[Axeron 2 改版已运行]]></string>
+    <string name="activation_success"><![CDATA[Axeron 已运行]]></string>
     <string name="activation_tcp_stop"><![CDATA[关闭 TCP 调试]]></string>
     <string name="active_on_boot"><![CDATA[开机自启]]></string>
-    <string name="active_on_boot_desc"><![CDATA[设备开机时自动激活 Axeron 2 改版（实验性功能，通过 Android 11+ 上的 Root/ADB 实现）]]></string>
+    <string name="active_on_boot_desc"><![CDATA[设备开机时自动激活 Axeron（实验性功能，通过 Android 11+ 上的 Root/ADB 实现）]]></string>
     <string name="adb_client_connected"><![CDATA[ADB 客户端已连接]]></string>
     <string name="adb_failed_to_auto_active"><![CDATA[自动激活 ADB 失败]]></string>
     <string name="adb_failed_to_get_port"><![CDATA[获取端口失败]]></string>
@@ -48,7 +48,7 @@
     <string name="add_web_ui_shortcut_msg"><![CDATA[将此插件的 WebUI 作为快捷方式添加到您的主屏幕中]]></string>
     <string name="android_properties"><![CDATA[安卓属性]]></string>
     <string name="android_version"><![CDATA[Android 版本]]></string>
-    <string name="app_name"><![CDATA[Axeron 2 改版]]></string>
+    <string name="app_name">Axeron</string>
     <string name="app_op_unknown_desc"><![CDATA[由系统或这个 ROM 设置；这里查不到它管什么。]]></string>
     <string name="appearance"><![CDATA[主题设置]]></string>
     <string name="appop_mode_allow"><![CDATA[允许]]></string>
@@ -75,8 +75,8 @@
     <string name="ask_install_plugin_msg"><![CDATA[将安装以下插件：]]></string>
     <string name="ask_remove_settings"><![CDATA[立即删除设置项？]]></string>
     <string name="ask_remove_settings_msg"><![CDATA[此操作将永久删除该设置项]]></string>
-    <string name="ask_reset_path"><![CDATA[立即重置 Axeron 2 改版？]]></string>
-    <string name="ask_reset_path_desc"><![CDATA[此操作将恢复 Axeron 2 改版 至初始状态并删除您的所有插件
+    <string name="ask_reset_path"><![CDATA[立即重置 Axeron？]]></string>
+    <string name="ask_reset_path_desc"><![CDATA[此操作将恢复 Axeron 至初始状态并删除您的所有插件
 
 目录 %s]]></string>
     <string name="ask_restore_plugin"><![CDATA[恢复插件？]]></string>
@@ -90,7 +90,7 @@
     <string name="axeron_permission_shizuku_missing"><![CDATA[部分旧版 Shizuku 应用（如旧版 ZArchiver）只有在安装了 Shizuku 应用时才会连接。如果此类应用找不到 Shizuku，请安装 Shizuku，无需启动它。]]></string>
     <string name="axsh_keep_alive"><![CDATA[保持 axsh 待命]]></string>
     <string name="axsh_keep_alive_never"><![CDATA[不限时]]></string>
-    <string name="axsh_keep_alive_never_note"><![CDATA[一直留到服务停止或Axeron 2 改版更新为止，大约占 3 MB 内存。]]></string>
+    <string name="axsh_keep_alive_never_note"><![CDATA[一直留到服务停止或 Axeron 更新为止，大约占 3 MB 内存。]]></string>
     <string name="axsh_keep_alive_off"><![CDATA[关闭]]></string>
     <string name="axsh_keep_alive_off_note"><![CDATA[Every 命令 starts a 新 helper, about a second each]]></string>
     <string name="axsh_keep_alive_pick"><![CDATA[改了会重启辅助进程]]></string>
@@ -101,8 +101,8 @@
     <string name="boot_watchdog_action_retry"><![CDATA[重试]]></string>
     <string name="boot_watchdog_action_wifi"><![CDATA[打开 Wi-Fi]]></string>
     <string name="boot_watchdog_channel"><![CDATA[开机后启动]]></string>
-    <string name="boot_watchdog_done"><![CDATA[Axeron 2 改版已激活]]></string>
-    <string name="boot_watchdog_failed"><![CDATA[没能启动Axeron 2 改版]]></string>
+    <string name="boot_watchdog_done"><![CDATA[Axeron 已激活]]></string>
+    <string name="boot_watchdog_failed"><![CDATA[没能启动 Axeron]]></string>
     <string name="boot_watchdog_progress"><![CDATA[第 %1$d 步，共 %2$d 步]]></string>
     <string name="boot_watchdog_step_connect"><![CDATA[正在连接 adbd]]></string>
     <string name="boot_watchdog_step_port"><![CDATA[正在查无线调试端口]]></string>
@@ -111,7 +111,7 @@
     <string name="boot_watchdog_step_wifi"><![CDATA[等待 Wi-Fi——去打开它]]></string>
     <string name="boot_watchdog_step_wireless_debugging"><![CDATA[正在打开无线调试]]></string>
     <string name="boot_watchdog_timeout"><![CDATA[服务没能在规定时间内起来]]></string>
-    <string name="boot_watchdog_title"><![CDATA[正在启动Axeron 2 改版]]></string>
+    <string name="boot_watchdog_title"><![CDATA[正在启动 Axeron]]></string>
     <string name="boot_watchdog_wifi_timeout"><![CDATA[Wi-Fi 没能及时打开]]></string>
     <string name="cancel"><![CDATA[取消]]></string>
     <string name="changelog"><![CDATA[更新日志]]></string>
@@ -151,7 +151,7 @@
     <string name="enable_wireless_debugging"><![CDATA[启用无线调试]]></string>
     <string name="enable_wireless_debugging_msg"><![CDATA[请在“开发者选项”中启用“无线调试”，当网络变化时，“无线调试”会自动禁用。
 
-注意，请勿禁用“开发者选项”或“USB 调试”，否则 Axeron 2 改版 服务将停止。]]></string>
+注意，请勿禁用“开发者选项”或“USB 调试”，否则 Axeron 服务将停止。]]></string>
     <string name="exec"><![CDATA[执行]]></string>
     <string name="failed"><![CDATA[失败]]></string>
     <string name="failed_disable_plugin"><![CDATA[禁用该插件失败: %s]]></string>
@@ -181,7 +181,7 @@
     <string name="home_need_fix"><![CDATA[需要额外的步骤]]></string>
     <string name="home_need_fix_msg"><![CDATA[点击查看修复方法]]></string>
     <string name="home_not_running"><![CDATA[未激活]]></string>
-    <string name="home_not_running_msg"><![CDATA[点击以激活 Axeron 2 改版]]></string>
+    <string name="home_not_running_msg"><![CDATA[点击以激活 Axeron]]></string>
     <string name="home_running"><![CDATA[运行中]]></string>
     <string name="home_section_device"><![CDATA[设备信息]]></string>
     <string name="home_section_help"><![CDATA[帮助与支持]]></string>
@@ -210,14 +210,14 @@
     <string name="idle"><![CDATA[空闲]]></string>
     <string name="ignite"><![CDATA[重载]]></string>
     <string name="ignite_when_relog"><![CDATA[自动重载]]></string>
-    <string name="ignite_when_relog_desc"><![CDATA[启动 Axeron 2 改版 时将尝试自动激活服务]]></string>
+    <string name="ignite_when_relog_desc"><![CDATA[启动 Axeron 时将尝试自动激活服务]]></string>
     <string name="install"><![CDATA[安装]]></string>
     <string name="instruction"><![CDATA[操作说明]]></string>
     <string name="invalid_port"><![CDATA[端口必须介于 1024 和 65535 之间]]></string>
     <string name="kernel_version"><![CDATA[内核]]></string>
     <string name="key_copied"><![CDATA[键已复制]]></string>
-    <string name="learn_more"><![CDATA[关于 Axeron 2 改版]]></string>
-    <string name="learn_more_msg"><![CDATA[了解如何使用 Axeron 2 改版 以及如何制作插件]]></string>
+    <string name="learn_more"><![CDATA[关于 Axeron]]></string>
+    <string name="learn_more_msg"><![CDATA[了解如何使用 Axeron 以及如何制作插件]]></string>
     <string name="log_error_code"><![CDATA[错误代码: %d
 %s请保存并检查日志。]]></string>
     <string name="log_saved_to"><![CDATA[日志已保存到 %s]]></string>
@@ -237,7 +237,7 @@
     <string name="open_developer_opt"><![CDATA[开发者]]></string>
     <string name="otg_activate"><![CDATA[激活]]></string>
     <string name="otg_failed_connection"><![CDATA[连接失败，重新插线再试。]]></string>
-    <string name="otg_failed_not_installed"><![CDATA[另一台手机上没装Axeron 2 改版]]></string>
+    <string name="otg_failed_not_installed"><![CDATA[另一台手机上没装 Axeron]]></string>
     <string name="otg_failed_permission"><![CDATA[没给 USB 权限]]></string>
     <string name="otg_failed_start"><![CDATA[另一台手机上启动不了]]></string>
     <string name="otg_no_device_hint"><![CDATA[用的是 C to C 线吗？另一台可能变成主机了，去任意一台的 USB 通知里看看。]]></string>
@@ -251,25 +251,25 @@
     <string name="otg_role_unsupported"><![CDATA[不支持 USB 主机]]></string>
     <string name="otg_scan"><![CDATA[重新扫描]]></string>
     <string name="otg_sheet_desc"><![CDATA[两台手机都打开这个页面，各选一个角色：电脑端去激活目标端。]]></string>
-    <string name="otg_status_activating"><![CDATA[正在另一台手机上启动 Axeron 2 改版…]]></string>
+    <string name="otg_status_activating"><![CDATA[正在另一台手机上启动 Axeron…]]></string>
     <string name="otg_status_connecting"><![CDATA[Connecting… 检查 其它 phone给a prompt]]></string>
     <string name="otg_status_found"><![CDATA[已就绪：%s]]></string>
     <string name="otg_status_no_device"><![CDATA[没找到设备]]></string>
     <string name="otg_status_scanning"><![CDATA[正在扫描…]]></string>
-    <string name="otg_status_success"><![CDATA[另一台手机上的 Axeron 2 改版已激活]]></string>
+    <string name="otg_status_success"><![CDATA[另一台手机上的 Axeron 已激活]]></string>
     <string name="otg_steps"><![CDATA[步骤]]></string>
     <string name="otg_steps_title"><![CDATA[开 其它 手机]]></string>
     <string name="otg_target_check_cable"><![CDATA[数据线 已连接, 等待给debugging link]]></string>
     <string name="otg_target_check_debugging"><![CDATA[USB debugging是on]]></string>
     <string name="otg_target_check_debugging_off"><![CDATA[USB debugging是off]]></string>
     <string name="otg_target_check_link"><![CDATA[已连接到computer 手机]]></string>
-    <string name="otg_target_check_server"><![CDATA[这台手机上的 Axeron 2 改版正在运行]]></string>
-    <string name="otg_target_check_server_waiting"><![CDATA[等待电脑端手机启动 Axeron 2 改版]]></string>
+    <string name="otg_target_check_server"><![CDATA[这台手机上的 Axeron 正在运行]]></string>
+    <string name="otg_target_check_server_waiting"><![CDATA[等待电脑端手机启动 Axeron]]></string>
     <string name="otg_target_check_waiting_cable"><![CDATA[等待给cable]]></string>
     <string name="otg_target_host_warning"><![CDATA[另一台手机必须掌握 USB 控制权。打开 USB 通知，把「USB 控制方」设为已连接的设备。]]></string>
     <string name="otg_target_only"><![CDATA[这台手机只能当被激活端（不支持 USB 主机）。]]></string>
     <string name="otg_target_open_dev"><![CDATA[打开]]></string>
-    <string name="otg_target_status_done"><![CDATA[这台手机上的 Axeron 2 改版已激活]]></string>
+    <string name="otg_target_status_done"><![CDATA[这台手机上的 Axeron 已激活]]></string>
     <string name="otg_target_status_host"><![CDATA[这个phone became USB host]]></string>
     <string name="otg_target_status_linked"><![CDATA[已连接 — 等待给激活]]></string>
     <string name="otg_target_status_waiting"><![CDATA[等待给computer 手机…]]></string>
@@ -297,7 +297,7 @@
     <string name="please_wait"><![CDATA[请稍候…]]></string>
     <string name="plugin"><![CDATA[插件]]></string>
     <string name="plugin_author"><![CDATA[作者]]></string>
-    <string name="plugin_axeron_support"><![CDATA[Axeron支持]]></string>
+    <string name="plugin_axeron_support"><![CDATA[Axeron 支持]]></string>
     <string name="plugin_dev_info_counts"><![CDATA[已安装 %1$d · 已启用 %2$d · 等待重新启动 %3$d]]></string>
     <string name="plugin_dev_info_hint"><![CDATA[点击值即可复制。插件启动的每个进程都带有此标记，因此会随插件一起停止。]]></string>
     <string name="plugin_dev_info_marker"><![CDATA[进程标记]]></string>
@@ -411,7 +411,7 @@
     <string name="process_force_stop"><![CDATA[Force 停止 %s]]></string>
     <string name="process_force_stop_desc"><![CDATA[强行停止会结束这个应用的所有进程，并停掉它的闹钟和任务，直到再次打开它。]]></string>
     <string name="process_force_stopped"><![CDATA[%s 已停止]]></string>
-    <string name="process_from_server"><![CDATA[来自Axeron 2 改版]]></string>
+    <string name="process_from_server"><![CDATA[来自 Axeron]]></string>
     <string name="process_gone"><![CDATA[进程已退出]]></string>
     <string name="process_info_app"><![CDATA[应用]]></string>
     <string name="process_info_cwd"><![CDATA[进程信息工作目录]]></string>
@@ -567,7 +567,7 @@
     <string name="quick_settings_step"><![CDATA[步长]]></string>
     <string name="quick_settings_unset"><![CDATA[（未设置）]]></string>
     <string name="quick_shell"><![CDATA[快速终端]]></string>
-    <string name="quick_shell_not_supported"><![CDATA[请先激活 Axeron 2 改版]]></string>
+    <string name="quick_shell_not_supported"><![CDATA[请先激活 Axeron]]></string>
     <string name="quick_shell_short"><![CDATA[Q终端]]></string>
     <string name="quickshell_add_snippet"><![CDATA[添加片段]]></string>
     <string name="quickshell_add_snippet_desc"><![CDATA[A 命令或a whole script; long ones scroll]]></string>
@@ -602,8 +602,8 @@
     <string name="reset"><![CDATA[重置]]></string>
     <string name="reset_both"><![CDATA[重置 Both]]></string>
     <string name="reset_current_mode"><![CDATA[当前]]></string>
-    <string name="reset_path"><![CDATA[重置 Axeron 2 改版]]></string>
-    <string name="reset_path_desc"><![CDATA[此操作将恢复 Axeron 2 改版 至初始状态并删除您的所有插件]]></string>
+    <string name="reset_path"><![CDATA[重置 Axeron]]></string>
+    <string name="reset_path_desc"><![CDATA[此操作将恢复 Axeron 至初始状态并删除您的所有插件]]></string>
     <string name="reset_root"><![CDATA[重置 Root]]></string>
     <string name="reset_shell"><![CDATA[重置 终端]]></string>
     <string name="restart_and_close"><![CDATA[重启并关闭]]></string>
@@ -650,9 +650,9 @@
     <string name="settings_env_badge_locked"><![CDATA[已锁定]]></string>
     <string name="settings_env_before"><![CDATA[$%1$s 之前]]></string>
     <string name="settings_env_before_hint"><![CDATA[最先查找，位于默认值之前。条目以 ":" 分隔。]]></string>
-    <string name="settings_env_locked"><![CDATA[由 Axeron 2 改版 或 Android 设置。此处仅显示，无法修改。]]></string>
+    <string name="settings_env_locked"><![CDATA[由 Axeron 或 Android 设置。此处仅显示，无法修改。]]></string>
     <string name="settings_env_nothing_added"><![CDATA[未添加任何条目：$%1$s 按原样使用。]]></string>
-    <string name="settings_env_ref_desc"><![CDATA[$%1$s 代表 Axeron 2 改版 与 Android 设置的默认 %1$s，按顺序列于下方。它无法被移除：你的条目只能放在它之前或之后。]]></string>
+    <string name="settings_env_ref_desc"><![CDATA[$%1$s 代表 Axeron 与 Android 设置的默认 %1$s，按顺序列于下方。它无法被移除：你的条目只能放在它之前或之后。]]></string>
     <string name="settings_env_ref_kept"><![CDATA[始终保留]]></string>
     <string name="settings_key"><![CDATA[键]]></string>
     <string name="settings_language"><![CDATA[语言设置]]></string>
@@ -692,7 +692,7 @@
     <string name="shortcut_icon_pick"><![CDATA[选择 an 镜像]]></string>
     <string name="shortcut_name"><![CDATA[快捷方式 名称]]></string>
     <string name="shortcut_not_supported"><![CDATA[Your launcher doesn’t support pinned 快捷方式]]></string>
-    <string name="shortcut_permission_msg"><![CDATA[系统挡住了Axeron 2 改版往桌面加快捷方式。打开Axeron 2 改版的权限设置，允许「桌面快捷方式」，再试一次。]]></string>
+    <string name="shortcut_permission_msg"><![CDATA[系统挡住了 Axeron 往桌面加快捷方式。打开 Axeron 的权限设置，允许「桌面快捷方式」，再试一次。]]></string>
     <string name="shortcut_permission_title"><![CDATA[允许 home 页面 快捷方式]]></string>
     <string name="shortcut_plugin_uninstalled"><![CDATA[这个插件已been un安装ed]]></string>
     <string name="shortcut_updated"><![CDATA[快捷方式 更新d]]></string>
@@ -721,33 +721,33 @@
     <string name="start_pairing"><![CDATA[开始配对]]></string>
     <string name="status_label"><![CDATA[状态]]></string>
     <string name="stealth"><![CDATA[AX 隐身模式]]></string>
-    <string name="stealth_desc"><![CDATA[未经你允许的应用无法发现 Axeron 2 改版。]]></string>
+    <string name="stealth_desc"><![CDATA[未经你允许的应用无法发现 Axeron。]]></string>
     <string name="stealth_detail"><![CDATA[开启时：
-• 未经你允许的应用不会看到授权对话框，也得不到任何回应。对它而言，Axeron 2 改版 并未安装。
+• 未经你允许的应用不会看到授权对话框，也得不到任何回应。对它而言，Axeron 并未安装。
 • 通过 Permission Intercept 的 Shizuku 客户端同样如此：在你允许之前不会收到 binder。
-• 请在 Axeron 2 改版 的应用列表中允许新应用，它会立即连接。
+• 请在 Axeron 的应用列表中允许新应用，它会立即连接。
 
 不受影响：已允许的应用照常工作。
 
-Axeron 2 改版 本身仍会显示在启动器中，也能被可查看所有已安装应用的应用看到。]]></string>
+Axeron 本身仍会显示在启动器中，也能被可查看所有已安装应用的应用看到。]]></string>
     <string name="step_by_step"><![CDATA[步骤指南]]></string>
     <string name="stop_plugins_with_server"><![CDATA[随服务停止插件]]></string>
     <string name="stop_plugins_with_server_desc"><![CDATA[服务停止时，插件也随之停止。]]></string>
     <string name="stop_plugins_with_server_detail"><![CDATA[开启时：
-• 从 Axeron 2 改版 关闭或重启服务时，会先停止所有插件，过程显示在日志中；重启后会重新启动插件。
+• 从 Axeron 关闭或重启服务时，会先停止所有插件，过程显示在日志中；重启后会重新启动插件。
 • 若服务以其他方式退出，插件会随后被停止。
 
 关闭时：服务停止后，插件将独立继续运行。]]></string>
     <string name="stop_tcp_debugging"><![CDATA[停止 TCP 端口]]></string>
     <string name="success"><![CDATA[成功]]></string>
     <string name="support_me"><![CDATA[支持作者]]></string>
-    <string name="support_me_msg"><![CDATA[Axeron 2 改版 是完全免费且开源的。如果您觉得它有用，请关注该项目并考虑在 GitHub 上点亮 Star 。]]></string>
+    <string name="support_me_msg"><![CDATA[Axeron 是完全免费且开源的。如果您觉得它有用，请关注该项目并考虑在 GitHub 上点亮 Star 。]]></string>
     <string name="support_or_donate"><![CDATA[支持/捐赠]]></string>
     <string name="system_default"><![CDATA[系统默认值]]></string>
     <string name="system_settings"><![CDATA[系统设置]]></string>
     <string name="tcp_debugging"><![CDATA[TCP 调试]]></string>
     <string name="tcp_mode"><![CDATA[无线调试模式]]></string>
-    <string name="tcp_mode_desc"><![CDATA[允许 Axeron 2 改版 在没有 Wi-Fi 的情况下自动激活（Axeron 2 改版 在开机后至少激活过一次）]]></string>
+    <string name="tcp_mode_desc"><![CDATA[允许 Axeron 在没有 Wi-Fi 的情况下自动激活（Axeron 在开机后至少激活过一次）]]></string>
     <string name="tcp_port"><![CDATA[TCP 端口]]></string>
     <string name="tcp_port_value"><![CDATA[TCP 端口: %d]]></string>
     <string name="tcp_will_stop_notice"><![CDATA[TCP/IP 开着，但 TCP 模式关着——下一次无线调试激活会把 TCP/IP 关掉。]]></string>
@@ -800,22 +800,22 @@ Axeron 2 改版 本身仍会显示在启动器中，也能被可查看所有已�
     <string name="webui_plugin_disabled"><![CDATA[这个插件是停用d]]></string>
     <string name="webui_plugin_no_webui"><![CDATA[这个插件已no 网页界面]]></string>
     <string name="webui_plugin_removed"><![CDATA[这个插件是being 删除d]]></string>
-    <string name="webui_service_not_running"><![CDATA[Axeron 2 改版还没启动呢]]></string>
+    <string name="webui_service_not_running"><![CDATA[Axeron 还没启动呢]]></string>
     <string name="webui_shortcut_desc"><![CDATA[选择 a name和an icon给这个网页界面 快捷方式]]></string>
     <string name="webui_shortcut_title"><![CDATA[Add到Home 页面]]></string>
     <string name="what_is_ignite"><![CDATA[什么是重载？]]></string>
-    <string name="what_is_ignite_msg"><![CDATA[重载是 Axeron 2 改版 中替代重启的方式，您可以在主页右上角的关机按钮里选择重载]]></string>
+    <string name="what_is_ignite_msg"><![CDATA[重载是 Axeron 中替代重启的方式，您可以在主页右上角的关机按钮里选择重载]]></string>
     <string name="wifi_failed_to_connect"><![CDATA[无法连接 WI-FI]]></string>
-    <string name="ax2_ui_cancel"><![CDATA[取消]]></string>
-    <string name="ax2_ui_color_palette"><![CDATA[调色板]]></string>
-    <string name="ax2_ui_confirm"><![CDATA[确认]]></string>
-    <string name="ax2_ui_copy_log"><![CDATA[复制日志]]></string>
-    <string name="ax2_ui_crash_log"><![CDATA[崩溃日志]]></string>
-    <string name="ax2_ui_no_apps"><![CDATA[还没添加应用呢]]></string>
-    <string name="ax2_ui_reset"><![CDATA[重置]]></string>
-    <string name="ax2_ui_restart"><![CDATA[重启应用]]></string>
-    <string name="ax2_ui_search_text"><![CDATA[搜索内容]]></string>
-    <string name="ax2_ui_wheel"><![CDATA[色轮]]></string>
+    <string name="axeron_ui_cancel"><![CDATA[取消]]></string>
+    <string name="axeron_ui_color_palette"><![CDATA[调色板]]></string>
+    <string name="axeron_ui_confirm"><![CDATA[确认]]></string>
+    <string name="axeron_ui_copy_log"><![CDATA[复制日志]]></string>
+    <string name="axeron_ui_crash_log"><![CDATA[崩溃日志]]></string>
+    <string name="axeron_ui_no_apps"><![CDATA[还没添加应用呢]]></string>
+    <string name="axeron_ui_reset"><![CDATA[重置]]></string>
+    <string name="axeron_ui_restart"><![CDATA[重启应用]]></string>
+    <string name="axeron_ui_search_text"><![CDATA[搜索内容]]></string>
+    <string name="axeron_ui_wheel"><![CDATA[色轮]]></string>
     <plurals name="settings_env_added">
         <item quantity="other">已向默认值添加 %d 个条目</item>
     </plurals>
@@ -823,6 +823,6 @@ Axeron 2 改版 本身仍会显示在启动器中，也能被可查看所有已�
         <item quantity="other">“%2$s” 匹配 %1$d 项</item>
     </plurals>
     <!-- AX2: in-app web preview -->
-    <string name="ax2_web_preview_back"><![CDATA[← 返回]]></string>
-    <string name="ax2_web_preview_title"><![CDATA[网页预览]]></string>
+    <string name="axeron_web_preview_back"><![CDATA[← 返回]]></string>
+    <string name="axeron_web_preview_title"><![CDATA[网页预览]]></string>
 </resources>

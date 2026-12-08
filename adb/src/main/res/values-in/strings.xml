@@ -9,12 +9,12 @@
     <string name="adb_pairing_found_text">Masukkan kode 6 digit yang tampil di Wireless debugging.</string>
     <string name="adb_pairing_working_title">Menyandingkan…</string>
     <string name="adb_pairing_paired_title">Penyandingan berhasil</string>
-    <string name="adb_pairing_starting_text">Memulai AxManager…</string>
-    <string name="adb_pairing_activated_title">AxManager aktif</string>
+    <string name="adb_pairing_starting_text">Memulai Axeron…</string>
+    <string name="adb_pairing_activated_title">Axeron aktif</string>
     <string name="adb_pairing_activated_text">Layanan sekarang berjalan.</string>
 
     <string name="adb_pairing_failed_title">Penyandingan gagal</string>
-    <string name="adb_pairing_start_failed_title">Tidak dapat memulai AxManager</string>
+    <string name="adb_pairing_start_failed_title">Tidak dapat memulai Axeron</string>
     <string name="adb_pairing_timeout_title">Waktu penyandingan habis</string>
     <string name="adb_pairing_timeout_text">Buka Wireless debugging, lalu ketuk Coba lagi.</string>
 
