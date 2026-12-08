@@ -44,20 +44,10 @@
 
         <!-- singleTask: one AxActivity, in AxManager's own task. Zips from other apps arrive
              through OpenZipActivity below, never directly. -->
-        <!-- ZAKO: 启动入口挪到四身份闸门；选完再进 AxActivity -->
         <activity
             android:name=".ui.AxActivity"
             android:exported="true"
-            android:launchMode="singleTask" />
-
-        <!-- ZAKO 阶段 5：root 后端管理器，独立 Activity，不进主导航图 -->
-        <activity
-            android:name=".zako.root.ZakoRootManagerActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".ui.IdentityGateActivity"
-            android:exported="true">
+            android:launchMode="singleTask">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />

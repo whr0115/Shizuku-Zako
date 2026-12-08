@@ -147,25 +147,3 @@ Contributions are welcome. Open an issue, send a pull request, or start a discus
 Licensed under the [Apache License 2.0](LICENSE). Third-party code, bundled binaries and libraries are listed with their licenses in [NOTICE](NOTICE).
 
 AxManager is not affiliated with Shizuku and does not claim to be an official replacement.
-
----
-
-## ZAKO branch additions
-
-This branch keeps the full AxManager codebase and adds:
-
-- **Two-mode identity gate on first launch**: ADB / root (KernelSU or Magisk). The choice is remembered; Settings has a "pick another mode" entry. The ADB path is unchanged.
----
-
-## Phases 3 / 4 / 5 — root backends
-
-`ZakoRootManagerActivity` is a standalone manager for both root backends.
-It is deliberately **not** part of AxManager's navigation graph, so the ADB,
-device-owner and ADB+device-owner paths are untouched.
-
-- **Kernel-level (KernelSU / "Zako")**: `ksud boot-patch` on GKI kernels; non-GKI devices are not force-flashed, the wizard shows the matching-kernel guide instead.
-- **User-level (Magisk / "Mask")**: `magiskboot unpack` / `repack` on the picked boot image.
-- Shared wizard: automatic `init_boot` / `boot` detection with a confirm step, AVB / locked-bootloader guard, pre-flash backup to `/data/adb/zako-backup/`, `dd` flash when root is available, fastboot commands otherwise, and one-tap restore on failure.
-- Manager tabs: backend status/version/UID, granted apps (magisk.db / ksu .allowlist), `/data/adb/modules` enable/disable/remove, logs, and a privileged shell.
-
-Selection: on first launch, the root card offers the two backend buttons; Settings keeps a "Root manager" entry and "pick another mode". Neither ADB nor the device-owner mode is restarted, replaced or stopped.
