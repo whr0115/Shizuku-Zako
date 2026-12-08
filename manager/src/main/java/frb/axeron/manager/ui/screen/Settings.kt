@@ -268,6 +268,9 @@ fun SettingsScreen(navigator: DestinationsNavigator, viewModelGlobal: ViewModelG
                 }
             }
 
+            SettingsSectionHeader(stringResource(R.string.backup_section_title))
+            BackupSection()
+
             SettingsSectionHeader(stringResource(R.string.settings_section_more))
             SettingsGroup {
                 if (axeronRunning) {

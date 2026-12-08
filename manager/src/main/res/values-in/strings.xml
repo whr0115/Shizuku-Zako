@@ -780,4 +780,29 @@
     <string name="start_as_shell">Mulai sebagai Shell</string>
     <string name="permission_need_more_step">Langkah Tambahan Diperlukan</string>
     <string name="permission_grant_runtime_not_allowed">Fitur ini memerlukan izin khusus yang belum diaktifkan. Silakan baca dokumentasi untuk mengetahui cara memberikan izin yang diperlukan.</string>
+    <!-- Backup & Restore -->
+    <string name="backup_action_export"><![CDATA[Ekspor]]></string>
+    <string name="backup_action_import"><![CDATA[Impor]]></string>
+    <string name="backup_bad_file"><![CDATA[Ini bukan zip cadangan yang valid]]></string>
+    <string name="backup_busy"><![CDATA[Memproses…]]></string>
+    <string name="backup_cancel"><![CDATA[Batal]]></string>
+    <string name="backup_dialog_export_msg"><![CDATA[Pilih yang ingin dicadangkan; hanya yang dicentang yang diekspor.]]></string>
+    <string name="backup_dialog_export_title"><![CDATA[Ekspor cadangan]]></string>
+    <string name="backup_dialog_import_msg"><![CDATA[Cadangan ini berisi %1$d berkas modul dan %2$d aplikasi. Pilih yang dipulihkan.]]></string>
+    <string name="backup_dialog_import_title"><![CDATA[Impor cadangan]]></string>
+    <string name="backup_export"><![CDATA[Ekspor cadangan]]></string>
+    <string name="backup_export_desc"><![CDATA[Bungkus bagian yang dipilih ke dalam satu zip]]></string>
+    <string name="backup_export_done"><![CDATA[Cadangan tersimpan: pengaturan %1$s, %2$d berkas modul, %3$d aplikasi]]></string>
+    <string name="backup_failed"><![CDATA[Gagal: %1$s]]></string>
+    <string name="backup_import"><![CDATA[Impor cadangan]]></string>
+    <string name="backup_import_desc"><![CDATA[Pulihkan bagian yang sesuai dari zip]]></string>
+    <string name="backup_import_done"><![CDATA[Dipulihkan: pengaturan %1$s, %2$d berkas modul, %3$d aplikasi]]></string>
+    <string name="backup_no"><![CDATA[tidak]]></string>
+    <string name="backup_no_server"><![CDATA[Server tidak berjalan, modul dan aplikasi dilewati]]></string>
+    <string name="backup_part_apps"><![CDATA[Semua nama paket yang diizinkan]]></string>
+    <string name="backup_part_plugins"><![CDATA[Semua modul]]></string>
+    <string name="backup_part_settings"><![CDATA[Semua opsi pengaturan]]></string>
+    <string name="backup_restart_hint"><![CDATA[Mulai ulang aplikasi agar semua pengaturan berlaku]]></string>
+    <string name="backup_section_title"><![CDATA[Cadangkan & Pulihkan]]></string>
+    <string name="backup_yes"><![CDATA[ya]]></string>
 </resources>

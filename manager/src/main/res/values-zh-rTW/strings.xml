@@ -825,4 +825,29 @@ Axeron 本身仍會顯示在啟動器中，也能被可檢視所有已安裝應�
     <!-- AX2: in-app web preview -->
     <string name="axeron_web_preview_back"><![CDATA[← 返回]]></string>
     <string name="axeron_web_preview_title"><![CDATA[網頁預覽]]></string>
+    <!-- Backup & Restore -->
+    <string name="backup_action_export"><![CDATA[匯出]]></string>
+    <string name="backup_action_import"><![CDATA[匯入]]></string>
+    <string name="backup_bad_file"><![CDATA[這不是有效的備份壓縮包]]></string>
+    <string name="backup_busy"><![CDATA[正在處理…]]></string>
+    <string name="backup_cancel"><![CDATA[取消]]></string>
+    <string name="backup_dialog_export_msg"><![CDATA[選你要備份的內容，只會匯出勾選項。]]></string>
+    <string name="backup_dialog_export_title"><![CDATA[匯出配置]]></string>
+    <string name="backup_dialog_import_msg"><![CDATA[這個備份裡有 %1$d 個模組檔案、%2$d 個已授權應用，選要恢復的內容。]]></string>
+    <string name="backup_dialog_import_title"><![CDATA[匯入配置]]></string>
+    <string name="backup_export"><![CDATA[匯出配置]]></string>
+    <string name="backup_export_desc"><![CDATA[把選中的內容打包成一個 zip 存起來]]></string>
+    <string name="backup_export_done"><![CDATA[備份已儲存：設定 %1$s，模組 %2$d 個檔案，已授權應用 %3$d 個]]></string>
+    <string name="backup_failed"><![CDATA[失敗了：%1$s]]></string>
+    <string name="backup_import"><![CDATA[匯入配置]]></string>
+    <string name="backup_import_desc"><![CDATA[從之前匯出的 zip 恢復對應內容]]></string>
+    <string name="backup_import_done"><![CDATA[已恢復：設定 %1$s，模組 %2$d 個檔案，已授權應用 %3$d 個]]></string>
+    <string name="backup_no"><![CDATA[未選]]></string>
+    <string name="backup_no_server"><![CDATA[服務沒在執行，模組和授權部分跳過了]]></string>
+    <string name="backup_part_apps"><![CDATA[所有已授權的軟體包名]]></string>
+    <string name="backup_part_plugins"><![CDATA[所有的模組]]></string>
+    <string name="backup_part_settings"><![CDATA[設定裡的全部選項]]></string>
+    <string name="backup_restart_hint"><![CDATA[重啟 App 後設定和授權才會全部生效]]></string>
+    <string name="backup_section_title"><![CDATA[備份與恢復]]></string>
+    <string name="backup_yes"><![CDATA[已選]]></string>
 </resources>

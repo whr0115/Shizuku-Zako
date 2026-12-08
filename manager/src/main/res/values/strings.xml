@@ -831,4 +831,29 @@ There are some other considerations, please confirm that you have read the help 
     <!-- AX2: in-app web preview -->
     <string name="axeron_web_preview_back"><![CDATA[← Back]]></string>
     <string name="axeron_web_preview_title"><![CDATA[In-app preview]]></string>
+    <!-- Backup & Restore -->
+    <string name="backup_action_export"><![CDATA[Export]]></string>
+    <string name="backup_action_import"><![CDATA[Import]]></string>
+    <string name="backup_bad_file"><![CDATA[This is not a valid backup zip]]></string>
+    <string name="backup_busy"><![CDATA[Working…]]></string>
+    <string name="backup_cancel"><![CDATA[Cancel]]></string>
+    <string name="backup_dialog_export_msg"><![CDATA[Pick what to back up. Only checked parts are exported.]]></string>
+    <string name="backup_dialog_export_title"><![CDATA[Export backup]]></string>
+    <string name="backup_dialog_import_msg"><![CDATA[This backup holds %1$d module files and %2$d granted apps. Pick what to restore.]]></string>
+    <string name="backup_dialog_import_title"><![CDATA[Import backup]]></string>
+    <string name="backup_export"><![CDATA[Export backup]]></string>
+    <string name="backup_export_desc"><![CDATA[Pack only the parts you pick into a zip file]]></string>
+    <string name="backup_export_done"><![CDATA[Backup saved: settings %1$s, %2$d module files, %3$d granted apps]]></string>
+    <string name="backup_failed"><![CDATA[Failed: %1$s]]></string>
+    <string name="backup_import"><![CDATA[Import backup]]></string>
+    <string name="backup_import_desc"><![CDATA[Restore the matching parts from an exported zip]]></string>
+    <string name="backup_import_done"><![CDATA[Restored: settings %1$s, %2$d module files, %3$d granted apps]]></string>
+    <string name="backup_no"><![CDATA[no]]></string>
+    <string name="backup_no_server"><![CDATA[Server is not running, modules and granted apps were skipped]]></string>
+    <string name="backup_part_apps"><![CDATA[All granted app package names]]></string>
+    <string name="backup_part_plugins"><![CDATA[All modules]]></string>
+    <string name="backup_part_settings"><![CDATA[Every setting option]]></string>
+    <string name="backup_restart_hint"><![CDATA[Restart the app so all settings and grants take effect]]></string>
+    <string name="backup_section_title"><![CDATA[Backup & Restore]]></string>
+    <string name="backup_yes"><![CDATA[yes]]></string>
 </resources>
