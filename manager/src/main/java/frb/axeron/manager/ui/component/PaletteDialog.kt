@@ -73,7 +73,7 @@ fun PaletteDialog(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Text(stringResource(R.string.zako_ui_color_palette))
+                Text(stringResource(R.string.ax2_ui_color_palette))
                 Box(
                     modifier = Modifier
                         .size(24.dp)
@@ -95,7 +95,7 @@ fun PaletteDialog(
                     Tab(
                         selected = selectedTab == 0,
                         onClick = { selectedTab = 0 },
-                        text = { Text(stringResource(R.string.zako_ui_wheel)) }
+                        text = { Text(stringResource(R.string.ax2_ui_wheel)) }
                     )
                     Tab(
                         selected = selectedTab == 1,
@@ -193,16 +193,16 @@ fun PaletteDialog(
         },
         confirmButton = {
             TextButton(onClick = { onConfirm(colorToHex(selectedColor)) }) {
-                Text(stringResource(R.string.zako_ui_confirm))
+                Text(stringResource(R.string.ax2_ui_confirm))
             }
         },
         dismissButton = {
             Row {
                 TextButton(onClick = onReset) {
-                    Text(stringResource(R.string.zako_ui_reset))
+                    Text(stringResource(R.string.ax2_ui_reset))
                 }
                 TextButton(onClick = onDismiss) {
-                    Text(stringResource(R.string.zako_ui_cancel))
+                    Text(stringResource(R.string.ax2_ui_cancel))
                 }
             }
         }

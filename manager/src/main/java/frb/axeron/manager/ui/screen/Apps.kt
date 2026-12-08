@@ -129,7 +129,7 @@ fun AppsScreen(navigator: DestinationsNavigator, viewModelGlobal: ViewModelGloba
                     .padding(paddingValues),
                 contentAlignment = Alignment.Center
             ) {
-                Text(stringResource(R.string.zako_ui_no_apps))
+                Text(stringResource(R.string.ax2_ui_no_apps))
             }
         } else {
             LazyColumn(

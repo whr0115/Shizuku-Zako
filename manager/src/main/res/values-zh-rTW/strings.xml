@@ -8,15 +8,15 @@
     <string name="activate_access_secure"><![CDATA[安全設定]]></string>
     <string name="activate_access_system"><![CDATA[系統設定]]></string>
     <string name="activate_by_computer"><![CDATA[透過電腦命令列啟用]]></string>
-    <string name="activate_by_computer_desc"><![CDATA[對於沒有 Root 的裝置，需要使用 ADB 啟用 杂鱼管理器（需要連線電腦）。每次裝置重啟後都需要重複此操作。]]></string>
+    <string name="activate_by_computer_desc"><![CDATA[對於沒有 Root 的裝置，需要使用 ADB 啟用 Axeron 2 改版（需要連線電腦）。每次裝置重啟後都需要重複此操作。]]></string>
     <string name="activate_by_otg"><![CDATA[透過 OTG 啟用]]></string>
-    <string name="activate_by_otg_desc"><![CDATA[把這臺手機當電腦用：拿 OTG 線連另一臺手機，在那臺上也開啟雜魚管理器。]]></string>
+    <string name="activate_by_otg_desc"><![CDATA[把這臺手機當電腦用：拿 OTG 線連另一臺手機，在那臺上也開啟Axeron 2 改版。]]></string>
     <string name="activate_by_root"><![CDATA[直接啟用（僅限擁有 Root 許可權的裝置）]]></string>
-    <string name="activate_by_root_msg"><![CDATA[此外，杂鱼管理器 還可以透過 Root 許可權實現開機自啟。如果未實現，請檢查系統或 Root 管理器是否限制了 杂鱼管理器。<br>您可以參考%s。]]></string>
+    <string name="activate_by_root_msg"><![CDATA[此外，Axeron 2 改版 還可以透過 Root 許可權實現開機自啟。如果未實現，請檢查系統或 Root 管理器是否限制了 Axeron 2 改版。<br>您可以參考%s。]]></string>
     <string name="activate_by_tcp"><![CDATA[透過無線除錯啟用]]></string>
     <string name="activate_by_tcp_desc"><![CDATA[您可以使用無線除錯來啟用，而無需連線到計算機。]]></string>
     <string name="activate_by_wireless"><![CDATA[透過無線除錯啟用]]></string>
-    <string name="activate_by_wireless_desc"><![CDATA[在 Android 11 或更高版本上，您可以透過無線除錯啟用 杂鱼管理器，而無需連線到計算機。
+    <string name="activate_by_wireless_desc"><![CDATA[在 Android 11 或更高版本上，您可以透過無線除錯啟用 Axeron 2 改版，而無需連線到計算機。
 
 請先檢視步驟指南。]]></string>
     <string name="activate_section_other_device"><![CDATA[另一臺裝置]]></string>
@@ -29,10 +29,10 @@
     <string name="activation_pairing_started"><![CDATA[已開始配對——按通知裡的提示配對，然後再試一次。]]></string>
     <string name="activation_running"><![CDATA[正在啟用…]]></string>
     <string name="activation_server_timeout"><![CDATA[啟動器跑起來了，但服務沒連上。看看上面的日誌。]]></string>
-    <string name="activation_success"><![CDATA[雜魚管理器已執行]]></string>
+    <string name="activation_success"><![CDATA[Axeron 2 改版已執行]]></string>
     <string name="activation_tcp_stop"><![CDATA[關閉 TCP 除錯]]></string>
     <string name="active_on_boot"><![CDATA[開機自啟]]></string>
-    <string name="active_on_boot_desc"><![CDATA[裝置開機時自動啟用 杂鱼管理器（實驗性功能，透過 Android 11+ 上的 Root/ADB 實現）]]></string>
+    <string name="active_on_boot_desc"><![CDATA[裝置開機時自動啟用 Axeron 2 改版（實驗性功能，透過 Android 11+ 上的 Root/ADB 實現）]]></string>
     <string name="adb_client_connected"><![CDATA[ADB 客戶端已連線]]></string>
     <string name="adb_failed_to_auto_active"><![CDATA[自動啟用 ADB 失敗]]></string>
     <string name="adb_failed_to_get_port"><![CDATA[獲取埠失敗]]></string>
@@ -48,7 +48,7 @@
     <string name="add_web_ui_shortcut_msg"><![CDATA[將此外掛的 WebUI 作為快捷方式新增到您的主螢幕中]]></string>
     <string name="android_properties"><![CDATA[安卓屬性]]></string>
     <string name="android_version"><![CDATA[Android 版本]]></string>
-    <string name="app_name"><![CDATA[雜魚管理器]]></string>
+    <string name="app_name"><![CDATA[Axeron 2 改版]]></string>
     <string name="app_op_unknown_desc"><![CDATA[由系統或這個 ROM 設定；這裡查不到它管什麼。]]></string>
     <string name="appearance"><![CDATA[主題設定]]></string>
     <string name="appop_mode_allow"><![CDATA[允許]]></string>
@@ -75,8 +75,8 @@
     <string name="ask_install_plugin_msg"><![CDATA[將安裝以下外掛：]]></string>
     <string name="ask_remove_settings"><![CDATA[立即刪除設定項？]]></string>
     <string name="ask_remove_settings_msg"><![CDATA[此操作將永久刪除該設定項]]></string>
-    <string name="ask_reset_path"><![CDATA[立即重置 杂鱼管理器？]]></string>
-    <string name="ask_reset_path_desc"><![CDATA[此操作將恢復 杂鱼管理器 至初始狀態並刪除您的所有外掛
+    <string name="ask_reset_path"><![CDATA[立即重置 Axeron 2 改版？]]></string>
+    <string name="ask_reset_path_desc"><![CDATA[此操作將恢復 Axeron 2 改版 至初始狀態並刪除您的所有外掛
 
 目錄 %s]]></string>
     <string name="ask_restore_plugin"><![CDATA[恢復外掛？]]></string>
@@ -90,7 +90,7 @@
     <string name="axeron_permission_shizuku_missing"><![CDATA[部分舊版 Shizuku 應用（如舊版 ZArchiver）只有在安裝了 Shizuku 應用時才會連線。如果此類應用找不到 Shizuku，請安裝 Shizuku，無需啟動它。]]></string>
     <string name="axsh_keep_alive"><![CDATA[保持 axsh 待命]]></string>
     <string name="axsh_keep_alive_never"><![CDATA[不限時]]></string>
-    <string name="axsh_keep_alive_never_note"><![CDATA[一直留到服務停止或雜魚管理器更新為止，大約佔 3 MB 記憶體。]]></string>
+    <string name="axsh_keep_alive_never_note"><![CDATA[一直留到服務停止或Axeron 2 改版更新為止，大約佔 3 MB 記憶體。]]></string>
     <string name="axsh_keep_alive_off"><![CDATA[關閉]]></string>
     <string name="axsh_keep_alive_off_note"><![CDATA[Every 命令 starts a 新 helper, about a second each]]></string>
     <string name="axsh_keep_alive_pick"><![CDATA[改了會重啟輔助程序]]></string>
@@ -101,8 +101,8 @@
     <string name="boot_watchdog_action_retry"><![CDATA[重試]]></string>
     <string name="boot_watchdog_action_wifi"><![CDATA[開啟 Wi-Fi]]></string>
     <string name="boot_watchdog_channel"><![CDATA[開機後啟動]]></string>
-    <string name="boot_watchdog_done"><![CDATA[雜魚管理器已啟用]]></string>
-    <string name="boot_watchdog_failed"><![CDATA[沒能啟動雜魚管理器]]></string>
+    <string name="boot_watchdog_done"><![CDATA[Axeron 2 改版已啟用]]></string>
+    <string name="boot_watchdog_failed"><![CDATA[沒能啟動Axeron 2 改版]]></string>
     <string name="boot_watchdog_progress"><![CDATA[第 %1$d 步，共 %2$d 步]]></string>
     <string name="boot_watchdog_step_connect"><![CDATA[正在連線 adbd]]></string>
     <string name="boot_watchdog_step_port"><![CDATA[正在查無線除錯埠]]></string>
@@ -111,7 +111,7 @@
     <string name="boot_watchdog_step_wifi"><![CDATA[等待 Wi-Fi——去開啟它]]></string>
     <string name="boot_watchdog_step_wireless_debugging"><![CDATA[正在開啟無線除錯]]></string>
     <string name="boot_watchdog_timeout"><![CDATA[服務沒能在規定時間內起來]]></string>
-    <string name="boot_watchdog_title"><![CDATA[正在啟動雜魚管理器]]></string>
+    <string name="boot_watchdog_title"><![CDATA[正在啟動Axeron 2 改版]]></string>
     <string name="boot_watchdog_wifi_timeout"><![CDATA[Wi-Fi 沒能及時開啟]]></string>
     <string name="cancel"><![CDATA[取消]]></string>
     <string name="changelog"><![CDATA[更新日誌]]></string>
@@ -151,7 +151,7 @@
     <string name="enable_wireless_debugging"><![CDATA[啟用無線除錯]]></string>
     <string name="enable_wireless_debugging_msg"><![CDATA[請在“開發者選項”中啟用“無線除錯”，當網路變化時，“無線除錯”會自動禁用。
 
-注意，請勿禁用“開發者選項”或“USB 除錯”，否則 杂鱼管理器 服務將停止。]]></string>
+注意，請勿禁用“開發者選項”或“USB 除錯”，否則 Axeron 2 改版 服務將停止。]]></string>
     <string name="exec"><![CDATA[執行]]></string>
     <string name="failed"><![CDATA[失敗]]></string>
     <string name="failed_disable_plugin"><![CDATA[禁用該外掛失敗: %s]]></string>
@@ -181,7 +181,7 @@
     <string name="home_need_fix"><![CDATA[需要額外的步驟]]></string>
     <string name="home_need_fix_msg"><![CDATA[點選檢視修復方法]]></string>
     <string name="home_not_running"><![CDATA[未啟用]]></string>
-    <string name="home_not_running_msg"><![CDATA[點選以啟用 杂鱼管理器]]></string>
+    <string name="home_not_running_msg"><![CDATA[點選以啟用 Axeron 2 改版]]></string>
     <string name="home_running"><![CDATA[執行中]]></string>
     <string name="home_section_device"><![CDATA[裝置資訊]]></string>
     <string name="home_section_help"><![CDATA[幫助與支援]]></string>
@@ -210,14 +210,14 @@
     <string name="idle"><![CDATA[空閒]]></string>
     <string name="ignite"><![CDATA[過載]]></string>
     <string name="ignite_when_relog"><![CDATA[自動過載]]></string>
-    <string name="ignite_when_relog_desc"><![CDATA[啟動 杂鱼管理器 時將嘗試自動啟用服務]]></string>
+    <string name="ignite_when_relog_desc"><![CDATA[啟動 Axeron 2 改版 時將嘗試自動啟用服務]]></string>
     <string name="install"><![CDATA[安裝]]></string>
     <string name="instruction"><![CDATA[操作說明]]></string>
     <string name="invalid_port"><![CDATA[埠必須介於 1024 和 65535 之間]]></string>
     <string name="kernel_version"><![CDATA[核心]]></string>
     <string name="key_copied"><![CDATA[鍵已複製]]></string>
-    <string name="learn_more"><![CDATA[關於 杂鱼管理器]]></string>
-    <string name="learn_more_msg"><![CDATA[瞭解如何使用 杂鱼管理器 以及如何製作外掛]]></string>
+    <string name="learn_more"><![CDATA[關於 Axeron 2 改版]]></string>
+    <string name="learn_more_msg"><![CDATA[瞭解如何使用 Axeron 2 改版 以及如何製作外掛]]></string>
     <string name="log_error_code"><![CDATA[錯誤程式碼: %d
 %s請儲存並檢查日誌。]]></string>
     <string name="log_saved_to"><![CDATA[日誌已儲存到 %s]]></string>
@@ -237,7 +237,7 @@
     <string name="open_developer_opt"><![CDATA[開發者]]></string>
     <string name="otg_activate"><![CDATA[啟用]]></string>
     <string name="otg_failed_connection"><![CDATA[連線失敗，重新插線再試。]]></string>
-    <string name="otg_failed_not_installed"><![CDATA[另一臺手機上沒裝雜魚管理器]]></string>
+    <string name="otg_failed_not_installed"><![CDATA[另一臺手機上沒裝Axeron 2 改版]]></string>
     <string name="otg_failed_permission"><![CDATA[沒給 USB 許可權]]></string>
     <string name="otg_failed_start"><![CDATA[另一臺手機上啟動不了]]></string>
     <string name="otg_no_device_hint"><![CDATA[用的是 C to C 線嗎？另一臺可能變成主機了，去任意一臺的 USB 通知裡看看。]]></string>
@@ -251,25 +251,25 @@
     <string name="otg_role_unsupported"><![CDATA[不支援 USB 主機]]></string>
     <string name="otg_scan"><![CDATA[重新掃描]]></string>
     <string name="otg_sheet_desc"><![CDATA[兩臺手機都開啟這個頁面，各選一個角色：電腦端去啟用目標端。]]></string>
-    <string name="otg_status_activating"><![CDATA[正在啟動 杂鱼管理器在other 手機…]]></string>
+    <string name="otg_status_activating"><![CDATA[正在另一臺手機上啟動 Axeron 2 改版…]]></string>
     <string name="otg_status_connecting"><![CDATA[Connecting… 檢查 其它 phone給a prompt]]></string>
     <string name="otg_status_found"><![CDATA[已就緒：%s]]></string>
     <string name="otg_status_no_device"><![CDATA[沒找到裝置]]></string>
     <string name="otg_status_scanning"><![CDATA[正在掃描…]]></string>
-    <string name="otg_status_success"><![CDATA[杂鱼管理器是active在other 手機]]></string>
+    <string name="otg_status_success"><![CDATA[另一臺手機上的 Axeron 2 改版已啟用]]></string>
     <string name="otg_steps"><![CDATA[步驟]]></string>
     <string name="otg_steps_title"><![CDATA[開 其它 手機]]></string>
     <string name="otg_target_check_cable"><![CDATA[資料線 已連線, 等待給debugging link]]></string>
     <string name="otg_target_check_debugging"><![CDATA[USB debugging是on]]></string>
     <string name="otg_target_check_debugging_off"><![CDATA[USB debugging是off]]></string>
     <string name="otg_target_check_link"><![CDATA[已連線到computer 手機]]></string>
-    <string name="otg_target_check_server"><![CDATA[杂鱼管理器是執行中在這個phone]]></string>
-    <string name="otg_target_check_server_waiting"><![CDATA[等待給computer phone到start 杂鱼管理器]]></string>
+    <string name="otg_target_check_server"><![CDATA[這臺手機上的 Axeron 2 改版正在執行]]></string>
+    <string name="otg_target_check_server_waiting"><![CDATA[等待電腦端手機啟動 Axeron 2 改版]]></string>
     <string name="otg_target_check_waiting_cable"><![CDATA[等待給cable]]></string>
     <string name="otg_target_host_warning"><![CDATA[另一臺手機必須掌握 USB 控制權。開啟 USB 通知，把「USB 控制方」設為已連線的裝置。]]></string>
     <string name="otg_target_only"><![CDATA[這臺手機只能當被啟用端（不支援 USB 主機）。]]></string>
     <string name="otg_target_open_dev"><![CDATA[開啟]]></string>
-    <string name="otg_target_status_done"><![CDATA[杂鱼管理器是active在這個phone]]></string>
+    <string name="otg_target_status_done"><![CDATA[這臺手機上的 Axeron 2 改版已啟用]]></string>
     <string name="otg_target_status_host"><![CDATA[這個phone became USB host]]></string>
     <string name="otg_target_status_linked"><![CDATA[已連線 — 等待給啟用]]></string>
     <string name="otg_target_status_waiting"><![CDATA[等待給computer 手機…]]></string>
@@ -411,7 +411,7 @@
     <string name="process_force_stop"><![CDATA[Force 停止 %s]]></string>
     <string name="process_force_stop_desc"><![CDATA[強行停止會結束這個應用的所有程序，並停掉它的鬧鐘和任務，直到再次開啟它。]]></string>
     <string name="process_force_stopped"><![CDATA[%s 已停止]]></string>
-    <string name="process_from_server"><![CDATA[來自雜魚管理器]]></string>
+    <string name="process_from_server"><![CDATA[來自Axeron 2 改版]]></string>
     <string name="process_gone"><![CDATA[程序已退出]]></string>
     <string name="process_info_app"><![CDATA[應用]]></string>
     <string name="process_info_cwd"><![CDATA[程序資訊工作目錄]]></string>
@@ -567,7 +567,7 @@
     <string name="quick_settings_step"><![CDATA[步長]]></string>
     <string name="quick_settings_unset"><![CDATA[（未設定）]]></string>
     <string name="quick_shell"><![CDATA[快速終端]]></string>
-    <string name="quick_shell_not_supported"><![CDATA[請先啟用 杂鱼管理器]]></string>
+    <string name="quick_shell_not_supported"><![CDATA[請先啟用 Axeron 2 改版]]></string>
     <string name="quick_shell_short"><![CDATA[Q終端]]></string>
     <string name="quickshell_add_snippet"><![CDATA[新增片段]]></string>
     <string name="quickshell_add_snippet_desc"><![CDATA[A 命令或a whole script; long ones scroll]]></string>
@@ -602,8 +602,8 @@
     <string name="reset"><![CDATA[重置]]></string>
     <string name="reset_both"><![CDATA[重置 Both]]></string>
     <string name="reset_current_mode"><![CDATA[當前]]></string>
-    <string name="reset_path"><![CDATA[重置 杂鱼管理器]]></string>
-    <string name="reset_path_desc"><![CDATA[此操作將恢復 杂鱼管理器 至初始狀態並刪除您的所有外掛]]></string>
+    <string name="reset_path"><![CDATA[重置 Axeron 2 改版]]></string>
+    <string name="reset_path_desc"><![CDATA[此操作將恢復 Axeron 2 改版 至初始狀態並刪除您的所有外掛]]></string>
     <string name="reset_root"><![CDATA[重置 Root]]></string>
     <string name="reset_shell"><![CDATA[重置 終端]]></string>
     <string name="restart_and_close"><![CDATA[重啟並關閉]]></string>
@@ -650,9 +650,9 @@
     <string name="settings_env_badge_locked"><![CDATA[已鎖定]]></string>
     <string name="settings_env_before"><![CDATA[$%1$s 之前]]></string>
     <string name="settings_env_before_hint"><![CDATA[最先查詢，位於預設值之前。條目以 ":" 分隔。]]></string>
-    <string name="settings_env_locked"><![CDATA[由 杂鱼管理器 或 Android 設定。此處僅顯示，無法修改。]]></string>
+    <string name="settings_env_locked"><![CDATA[由 Axeron 2 改版 或 Android 設定。此處僅顯示，無法修改。]]></string>
     <string name="settings_env_nothing_added"><![CDATA[未新增任何條目：$%1$s 按原樣使用。]]></string>
-    <string name="settings_env_ref_desc"><![CDATA[$%1$s 代表 杂鱼管理器 與 Android 設定的預設 %1$s，按順序列於下方。它無法被移除：你的條目只能放在它之前或之後。]]></string>
+    <string name="settings_env_ref_desc"><![CDATA[$%1$s 代表 Axeron 2 改版 與 Android 設定的預設 %1$s，按順序列於下方。它無法被移除：你的條目只能放在它之前或之後。]]></string>
     <string name="settings_env_ref_kept"><![CDATA[始終保留]]></string>
     <string name="settings_key"><![CDATA[鍵]]></string>
     <string name="settings_language"><![CDATA[語言設定]]></string>
@@ -692,7 +692,7 @@
     <string name="shortcut_icon_pick"><![CDATA[選擇 an 映象]]></string>
     <string name="shortcut_name"><![CDATA[快捷方式 名稱]]></string>
     <string name="shortcut_not_supported"><![CDATA[Your launcher doesn’t support pinned 快捷方式]]></string>
-    <string name="shortcut_permission_msg"><![CDATA[系統擋住了雜魚管理器往桌面加快捷方式。開啟雜魚管理器的許可權設定，允許「桌面快捷方式」，再試一次。]]></string>
+    <string name="shortcut_permission_msg"><![CDATA[系統擋住了Axeron 2 改版往桌面加快捷方式。開啟Axeron 2 改版的許可權設定，允許「桌面快捷方式」，再試一次。]]></string>
     <string name="shortcut_permission_title"><![CDATA[允許 home 頁面 快捷方式]]></string>
     <string name="shortcut_plugin_uninstalled"><![CDATA[這個外掛已been un安裝ed]]></string>
     <string name="shortcut_updated"><![CDATA[快捷方式 更新d]]></string>
@@ -721,33 +721,33 @@
     <string name="start_pairing"><![CDATA[開始配對]]></string>
     <string name="status_label"><![CDATA[狀態]]></string>
     <string name="stealth"><![CDATA[AX 隱身模式]]></string>
-    <string name="stealth_desc"><![CDATA[未經你允許的應用無法發現 杂鱼管理器。]]></string>
+    <string name="stealth_desc"><![CDATA[未經你允許的應用無法發現 Axeron 2 改版。]]></string>
     <string name="stealth_detail"><![CDATA[開啟時：
-• 未經你允許的應用不會看到授權對話方塊，也得不到任何回應。對它而言，杂鱼管理器 並未安裝。
+• 未經你允許的應用不會看到授權對話方塊，也得不到任何回應。對它而言，Axeron 2 改版 並未安裝。
 • 透過 Permission Intercept 的 Shizuku 客戶端同樣如此：在你允許之前不會收到 binder。
-• 請在 杂鱼管理器 的應用列表中允許新應用，它會立即連線。
+• 請在 Axeron 2 改版 的應用列表中允許新應用，它會立即連線。
 
 不受影響：已允許的應用照常工作。
 
-杂鱼管理器 本身仍會顯示在啟動器中，也能被可檢視所有已安裝應用的應用看到。]]></string>
+Axeron 2 改版 本身仍會顯示在啟動器中，也能被可檢視所有已安裝應用的應用看到。]]></string>
     <string name="step_by_step"><![CDATA[步驟指南]]></string>
     <string name="stop_plugins_with_server"><![CDATA[隨服務停止外掛]]></string>
     <string name="stop_plugins_with_server_desc"><![CDATA[服務停止時，外掛也隨之停止。]]></string>
     <string name="stop_plugins_with_server_detail"><![CDATA[開啟時：
-• 從 杂鱼管理器 關閉或重啟服務時，會先停止所有外掛，過程顯示在日誌中；重啟後會重新啟動外掛。
+• 從 Axeron 2 改版 關閉或重啟服務時，會先停止所有外掛，過程顯示在日誌中；重啟後會重新啟動外掛。
 • 若服務以其他方式退出，外掛會隨後被停止。
 
 關閉時：服務停止後，外掛將獨立繼續執行。]]></string>
     <string name="stop_tcp_debugging"><![CDATA[停止 TCP 埠]]></string>
     <string name="success"><![CDATA[成功]]></string>
     <string name="support_me"><![CDATA[支援作者]]></string>
-    <string name="support_me_msg"><![CDATA[杂鱼管理器 是完全免費且開源的。如果您覺得它有用，請關注該專案並考慮在 GitHub 上點亮 Star 。]]></string>
+    <string name="support_me_msg"><![CDATA[Axeron 2 改版 是完全免費且開源的。如果您覺得它有用，請關注該專案並考慮在 GitHub 上點亮 Star 。]]></string>
     <string name="support_or_donate"><![CDATA[支援/捐贈]]></string>
     <string name="system_default"><![CDATA[系統預設值]]></string>
     <string name="system_settings"><![CDATA[系統設定]]></string>
     <string name="tcp_debugging"><![CDATA[TCP 除錯]]></string>
     <string name="tcp_mode"><![CDATA[無線除錯模式]]></string>
-    <string name="tcp_mode_desc"><![CDATA[允許 杂鱼管理器 在沒有 Wi-Fi 的情況下自動啟用（杂鱼管理器 在開機後至少啟用過一次）]]></string>
+    <string name="tcp_mode_desc"><![CDATA[允許 Axeron 2 改版 在沒有 Wi-Fi 的情況下自動啟用（Axeron 2 改版 在開機後至少啟用過一次）]]></string>
     <string name="tcp_port"><![CDATA[TCP 埠]]></string>
     <string name="tcp_port_value"><![CDATA[TCP 埠: %d]]></string>
     <string name="tcp_will_stop_notice"><![CDATA[TCP/IP 開著，但 TCP 模式關著——下一次無線除錯啟用會把 TCP/IP 關掉。]]></string>
@@ -800,26 +800,29 @@
     <string name="webui_plugin_disabled"><![CDATA[這個外掛是停用d]]></string>
     <string name="webui_plugin_no_webui"><![CDATA[這個外掛已no 網頁介面]]></string>
     <string name="webui_plugin_removed"><![CDATA[這個外掛是being 刪除d]]></string>
-    <string name="webui_service_not_running"><![CDATA[雜魚管理器還沒啟動呢]]></string>
+    <string name="webui_service_not_running"><![CDATA[Axeron 2 改版還沒啟動呢]]></string>
     <string name="webui_shortcut_desc"><![CDATA[選擇 a name和an icon給這個網頁介面 快捷方式]]></string>
     <string name="webui_shortcut_title"><![CDATA[Add到Home 頁面]]></string>
     <string name="what_is_ignite"><![CDATA[什麼是過載？]]></string>
-    <string name="what_is_ignite_msg"><![CDATA[過載是 杂鱼管理器 中替代重啟的方式，您可以在主頁右上角的關機按鈕裡選擇過載]]></string>
+    <string name="what_is_ignite_msg"><![CDATA[過載是 Axeron 2 改版 中替代重啟的方式，您可以在主頁右上角的關機按鈕裡選擇過載]]></string>
     <string name="wifi_failed_to_connect"><![CDATA[無法連線 WI-FI]]></string>
-    <string name="zako_ui_cancel"><![CDATA[取消]]></string>
-    <string name="zako_ui_color_palette"><![CDATA[調色盤]]></string>
-    <string name="zako_ui_confirm"><![CDATA[確認]]></string>
-    <string name="zako_ui_copy_log"><![CDATA[複製日誌]]></string>
-    <string name="zako_ui_crash_log"><![CDATA[崩潰日誌]]></string>
-    <string name="zako_ui_no_apps"><![CDATA[還沒新增應用呢]]></string>
-    <string name="zako_ui_reset"><![CDATA[重置]]></string>
-    <string name="zako_ui_restart"><![CDATA[重啟應用]]></string>
-    <string name="zako_ui_search_text"><![CDATA[搜尋內容]]></string>
-    <string name="zako_ui_wheel"><![CDATA[色輪]]></string>
+    <string name="ax2_ui_cancel"><![CDATA[取消]]></string>
+    <string name="ax2_ui_color_palette"><![CDATA[調色盤]]></string>
+    <string name="ax2_ui_confirm"><![CDATA[確認]]></string>
+    <string name="ax2_ui_copy_log"><![CDATA[複製日誌]]></string>
+    <string name="ax2_ui_crash_log"><![CDATA[崩潰日誌]]></string>
+    <string name="ax2_ui_no_apps"><![CDATA[還沒新增應用呢]]></string>
+    <string name="ax2_ui_reset"><![CDATA[重置]]></string>
+    <string name="ax2_ui_restart"><![CDATA[重啟應用]]></string>
+    <string name="ax2_ui_search_text"><![CDATA[搜尋內容]]></string>
+    <string name="ax2_ui_wheel"><![CDATA[色輪]]></string>
     <plurals name="settings_env_added">
         <item quantity="other">已向預設值新增 %d 個項目</item>
     </plurals>
     <plurals name="settings_value_matches">
         <item quantity="other">「%2$s」符合 %1$d 項</item>
     </plurals>
+    <!-- AX2: in-app web preview -->
+    <string name="ax2_web_preview_back"><![CDATA[← 返回]]></string>
+    <string name="ax2_web_preview_title"><![CDATA[網頁預覽]]></string>
 </resources>

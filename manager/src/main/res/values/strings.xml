@@ -48,7 +48,7 @@ Please view step-by-step guide first.]]></string>
     <string name="add_web_ui_shortcut_msg"><![CDATA[Add WebUI shortcut of this plugin to your homescreen]]></string>
     <string name="android_properties"><![CDATA[Android Properties]]></string>
     <string name="android_version"><![CDATA[Android Version]]></string>
-    <string name="app_name"><![CDATA[Zako Manager]]></string>
+    <string name="app_name"><![CDATA[Axeron 2 Mod]]></string>
     <string name="app_op_unknown_desc"><![CDATA[Set by the system or this ROM; what it controls isn’t known here.]]></string>
     <string name="appearance"><![CDATA[Appearance]]></string>
     <string name="appop_mode_allow"><![CDATA[Allow]]></string>
@@ -810,16 +810,16 @@ There are some other considerations, please confirm that you have read the help 
     <string name="what_is_ignite"><![CDATA[What Is Ignite?]]></string>
     <string name="what_is_ignite_msg"><![CDATA[Ignite was a replace method of reboot in AxManager, you can ignite on Home > Reignite]]></string>
     <string name="wifi_failed_to_connect"><![CDATA[Failed to connect to Wifi]]></string>
-    <string name="zako_ui_cancel"><![CDATA[Cancel]]></string>
-    <string name="zako_ui_color_palette"><![CDATA[Color Palette]]></string>
-    <string name="zako_ui_confirm"><![CDATA[Confirm]]></string>
-    <string name="zako_ui_copy_log"><![CDATA[Copy Log]]></string>
-    <string name="zako_ui_crash_log"><![CDATA[Crash Log]]></string>
-    <string name="zako_ui_no_apps"><![CDATA[No apps added yet]]></string>
-    <string name="zako_ui_reset"><![CDATA[Reset]]></string>
-    <string name="zako_ui_restart"><![CDATA[Restart]]></string>
-    <string name="zako_ui_search_text"><![CDATA[Search text]]></string>
-    <string name="zako_ui_wheel"><![CDATA[Wheel]]></string>
+    <string name="ax2_ui_cancel"><![CDATA[Cancel]]></string>
+    <string name="ax2_ui_color_palette"><![CDATA[Color Palette]]></string>
+    <string name="ax2_ui_confirm"><![CDATA[Confirm]]></string>
+    <string name="ax2_ui_copy_log"><![CDATA[Copy Log]]></string>
+    <string name="ax2_ui_crash_log"><![CDATA[Crash Log]]></string>
+    <string name="ax2_ui_no_apps"><![CDATA[No apps added yet]]></string>
+    <string name="ax2_ui_reset"><![CDATA[Reset]]></string>
+    <string name="ax2_ui_restart"><![CDATA[Restart]]></string>
+    <string name="ax2_ui_search_text"><![CDATA[Search text]]></string>
+    <string name="ax2_ui_wheel"><![CDATA[Wheel]]></string>
     <plurals name="settings_env_added">
         <item quantity="one">%d entry added to the default</item>
         <item quantity="other">%d entries added to the default</item>
@@ -828,4 +828,7 @@ There are some other considerations, please confirm that you have read the help 
         <item quantity="one">%1$d match for “%2$s”</item>
         <item quantity="other">%1$d matches for “%2$s”</item>
     </plurals>
+    <!-- AX2: in-app web preview -->
+    <string name="ax2_web_preview_back"><![CDATA[← Back]]></string>
+    <string name="ax2_web_preview_title"><![CDATA[In-app preview]]></string>
 </resources>

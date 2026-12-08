@@ -8,6 +8,7 @@ import android.graphics.Color
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
+import android.os.Message
 import android.util.Base64
 import android.util.Log
 import android.view.ViewGroup
@@ -271,14 +272,19 @@ class WebUIActivity : ComponentActivity() {
         }
 
         val webViewClient = object : WebViewClient() {
-            // The bridges (Axeron, ksu) run shell commands for whatever page the WebView shows,
-            // so it only ever shows the plugin's own: any other page opens in the browser.
+            // The bridges (Axeron, ksu) run shell commands, so they are only exposed to the
+            // plugin's own pages. Everything else opens in a bridge-free in-app preview:
+            // still inside the app, never handed to an external browser.
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
                 val url = request.url
                 if (!request.isForMainFrame || isPluginPage(url)) return false
-                Log.w("WebUIActivity", "not a plugin page, opened outside: $url")
                 if (url.scheme == "http" || url.scheme == "https") {
-                    runCatching { startActivity(Intent(Intent.ACTION_VIEW, url)) }
+                    Log.i("WebUIActivity", "in-app preview: $url")
+                    runCatching {
+                        startActivity(
+                            WebPreviewActivity.intentFor(this@WebUIActivity, url.toString())
+                        )
+                    }
                 }
                 return true
             }
@@ -360,6 +366,37 @@ class WebUIActivity : ComponentActivity() {
                         }
                     }
                     return super.onConsoleMessage(consoleMessage)
+                }
+
+                /** window.open / target=_blank: also preview in-app, never in the browser. */
+                override fun onCreateWindow(
+                    view: WebView?,
+                    isDialog: Boolean,
+                    isUserGesture: Boolean,
+                    resultMsg: Message?
+                ): Boolean {
+                    val msg = resultMsg ?: return false
+                    val transport = msg.obj as? WebView.WebViewTransport ?: return false
+                    val child = WebView(this@WebUIActivity)
+                    child.webViewClient = object : WebViewClient() {
+                        override fun shouldOverrideUrlLoading(
+                            v: WebView,
+                            request: WebResourceRequest
+                        ): Boolean {
+                            val u = request.url.toString()
+                            if (u.startsWith("http://") || u.startsWith("https://")) {
+                                runCatching {
+                                    startActivity(
+                                        WebPreviewActivity.intentFor(this@WebUIActivity, u)
+                                    )
+                                }
+                            }
+                            return true
+                        }
+                    }
+                    transport.webView = child
+                    msg.sendToTarget()
+                    return true
                 }
             }
 
