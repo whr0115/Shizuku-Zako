@@ -1389,17 +1389,16 @@ private fun DeviceFactCell(fact: DeviceFact, modifier: Modifier) {
 @Composable
 fun LinksCard() {
     val uriHandler = LocalUriHandler.current
-    val githubFahrez182 = "https://github.com/fahrez182/AxManager"
+    val repoUrl = "https://github.com/whr0115/Shizuku-Zako"
     val learnAxManager = "https://fahrez182.github.io/AxManager"
-    val githubIssueUrl = "https://github.com/fahrez182/AxManager/issues"
-    val telegramUrl = "https://t.me/axeron_manager"
+    val githubIssueUrl = "https://github.com/whr0115/Shizuku-Zako/issues"
 
     AxCard {
         LinkRow(
             icon = Icons.Outlined.FavoriteBorder,
             title = stringResource(R.string.support_me),
             message = stringResource(R.string.support_me_msg),
-            onClick = { uriHandler.openUri(githubFahrez182) }
+            onClick = { uriHandler.openUri(repoUrl) }
         ) {
             LinkTrailingIcon()
         }
@@ -1426,13 +1425,6 @@ fun LinksCard() {
                 Icon(
                     painter = painterResource(R.drawable.ic_github),
                     contentDescription = "Report to github",
-                    tint = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
-            IconButton(onClick = { uriHandler.openUri(telegramUrl) }) {
-                Icon(
-                    painter = painterResource(R.drawable.ic_telegram),
-                    contentDescription = "Report to telegram",
                     tint = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }

@@ -34,15 +34,14 @@ jobs:
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;29.0.14206865" "cmake;3.31.0+" > /dev/null || true
 
-      # AxManager 的 signingConfigs.frb-project 从 local.properties 读，
-      # CI 里没有就生成一个 debug keystore，否则 storeFile=null 直接编译失败。
+      # 固定 debug 签名：同一把密钥存在 Actions Secret 里，每次构建解码复用。
+      # 签名恒定后可直接覆盖安装，设置 / 授权 / 插件都不必重来。
       - name: Write local signing config
+        env:
+          AXERON_DEBUG_KEYSTORE: ${{ secrets.AXERON_DEBUG_KEYSTORE }}
         run: |
-          keytool -genkeypair -v -keystore "$GITHUB_WORKSPACE/debug.keystore" \
-            -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 \
-            -storepass android -keypass android \
-            -dname "CN=Android Debug,O=Android,C=US"
-          echo "signing.storeFile=$GITHUB_WORKSPACE/debug.keystore" > local.properties
+          printf '%s' "$AXERON_DEBUG_KEYSTORE" | base64 -d > "$GITHUB_WORKSPACE/axeron-debug.keystore"
+          echo "signing.storeFile=$GITHUB_WORKSPACE/axeron-debug.keystore" > local.properties
           echo "signing.storePassword=android" >> local.properties
           echo "signing.keyAlias=androiddebugkey" >> local.properties
           echo "signing.keyPassword=android" >> local.properties

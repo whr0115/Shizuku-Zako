@@ -542,7 +542,7 @@
     <string name="process_state_idle_desc">Thread kernel yang sedang tidak ada kerjaan.</string>
     <string name="developer_and_maintainer">Pengembang | Pemelihara</string>
     <string name="github">GitHub</string>
-    <string name="telegram">Telegram</string>
+
     <string name="ask_remove_settings">Hapus Pengaturan Sekarang?</string>
     <string name="ask_remove_settings_msg">Tindakan ini akan menghapus pengaturan ini secara permanen</string>
     <string name="remove">Hapus</string>

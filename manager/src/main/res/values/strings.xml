@@ -755,7 +755,7 @@ Off: plugins keep running on their own when the server stops.]]></string>
     <string name="tcp_port"><![CDATA[TCP Port]]></string>
     <string name="tcp_port_value"><![CDATA[TCP Port: %d]]></string>
     <string name="tcp_will_stop_notice"><![CDATA[TCP/IP is on but TCP mode is off — the next wireless debugging activation will turn TCP/IP off.]]></string>
-    <string name="telegram"><![CDATA[Telegram]]></string>
+
     <string name="terminal_auto_scroll"><![CDATA[Auto-scroll]]></string>
     <string name="terminal_auto_scroll_desc"><![CDATA[Follow new output while at the bottom]]></string>
     <string name="terminal_copy_truncated"><![CDATA[Copied the first %d characters]]></string>

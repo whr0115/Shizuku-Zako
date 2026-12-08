@@ -326,9 +326,7 @@ fun DeveloperInfo(
     onDismissRequest: () -> Unit
 ) {
     val uriHandler = LocalUriHandler.current
-    val githubUrl = "https://github.com/fahrez182"
-    val telegramUrl = "https://t.me/fahrezone"
-    val sociabuzzUrl = "https://sociabuzz.com/fahrezone/tribe"
+    val githubUrl = "https://github.com/whr0115/Shizuku-Zako"
 
     if (showDialog) {
         ModalBottomSheet(
@@ -407,34 +405,9 @@ fun DeveloperInfo(
                         Text(stringResource(R.string.github))
                     }
 
-                    // Tombol Telegram
-                    FilledTonalButton(
-                        onClick = { uriHandler.openUri(telegramUrl) },
-                        modifier = Modifier.height(38.dp)
-                    ) {
-                        Icon(
-                            painter = painterResource(id = R.drawable.ic_telegram),
-                            contentDescription = "Telegram",
-                            modifier = Modifier.size(20.dp)
-                        )
-                        Spacer(Modifier.width(8.dp))
-                        Text(stringResource(R.string.telegram))
-                    }
                 }
                 Spacer(modifier = Modifier.height(16.dp))
 
-                FilledTonalButton(
-                    onClick = { uriHandler.openUri(sociabuzzUrl) },
-                    modifier = Modifier.height(38.dp)
-                ) {
-                    Icon(
-                        imageVector = Icons.Filled.Coffee,
-                        contentDescription = "Support / Donate",
-                        modifier = Modifier.size(20.dp)
-                    )
-                    Spacer(Modifier.width(8.dp))
-                    Text(stringResource(R.string.support_or_donate))
-                }
 
                 Spacer(modifier = Modifier.height(16.dp))
             }

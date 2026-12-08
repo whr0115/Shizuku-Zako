@@ -751,7 +751,7 @@ Axeron 本身仍会显示在启动器中，也能被可查看所有已安装应�
     <string name="tcp_port"><![CDATA[TCP 端口]]></string>
     <string name="tcp_port_value"><![CDATA[TCP 端口: %d]]></string>
     <string name="tcp_will_stop_notice"><![CDATA[TCP/IP 开着，但 TCP 模式关着——下一次无线调试激活会把 TCP/IP 关掉。]]></string>
-    <string name="telegram"><![CDATA[Telegram]]></string>
+
     <string name="terminal_auto_scroll"><![CDATA[自动滚动]]></string>
     <string name="terminal_auto_scroll_desc"><![CDATA[Follow 新 输出 当 at bottom]]></string>
     <string name="terminal_copy_truncated"><![CDATA[Copied 首个 %d characters]]></string>
