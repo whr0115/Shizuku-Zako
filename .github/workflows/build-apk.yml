@@ -82,6 +82,30 @@ jobs:
           compression-level: 0
           retention-days: 14
 
+      - name: Publish APK to GitHub Releases
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          REPO="${{ github.repository }}"
+          APK=$(ls manager/build/outputs/apk/debug/*.apk | head -n 1)
+          SHORT="${GITHUB_SHA::12}"
+          TAG="debug-${SHORT}"
+          ASSET="/tmp/Axeron-debug.apk"
+          cp "$APK" "$ASSET"
+          printf '自动构建的 debug 版，固定签名，可直接覆盖安装。\n\n- Commit: %s\n- 构建记录: %s\n- 包名: frb.axeron.manager\n' \
+            "$GITHUB_SHA" "${GITHUB_SERVER_URL}/${REPO}/actions/runs/${GITHUB_RUN_ID}" > /tmp/release-notes.md
+          if gh release view "$TAG" --repo "$REPO" > /dev/null 2>&1; then
+            gh release upload "$TAG" "$ASSET" --clobber --repo "$REPO"
+          else
+            gh release create "$TAG" "$ASSET" \
+              --repo "$REPO" \
+              --target "$GITHUB_SHA" \
+              --title "Axeron Debug ${SHORT}" \
+              --notes-file /tmp/release-notes.md
+          fi
+
       - name: Publish APK to ci-output branch
         if: success()
         run: |
