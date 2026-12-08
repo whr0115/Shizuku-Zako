@@ -329,7 +329,7 @@ fun DeveloperInfo(
     onDismissRequest: () -> Unit
 ) {
     val uriHandler = LocalUriHandler.current
-    val githubUrl = "https://github.com/whr0115/Shizuku-Zako"
+    val githubUrl = "https://github.com/whr0115/axeron-manager"
 
     if (showDialog) {
         ModalBottomSheet(

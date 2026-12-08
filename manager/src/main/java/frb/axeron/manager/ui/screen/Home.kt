@@ -1389,9 +1389,9 @@ private fun DeviceFactCell(fact: DeviceFact, modifier: Modifier) {
 @Composable
 fun LinksCard() {
     val uriHandler = LocalUriHandler.current
-    val repoUrl = "https://github.com/whr0115/Shizuku-Zako"
+    val repoUrl = "https://github.com/whr0115/axeron-manager"
     val learnAxManager = "https://fahrez182.github.io/AxManager"
-    val githubIssueUrl = "https://github.com/whr0115/Shizuku-Zako/issues"
+    val githubIssueUrl = "https://github.com/whr0115/axeron-manager/issues"
 
     AxCard {
         LinkRow(
