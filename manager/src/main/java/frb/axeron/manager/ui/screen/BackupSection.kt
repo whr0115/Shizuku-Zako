@@ -67,20 +67,20 @@ fun BackupSection() {
             val summary = BackupManager.export(context, uri, parts)
             busy = false
             if (summary.ok) {
-                var msg = stringResource(
+                var msg = context.getString(
                     R.string.backup_export_done,
-                    stringResource(if (BackupManager.PART_SETTINGS in summary.parts) R.string.backup_yes else R.string.backup_no),
+                    context.getString(if (BackupManager.PART_SETTINGS in summary.parts) R.string.backup_yes else R.string.backup_no),
                     summary.pluginFiles,
                     summary.apps
                 )
                 if ("server" in summary.warnings) {
-                    msg += "\n" + stringResource(R.string.backup_no_server)
+                    msg += "\n" + context.getString(R.string.backup_no_server)
                 }
                 Toast.makeText(context, msg, Toast.LENGTH_LONG).show()
             } else {
                 Toast.makeText(
                     context,
-                    stringResource(R.string.backup_failed, summary.error),
+                    context.getString(R.string.backup_failed, summary.error),
                     Toast.LENGTH_LONG
                 ).show()
             }
@@ -99,7 +99,7 @@ fun BackupSection() {
             if (!info.valid) {
                 Toast.makeText(
                     context,
-                    stringResource(R.string.backup_bad_file),
+                    context.getString(R.string.backup_bad_file),
                     Toast.LENGTH_LONG
                 ).show()
                 return@launch
@@ -244,9 +244,9 @@ fun BackupSection() {
                         val summary = BackupManager.import(context, uri, parts)
                         busy = false
                         if (summary.ok) {
-                            var msg = stringResource(
+                            var msg = context.getString(
                                 R.string.backup_import_done,
-                                stringResource(
+                                context.getString(
                                     if (BackupManager.PART_SETTINGS in summary.parts) R.string.backup_yes
                                     else R.string.backup_no
                                 ),
@@ -254,14 +254,14 @@ fun BackupSection() {
                                 summary.apps
                             )
                             if ("server" in summary.warnings) {
-                                msg += "\n" + stringResource(R.string.backup_no_server)
+                                msg += "\n" + context.getString(R.string.backup_no_server)
                             }
-                            msg += "\n" + stringResource(R.string.backup_restart_hint)
+                            msg += "\n" + context.getString(R.string.backup_restart_hint)
                             Toast.makeText(context, msg, Toast.LENGTH_LONG).show()
                         } else {
                             Toast.makeText(
                                 context,
-                                stringResource(R.string.backup_failed, summary.error),
+                                context.getString(R.string.backup_failed, summary.error),
                                 Toast.LENGTH_LONG
                             ).show()
                         }
