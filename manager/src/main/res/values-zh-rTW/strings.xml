@@ -816,4 +816,10 @@
     <string name="zako_ui_restart"><![CDATA[重啟應用]]></string>
     <string name="zako_ui_search_text"><![CDATA[搜尋內容]]></string>
     <string name="zako_ui_wheel"><![CDATA[色輪]]></string>
+    <plurals name="settings_env_added">
+        <item quantity="other">已向預設值新增 %d 個項目</item>
+    </plurals>
+    <plurals name="settings_value_matches">
+        <item quantity="other">「%2$s」符合 %1$d 項</item>
+    </plurals>
 </resources>

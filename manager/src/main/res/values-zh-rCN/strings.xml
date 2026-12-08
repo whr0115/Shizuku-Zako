@@ -816,4 +816,10 @@
     <string name="zako_ui_restart"><![CDATA[重启应用]]></string>
     <string name="zako_ui_search_text"><![CDATA[搜索内容]]></string>
     <string name="zako_ui_wheel"><![CDATA[色轮]]></string>
+    <plurals name="settings_env_added">
+        <item quantity="other">已向默认值添加 %d 个条目</item>
+    </plurals>
+    <plurals name="settings_value_matches">
+        <item quantity="other">“%2$s” 匹配 %1$d 项</item>
+    </plurals>
 </resources>

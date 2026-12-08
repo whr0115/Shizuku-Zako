@@ -820,4 +820,12 @@ There are some other considerations, please confirm that you have read the help 
     <string name="zako_ui_restart"><![CDATA[Restart]]></string>
     <string name="zako_ui_search_text"><![CDATA[Search text]]></string>
     <string name="zako_ui_wheel"><![CDATA[Wheel]]></string>
+    <plurals name="settings_env_added">
+        <item quantity="one">%d entry added to the default</item>
+        <item quantity="other">%d entries added to the default</item>
+    </plurals>
+    <plurals name="settings_value_matches">
+        <item quantity="one">%1$d match for “%2$s”</item>
+        <item quantity="other">%1$d matches for “%2$s”</item>
+    </plurals>
 </resources>
