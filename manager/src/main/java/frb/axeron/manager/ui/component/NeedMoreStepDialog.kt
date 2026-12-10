@@ -163,7 +163,7 @@ fun NeedMoreStepDialog(
             Button(
                 modifier = Modifier.fillMaxWidth(),
                 onClick = {
-                    uriHandler.openUri("https://fahrez182.github.io/AxManager/guide/faq.html#start-via-wireless-debugging-start-by-connecting-to-a-computer-the-permission-of-adb-is-limited")
+                    uriHandler.openUri("https://github.com/whr0115/axeron-manager/issues")
                 },
                 shape = AxPanelShape,
                 colors = ButtonDefaults.buttonColors(

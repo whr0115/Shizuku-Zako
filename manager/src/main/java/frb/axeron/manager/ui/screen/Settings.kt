@@ -109,8 +109,12 @@ fun SettingsScreen(navigator: DestinationsNavigator, viewModelGlobal: ViewModelG
     var showDevDialog by remember { mutableStateOf(false) }
     var showResetDialog by remember { mutableStateOf(false) }
     var showQuickSettings by remember { mutableStateOf(false) }
+    var showDiagnostics by remember { mutableStateOf(false) }
     if (showQuickSettings) {
         QuickSettingsSheet(onDismissRequest = { showQuickSettings = false })
+    }
+    if (showDiagnostics) {
+        DiagnosticSheet { showDiagnostics = false }
     }
 
     DeveloperInfo(
@@ -307,6 +311,13 @@ fun SettingsScreen(navigator: DestinationsNavigator, viewModelGlobal: ViewModelG
                     iconVector = Icons.Filled.BugReport,
                     label = stringResource(R.string.developer),
                     onClick = { navigator.navigate(DeveloperScreenDestination) },
+                    showDivider = true
+                )
+                SettingsRow(
+                    iconVector = Icons.Outlined.AdminPanelSettings,
+                    label = stringResource(R.string.diag_title),
+                    description = stringResource(R.string.diag_desc),
+                    onClick = { showDiagnostics = true },
                     showDivider = true
                 )
             }

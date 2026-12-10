@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.net.Uri
 import frb.axeron.api.Axeron
+import frb.axeron.api.AxeronFileService
 import frb.axeron.api.core.AxeronSettings
 import frb.axeron.server.Environment
 import frb.axeron.shared.AxeronApiConstant
@@ -12,34 +13,45 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
+import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
 import java.io.File
+import java.security.SecureRandom
 import java.util.zip.ZipEntry
 import java.util.zip.ZipInputStream
 import java.util.zip.ZipOutputStream
+import javax.crypto.Cipher
+import javax.crypto.SecretKeyFactory
+import javax.crypto.spec.GCMParameterSpec
+import javax.crypto.spec.PBEKeySpec
+import javax.crypto.spec.SecretKeySpec
 
 /**
  * Configuration backup: the user's own selections only.
  *
- * Three independently selectable parts:
- *  - settings: every SharedPreferences value, the server-side flag files, the user's Axeron
- *    environment and the Shizuku-takeover switch, plus WebUI shortcut labels/icons.
- *  - plugins: every file under the current mode's plugins/ folder.
- *  - apps: the granted-app package list and the server's permission database.
+ * Three independently selectable parts: settings, plugins and the granted-app list.
+ * Everything that lives on the server side is streamed through the file service, so it works
+ * in both ADB (shell) and root mode without the app needing those permissions itself.
  *
- * Everything that lives on the server side is read/written through the file service, so it
- * works in both ADB (shell) and root mode without the app needing those permissions itself.
+ * The zip can be password protected. The outer zip always has a plain manifest; when encrypted,
+ * its only other entry is an AES/GCM sealed copy of the whole inner zip. No third-party library:
+ * PBKDF2 + AES-GCM ship with Android. Old unencrypted backups stay readable.
  */
 object BackupManager {
 
     const val FORMAT = "axeron-backup"
-    const val VERSION = 1
+    const val VERSION = 2
 
     const val PART_SETTINGS = "settings"
     const val PART_PLUGINS = "plugins"
     const val PART_APPS = "apps"
     val ALL_PARTS = listOf(PART_SETTINGS, PART_PLUGINS, PART_APPS)
 
+    const val ERR_PASSWORD_REQUIRED = "password_required"
+    const val ERR_PASSWORD_WRONG = "password_wrong"
+
     private const val MANIFEST = "manifest.json"
+    private const val PAYLOAD = "payload.bin"
     private const val SETTINGS_JSON = "settings.json"
     private const val APPS_TXT = "apps.txt"
     private const val PERMISSION_JSON = "ax_permission.json"
@@ -48,7 +60,16 @@ object BackupManager {
 
     private const val MAX_FILES = 2000
     private const val MAX_SINGLE_FILE = 64L * 1024 * 1024
+    private const val MAX_TOTAL = 128L * 1024 * 1024
     private const val MAX_DEPTH = 12
+
+    private const val ITERATIONS = 20_000
+    private const val KEY_BITS = 256
+    private const val TAG_BITS = 128
+    private val KDF_NAME = runCatching {
+        SecretKeyFactory.getInstance("PBKDF2WithHmacSHA256")
+        "PBKDF2WithHmacSHA256"
+    }.getOrDefault("PBKDF2WithHmacSHA1")
 
     data class Inspect(
         val valid: Boolean,
@@ -56,6 +77,7 @@ object BackupManager {
         val pluginFiles: Int = 0,
         val apps: Int = 0,
         val created: Long = 0L,
+        val encrypted: Boolean = false,
         val error: String = ""
     )
 
@@ -85,9 +107,7 @@ object BackupManager {
     )
 
     private fun permissionFile() = File(parentDir(), PERMISSION_JSON)
-
     private fun flagFile(name: String) = File(parentDir(), name)
-
     private fun shortcutDir(context: Context) = File(context.filesDir, "webui_shortcuts")
 
     // ------------------------------------------------------------------ prefs
@@ -144,7 +164,7 @@ object BackupManager {
         editor.apply()
     }
 
-    // ------------------------------------------------------------------ file service helpers
+    // ------------------------------------------------------------------ server files
 
     private fun readServerFile(path: String): ByteArray? = runCatching {
         val fs = Axeron.newFileService() ?: return@runCatching null
@@ -159,9 +179,8 @@ object BackupManager {
         true
     }.getOrDefault(false)
 
-    /** (absolute path, relative path, size) for every regular file under [dir]. */
     private fun collectFiles(
-        fs: frb.axeron.api.AxeronFileService,
+        fs: AxeronFileService,
         dir: File,
         depth: Int = 0,
         visited: MutableSet<String> = HashSet(),
@@ -179,76 +198,164 @@ object BackupManager {
             } else if (st.isFile) {
                 val rel = path.removePrefix(dir.absolutePath).trimStart('/')
                 if (rel.isBlank() || rel.contains("..")) continue
-                val size = st.length
-                if (size in 1..MAX_SINGLE_FILE || size == 0L) {
-                    out += Triple(path, rel, size)
-                }
+                if (st.length in 0..MAX_SINGLE_FILE) out += Triple(path, rel, st.length)
             }
         }
         return out
     }
 
+    // ------------------------------------------------------------------ crypto
+
+    private fun deriveKey(password: CharArray, salt: ByteArray, kdf: String) =
+        SecretKeySpec(
+            SecretKeyFactory.getInstance(kdf)
+                .generateSecret(PBEKeySpec(password, salt, ITERATIONS, KEY_BITS)).encoded,
+            "AES"
+        )
+
+    private data class Sealed(val params: JSONObject, val blob: ByteArray)
+
+    private fun seal(plain: ByteArray, password: String): Sealed {
+        val random = SecureRandom()
+        val salt = ByteArray(16).also { random.nextBytes(it) }
+        val iv = ByteArray(12).also { random.nextBytes(it) }
+        val cipher = Cipher.getInstance("AES/GCM/NoPadding")
+        cipher.init(
+            Cipher.ENCRYPT_MODE,
+            deriveKey(password.toCharArray(), salt, KDF_NAME),
+            GCMParameterSpec(TAG_BITS, iv)
+        )
+        val ct = cipher.doFinal(plain)
+        val params = JSONObject()
+            .put("encrypted", true)
+            .put("kdf", KDF_NAME)
+            .put("iterations", ITERATIONS)
+            .put("salt", android.util.Base64.encodeToString(salt, android.util.Base64.NO_WRAP))
+            .put("iv", android.util.Base64.encodeToString(iv, android.util.Base64.NO_WRAP))
+        return Sealed(params, salt + iv + ct)
+    }
+
+    private fun open(blob: ByteArray, password: String, kdf: String): ByteArray {
+        require(blob.size > 28) { "bad payload" }
+        val salt = blob.copyOfRange(0, 16)
+        val iv = blob.copyOfRange(16, 28)
+        val ct = blob.copyOfRange(28, blob.size)
+        val cipher = Cipher.getInstance("AES/GCM/NoPadding")
+        cipher.init(
+            Cipher.DECRYPT_MODE,
+            deriveKey(password.toCharArray(), salt, kdf),
+            GCMParameterSpec(TAG_BITS, iv)
+        )
+        return cipher.doFinal(ct)
+    }
+
+    // ------------------------------------------------------------------ zip helpers
+
+    private fun buildZip(entries: Map<String, ByteArray>): ByteArray {
+        val bos = ByteArrayOutputStream()
+        ZipOutputStream(bos).use { zip ->
+            for ((name, data) in entries) {
+                zip.putNextEntry(ZipEntry(name))
+                zip.write(data)
+                zip.closeEntry()
+            }
+        }
+        return bos.toByteArray()
+    }
+
+    private fun readZip(data: ByteArray): Map<String, ByteArray> {
+        val map = LinkedHashMap<String, ByteArray>()
+        ZipInputStream(ByteArrayInputStream(data).buffered()).use { zip ->
+            while (true) {
+                val entry = zip.nextEntry ?: break
+                val name = entry.name
+                if (!entry.isDirectory && !name.contains("..") && !name.startsWith("/")) {
+                    map[name] = zip.readBytes()
+                }
+                zip.closeEntry()
+            }
+        }
+        return map
+    }
+
     // ------------------------------------------------------------------ export
 
-    suspend fun export(context: Context, uri: Uri, requested: Set<String>): Summary =
-        withContext(Dispatchers.IO) {
-            val warnings = mutableListOf<String>()
-            val fs = Axeron.newFileService()
-            val serverUp = fs != null
-            if (!serverUp) warnings += "server"
+    suspend fun export(
+        context: Context,
+        uri: Uri,
+        requested: Set<String>,
+        password: String? = null
+    ): Summary = withContext(Dispatchers.IO) {
+        val warnings = mutableListOf<String>()
+        val fs = Axeron.newFileService()
+        val serverUp = fs != null
+        if (!serverUp) warnings += "server"
 
-            val parts = LinkedHashSet<String>()
-            if (PART_SETTINGS in requested) parts += PART_SETTINGS
-            if (PART_PLUGINS in requested && serverUp) parts += PART_PLUGINS
-            if (PART_APPS in requested && serverUp) parts += PART_APPS
+        val parts = LinkedHashSet<String>()
+        if (PART_SETTINGS in requested) parts += PART_SETTINGS
+        if (PART_PLUGINS in requested && serverUp) parts += PART_PLUGINS
+        if (PART_APPS in requested && serverUp) parts += PART_APPS
 
-            val pluginFiles = if (PART_PLUGINS in parts && fs != null) {
-                collectFiles(fs, pluginsDir())
-            } else emptyList()
+        val pluginFiles = if (PART_PLUGINS in parts && fs != null) {
+            collectFiles(fs, pluginsDir())
+        } else emptyList()
+        val appsBytes = if (PART_APPS in parts) readServerFile(appsFile().absolutePath) else null
+        val permissionBytes =
+            if (PART_APPS in parts) readServerFile(permissionFile().absolutePath) else null
+        val appsCount = appsBytes?.decodeToString()?.lines()?.count { it.isNotBlank() } ?: 0
+        val settingsJson = if (PART_SETTINGS in parts) buildSettingsJson(context, serverUp) else null
+        val shortcutFiles = if (PART_SETTINGS in parts) {
+            runCatching {
+                shortcutDir(context).listFiles()?.filter { it.isFile }
+                    ?.map { it.name to it.readBytes() }
+            }.getOrNull().orEmpty()
+        } else emptyList()
 
-            val appsBytes = if (PART_APPS in parts) readServerFile(appsFile().absolutePath) else null
-            val permissionBytes = if (PART_APPS in parts) readServerFile(permissionFile().absolutePath) else null
-            val appsCount = appsBytes?.decodeToString()?.lines()?.count { it.isNotBlank() } ?: 0
+        val manifest = JSONObject()
+            .put("format", FORMAT)
+            .put("version", VERSION)
+            .put("created", System.currentTimeMillis())
+            .put("parts", JSONArray(parts.toList()))
+            .put("pluginFiles", pluginFiles.size)
+            .put("apps", appsCount)
 
-            val settingsJson = if (PART_SETTINGS in parts) buildSettingsJson(context, serverUp) else null
-            val shortcutFiles = if (PART_SETTINGS in parts) {
-                runCatching {
-                    shortcutDir(context).listFiles()?.filter { it.isFile }?.map { it.name to it.readBytes() }
-                }.getOrNull().orEmpty()
-            } else emptyList()
+        val content = LinkedHashMap<String, ByteArray>()
+        settingsJson?.let { content[SETTINGS_JSON] = it.toString().toByteArray() }
+        appsBytes?.let { content[APPS_TXT] = it }
+        permissionBytes?.let { content[PERMISSION_JSON] = it }
+        for ((name, data) in shortcutFiles) content[SHORTCUT_PREFIX + name] = data
 
-            val manifest = JSONObject()
-                .put("format", FORMAT)
-                .put("version", VERSION)
-                .put("created", System.currentTimeMillis())
-                .put("parts", JSONArray(parts.toList()))
-                .put("pluginFiles", pluginFiles.size)
-                .put("apps", appsCount)
-
-            return@withContext runCatching {
-                val out = context.contentResolver.openOutputStream(uri)
-                    ?: error("Cannot open the destination")
-                ZipOutputStream(out.buffered()).use { zip ->
-                    fun put(name: String, data: ByteArray) {
-                        zip.putNextEntry(ZipEntry(name))
-                        zip.write(data)
-                        zip.closeEntry()
-                    }
-                    put(MANIFEST, manifest.toString().toByteArray())
-                    settingsJson?.let { put(SETTINGS_JSON, it.toString().toByteArray()) }
-                    appsBytes?.let { put(APPS_TXT, it) }
-                    permissionBytes?.let { put(PERMISSION_JSON, it) }
-                    for ((name, data) in shortcutFiles) {
-                        put(SHORTCUT_PREFIX + name, data)
-                    }
-                    for ((abs, rel, _) in pluginFiles) {
-                        val data = readServerFile(abs) ?: continue
-                        put(PLUGIN_PREFIX + rel, data)
-                    }
-                }
-                Summary(true, parts, pluginFiles.size, appsCount, warnings)
-            }.getOrElse { Summary(false, parts, error = it.message ?: "export failed") }
+        var total = 0L
+        for ((abs, rel, _) in pluginFiles) {
+            if (total > MAX_TOTAL) { warnings += "too_large"; break }
+            val data = readServerFile(abs) ?: continue
+            total += data.size
+            content[PLUGIN_PREFIX + rel] = data
         }
+
+        return@withContext runCatching {
+            val outer = LinkedHashMap<String, ByteArray>()
+            val sealed = if (password.isNullOrBlank()) null else seal(buildZip(content), password)
+            if (sealed != null) {
+                sealed.params.keys().forEach { k -> manifest.put(k, sealed.params.get(k)) }
+                outer[MANIFEST] = manifest.toString().toByteArray()
+                outer[PAYLOAD] = sealed.blob
+            } else {
+                outer[MANIFEST] = manifest.toString().toByteArray()
+                outer.putAll(content)
+            }
+            val out = context.contentResolver.openOutputStream(uri)
+                ?: error("Cannot open the destination")
+            ZipOutputStream(out.buffered()).use { zip ->
+                for ((name, data) in outer) {
+                    zip.putNextEntry(ZipEntry(name))
+                    zip.write(data)
+                    zip.closeEntry()
+                }
+            }
+            Summary(true, parts, pluginFiles.size, appsCount, warnings)
+        }.getOrElse { Summary(false, parts, error = it.message ?: "export failed") }
+    }
 
     private fun buildSettingsJson(context: Context, serverUp: Boolean): JSONObject {
         val prefs = JSONObject()
@@ -289,117 +396,120 @@ object BackupManager {
         runCatching {
             val input = context.contentResolver.openInputStream(uri)
                 ?: throw IllegalArgumentException("cannot open backup")
-            ZipInputStream(input.buffered()).use { zip ->
-                var pluginFiles = 0
-                var apps = 0
-                var manifest: JSONObject? = null
-                while (true) {
-                    val entry = zip.nextEntry ?: break
-                    val name = entry.name
-                    if (name == MANIFEST) {
-                        manifest = runCatching {
-                            JSONObject(String(zip.readBytes(), Charsets.UTF_8))
-                        }.getOrNull()
-                    } else if (name.startsWith(PLUGIN_PREFIX) && !entry.isDirectory) {
-                        pluginFiles++
-                    } else if (name == APPS_TXT) {
-                        apps = String(zip.readBytes(), Charsets.UTF_8).lines().count { it.isNotBlank() }
-                    }
-                    zip.closeEntry()
-                }
-                val m = manifest ?: throw IllegalArgumentException("missing manifest")
-                if (m.optString("format") != FORMAT || m.optInt("version") != VERSION) {
-                    throw IllegalArgumentException("unsupported format")
-                }
-                val parts = LinkedHashSet<String>()
-                val arr = m.optJSONArray("parts") ?: JSONArray()
-                for (i in 0 until arr.length()) {
-                    val p = arr.optString(i)
-                    if (p in ALL_PARTS) parts += p
-                }
-                Inspect(
-                    valid = true,
-                    parts = parts,
-                    pluginFiles = if (pluginFiles > 0) pluginFiles else m.optInt("pluginFiles"),
-                    apps = if (apps > 0) apps else m.optInt("apps"),
-                    created = m.optLong("created")
-                )
+            val entries = readZip(input.readBytes())
+            val raw = entries[MANIFEST] ?: throw IllegalArgumentException("missing manifest")
+            val m = JSONObject(String(raw, Charsets.UTF_8))
+            if (m.optString("format") != FORMAT || m.optInt("version") > VERSION || m.optInt("version") < 1) {
+                throw IllegalArgumentException("unsupported format")
             }
+            val parts = LinkedHashSet<String>()
+            val arr = m.optJSONArray("parts") ?: JSONArray()
+            for (i in 0 until arr.length()) {
+                val p = arr.optString(i)
+                if (p in ALL_PARTS) parts += p
+            }
+            val encrypted = m.optBoolean("encrypted")
+            val pluginFiles = if (encrypted) m.optInt("pluginFiles")
+            else entries.keys.count { it.startsWith(PLUGIN_PREFIX) }.takeIf { it > 0 }
+                ?: m.optInt("pluginFiles")
+            val apps = if (encrypted) m.optInt("apps")
+            else entries[APPS_TXT]?.let {
+                String(it, Charsets.UTF_8).lines().count { line -> line.isNotBlank() }
+            } ?: m.optInt("apps")
+            Inspect(
+                valid = true,
+                parts = parts,
+                pluginFiles = pluginFiles,
+                apps = apps,
+                created = m.optLong("created"),
+                encrypted = encrypted
+            )
         }.getOrElse { Inspect(false, error = it.message ?: "read failed") }
     }
 
     // ------------------------------------------------------------------ import
 
-    suspend fun import(context: Context, uri: Uri, requested: Set<String>): Summary =
-        withContext(Dispatchers.IO) {
-            val warnings = mutableListOf<String>()
-            val fs = Axeron.newFileService()
-            if (fs == null) warnings += "server"
+    suspend fun import(
+        context: Context,
+        uri: Uri,
+        requested: Set<String>,
+        password: String? = null
+    ): Summary = withContext(Dispatchers.IO) {
+        val warnings = mutableListOf<String>()
+        if (Axeron.newFileService() == null) warnings += "server"
+        val done = LinkedHashSet<String>()
+        var pluginFiles = 0
+        var apps = 0
 
-            val done = LinkedHashSet<String>()
-            var pluginFiles = 0
-            var apps = 0
+        val result = runCatching {
+            val input = context.contentResolver.openInputStream(uri)
+                ?: error("Cannot open the backup")
+            val outer = readZip(input.readBytes())
+            val raw = outer[MANIFEST] ?: error("missing manifest")
+            val m = JSONObject(String(raw, Charsets.UTF_8))
 
-            val result = runCatching {
-                val input = context.contentResolver.openInputStream(uri)
-                    ?: error("Cannot open the backup")
-                ZipInputStream(input.buffered()).use { zip ->
-                    while (true) {
-                        val entry = zip.nextEntry ?: break
-                        val name = entry.name
-                        if (entry.isDirectory || name.contains("..") || name.startsWith("/")) {
-                            zip.closeEntry(); continue
+            val entries = if (m.optBoolean("encrypted")) {
+                if (password.isNullOrBlank()) {
+                    return@runCatching Summary(false, error = ERR_PASSWORD_REQUIRED)
+                }
+                val blob = outer[PAYLOAD] ?: error("missing payload")
+                val kdf = m.optString("kdf", KDF_NAME)
+                val inner = try {
+                    open(blob, password, kdf)
+                } catch (e: Exception) {
+                    return@runCatching Summary(false, error = ERR_PASSWORD_WRONG)
+                }
+                readZip(inner)
+            } else outer
+
+            for ((name, data) in entries) {
+                if (name.contains("..") || name.startsWith("/")) continue
+                when {
+                    name == MANIFEST -> Unit
+                    name == SETTINGS_JSON && PART_SETTINGS in requested -> {
+                        val obj = runCatching {
+                            JSONObject(String(data, Charsets.UTF_8))
+                        }.getOrNull()
+                        if (obj != null) {
+                            restoreSettings(context, obj, Axeron.newFileService() != null)
+                            done += PART_SETTINGS
                         }
-                        when {
-                            name == MANIFEST -> Unit
-                            name == SETTINGS_JSON && PART_SETTINGS in requested -> {
-                                val obj = runCatching {
-                                    JSONObject(String(zip.readBytes(), Charsets.UTF_8))
-                                }.getOrNull()
-                                if (obj != null) {
-                                    restoreSettings(context, obj, fs != null)
-                                    done += PART_SETTINGS
-                                }
-                            }
-                            name.startsWith(SHORTCUT_PREFIX) && PART_SETTINGS in requested -> {
-                                val sub = name.removePrefix(SHORTCUT_PREFIX)
-                                val dir = shortcutDir(context).apply { mkdirs() }
-                                val dest = File(dir, sub)
-                                if (dest.canonicalPath.startsWith(dir.canonicalPath)) {
-                                    dest.writeBytes(zip.readBytes())
-                                }
-                            }
-                            name == APPS_TXT && PART_APPS in requested -> {
-                                val data = zip.readBytes()
-                                if (writeServerFile(appsFile().absolutePath, data)) {
-                                    apps = data.decodeToString().lines().count { it.isNotBlank() }
-                                    done += PART_APPS
-                                } else warnings += "apps"
-                            }
-                            name == PERMISSION_JSON && PART_APPS in requested -> {
-                                if (!writeServerFile(permissionFile().absolutePath, zip.readBytes())) {
-                                    warnings += "permission"
-                                }
-                            }
-                            name.startsWith(PLUGIN_PREFIX) && PART_PLUGINS in requested -> {
-                                val rel = name.removePrefix(PLUGIN_PREFIX)
-                                val base = pluginsDir()
-                                val dest = File(base, rel)
-                                if (dest.canonicalPath.startsWith(base.canonicalPath)) {
-                                    if (writeServerFile(dest.absolutePath, zip.readBytes())) {
-                                        pluginFiles++
-                                        done += PART_PLUGINS
-                                    } else warnings += "plugin"
-                                }
-                            }
+                    }
+                    name.startsWith(SHORTCUT_PREFIX) && PART_SETTINGS in requested -> {
+                        val sub = name.removePrefix(SHORTCUT_PREFIX)
+                        val dir = shortcutDir(context).apply { mkdirs() }
+                        val dest = File(dir, sub)
+                        if (dest.canonicalPath.startsWith(dir.canonicalPath)) {
+                            dest.writeBytes(data)
                         }
-                        zip.closeEntry()
+                    }
+                    name == APPS_TXT && PART_APPS in requested -> {
+                        if (writeServerFile(appsFile().absolutePath, data)) {
+                            apps = String(data, Charsets.UTF_8).lines().count { it.isNotBlank() }
+                            done += PART_APPS
+                        } else warnings += "apps"
+                    }
+                    name == PERMISSION_JSON && PART_APPS in requested -> {
+                        if (!writeServerFile(permissionFile().absolutePath, data)) {
+                            warnings += "permission"
+                        }
+                    }
+                    name.startsWith(PLUGIN_PREFIX) && PART_PLUGINS in requested -> {
+                        val base = pluginsDir()
+                        val dest = File(base, name.removePrefix(PLUGIN_PREFIX))
+                        if (dest.canonicalPath.startsWith(base.canonicalPath)) {
+                            if (writeServerFile(dest.absolutePath, data)) {
+                                pluginFiles++
+                                done += PART_PLUGINS
+                            } else warnings += "plugin"
+                        }
                     }
                 }
-                Summary(true, done, pluginFiles, apps, warnings.distinct())
             }
-            result.getOrElse { Summary(false, done, error = it.message ?: "import failed") }
+            Summary(true, done, pluginFiles, apps, warnings.distinct())
         }
+        result.getOrElse { Summary(false, done, error = it.message ?: "import failed") }
+    }
 
     private fun restoreSettings(context: Context, obj: JSONObject, serverUp: Boolean) {
         val prefs = obj.optJSONObject("prefs")
@@ -435,14 +545,12 @@ object BackupManager {
                 }
             }
             runCatching { Axeron.enableShizukuService(obj.optBoolean("shizuku")) }
-            // prefer_system_binaries lives in both prefs and the running server.
             runCatching {
-                AxeronSettings.getPreferences().let {
-                    if (it.contains(AxeronSettings.PREFER_SYSTEM_BINARIES)) {
-                        Axeron.setPreferSystemBinaries(
-                            it.getBoolean(AxeronSettings.PREFER_SYSTEM_BINARIES, false)
-                        )
-                    }
+                val p = AxeronSettings.getPreferences()
+                if (p.contains(AxeronSettings.PREFER_SYSTEM_BINARIES)) {
+                    Axeron.setPreferSystemBinaries(
+                        p.getBoolean(AxeronSettings.PREFER_SYSTEM_BINARIES, false)
+                    )
                 }
             }
         }

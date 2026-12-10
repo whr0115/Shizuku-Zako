@@ -1390,7 +1390,7 @@ private fun DeviceFactCell(fact: DeviceFact, modifier: Modifier) {
 fun LinksCard() {
     val uriHandler = LocalUriHandler.current
     val repoUrl = "https://github.com/whr0115/axeron-manager"
-    val learnAxManager = "https://fahrez182.github.io/AxManager"
+    val learnAxManager = "https://github.com/whr0115/axeron-manager#readme"
     val githubIssueUrl = "https://github.com/whr0115/axeron-manager/issues"
 
     AxCard {
